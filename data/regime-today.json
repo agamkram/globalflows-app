@@ -1,7 +1,7 @@
 {
   "title": "GlobalFlows regime — today",
-  "generatedAt": "2026-12-04T21:40:41.026Z",
-  "ingestAt": "2026-12-04T21:40:10.012Z",
+  "generatedAt": "2026-12-05T21:32:04.210Z",
+  "ingestAt": "2026-12-05T21:31:30.069Z",
   "verdict": "SPOT ON",
   "fails": [],
   "defaultImpulse": "1m",
@@ -30,7 +30,7 @@
           "id": "treasuries",
           "name": "Treasuries",
           "stance": "in",
-          "margin": 0.10696519316110403,
+          "margin": 0.11395487413050567,
           "why": "The long end leans in (10s in, 30s in). Term premium is wide — long bonds are paid.",
           "tenors": [
             {
@@ -38,7 +38,7 @@
               "name": "5",
               "stance": "out",
               "why": "Policy/funding still taxes the 5s.",
-              "margin": -0.9060868676753804,
+              "margin": -0.8944202010087137,
               "label": "5s (cash)"
             },
             {
@@ -46,7 +46,7 @@
               "name": "10",
               "stance": "in",
               "why": "The benchmark 10s can get paid — duration risk is easing. Term premium is wide — duration is paid.",
-              "margin": 0.1190689567668892,
+              "margin": 0.12788133899675985,
               "label": "10s (duration)"
             },
             {
@@ -54,7 +54,7 @@
               "name": "30",
               "stance": "in",
               "why": "Long 30s can work — inflation/term premium isn’t the tax. Real 10y yields are high — duration is paid.",
-              "margin": 0.09486142955531889,
+              "margin": 0.1000284092642515,
               "label": "30s (duration)"
             }
           ]
@@ -64,7 +64,7 @@
           "name": "Credit",
           "stance": "out",
           "why": "Credit leans out — investment grade out, high yield mixed.",
-          "margin": -0.3438820219701764,
+          "margin": -0.3353264664146208,
           "splits": [
             {
               "id": "ig",
@@ -73,7 +73,7 @@
               "why": "Cash-flow doubt is hitting credit.",
               "net": -0.55,
               "label": "Investment grade",
-              "margin": -0.5273779244273961
+              "margin": -0.5164890355385071
             },
             {
               "id": "hy",
@@ -82,7 +82,7 @@
               "why": "High yield needs both growth and calm fear; only one side is helping.",
               "net": -0.053035682062805296,
               "label": "High yield",
-              "margin": -0.1603861195129568
+              "margin": -0.1541638972907346
             }
           ]
         },
@@ -91,26 +91,26 @@
           "name": "Equities",
           "stance": "mixed",
           "why": "Neither paid fear nor late-expansion complacency is loud enough for a clean call.",
-          "net": 0.047047080364095516,
-          "margin": -0.1260934114461234,
+          "net": 0.03278333018409949,
+          "margin": -0.1270299782423872,
           "splits": [
             {
               "id": "cyc",
               "name": "Cy",
               "stance": "mixed",
               "why": "Cyclicals want paid fear, not complacent strength; only one side is helping.",
-              "net": 0.03421605844661492,
+              "net": 0.023842421952072354,
               "label": "Cyclicals",
-              "margin": -0.13533174722670943
+              "margin": -0.13346743216944673
             },
             {
               "id": "def",
               "name": "Df",
               "stance": "mixed",
               "why": "Defensives want expensive fear or soft growth; complacent strength leaves them mixed.",
-              "net": 0.05132408766992237,
+              "net": 0.03576363292810853,
               "label": "Defensives",
-              "margin": 0.19692065243061627
+              "margin": 0.17638379168317697
             }
           ]
         },
@@ -119,8 +119,8 @@
           "name": "Crypto",
           "stance": "out",
           "why": "Cash is draining — Bitcoin usually pays the liquidity tax.",
-          "net": -0.7128310219174806,
-          "margin": -0.737413335780586
+          "net": -0.708940908232027,
+          "margin": -0.6669457872603928
         },
         {
           "id": "gold",
@@ -128,23 +128,23 @@
           "stance": "in",
           "why": "Inflation is leaning hot and real yields are high — gold’s inflation wage; speculative longs are light — the crowding tax is off.",
           "net": 0.674566238243949,
-          "margin": 0.5897111443390471
+          "margin": 0.5792111443390472
         },
         {
           "id": "cmdty",
           "name": "Commodity",
           "stance": "mixed",
           "why": "Oil and copper are both mixed.",
-          "margin": -0.17124012299098007,
+          "margin": -0.17226138713670866,
           "splits": [
             {
               "id": "oil",
               "name": "Oi",
               "stance": "mixed",
               "why": "Oil wants paid fear or a soft dollar; complacent strength is late.",
-              "net": 0.019654544570776068,
+              "net": 0.016817699721529945,
               "label": "Oil",
-              "margin": -0.2016410372173134
+              "margin": -0.20368356550877062
             },
             {
               "id": "copper",
@@ -200,18 +200,18 @@
       "teach": "Cash looks scarce on the level. Point: funding/parking say less fuel in the pipes.",
       "voters": [
         {
+          "id": "CPFF",
+          "name": "Commercial paper stress",
+          "score": -0.1481481481481481,
+          "weight": 1,
+          "why": "commercial paper 29bp over fed funds — 21bp is typical, 242bp was October 2008"
+        },
+        {
           "id": "DOLLAR_YOY",
           "name": "Dollar, 12m change",
           "score": -0.15832158684238826,
           "weight": 1,
           "why": "broad dollar +2.4% over 12m — a rising dollar tightens every borrower who owes in it"
-        },
-        {
-          "id": "CPFF",
-          "name": "Commercial paper stress",
-          "score": -0.6296296296296298,
-          "weight": 1,
-          "why": "commercial paper 55bp over fed funds — 21bp is typical, 242bp was October 2008"
         },
         {
           "id": "NETLIQ_GDP",
@@ -400,11 +400,11 @@
       "label": "Inflation",
       "state": "neutral",
       "word": "Leaning hot",
-      "score": 0.40584378435773577,
-      "cliff": 0.04415621564226424,
+      "score": 0.40158851708386656,
+      "cliff": 0.04841148291613345,
       "color": "white",
       "n": 5,
-      "teach": "Prices are leaning hot versus ~2%. Core PCE is still high versus ~2%; 5y5y is anchored at the CPI-equivalent of target. Only 0.04 from Hot. Point: still inside Mid — not Hot yet.",
+      "teach": "Prices are leaning hot versus ~2%. Core PCE is still high versus ~2%; 5y5y is anchored at the CPI-equivalent of target. Only 0.05 from Hot. Point: still inside Mid — not Hot yet.",
       "voters": [
         {
           "id": "PPIFIS",
@@ -437,7 +437,7 @@
         {
           "id": "T5YIFR",
           "name": "5y5y forward inflation",
-          "score": -0.31666666666666665,
+          "score": -0.3333333333333329,
           "weight": 1,
           "why": "5y5y 2.1% — 2.3 is the CPI-equivalent of a 2% PCE target"
         }
@@ -448,8 +448,8 @@
       "label": "Risk",
       "state": "neutral",
       "word": "Neutral",
-      "score": -0.03849306575244178,
-      "cliff": 0.41150693424755824,
+      "score": -0.0268227246960814,
+      "cliff": 0.42317727530391863,
       "color": "white",
       "n": 4,
       "teach": "Fear gauges look mixed. Point: not a clear risk-on or risk-off tape.",
@@ -457,9 +457,9 @@
         {
           "id": "BAA10Y",
           "name": "Baa spread over 10s",
-          "score": 0.846153846153846,
+          "score": 0.8923076923076922,
           "weight": 2,
-          "why": "Baa over 10s 1.55pp — 2.1 is the 40-year median, 3.3 is crisis"
+          "why": "Baa over 10s 1.52pp — 2.1 is the 40-year median, 3.3 is crisis"
         },
         {
           "id": "BAMLH0A0HYM2",
@@ -499,7 +499,7 @@
   "analogs": {
     "n": 40,
     "closeness": "loose",
-    "medianDistance": 0.503,
+    "medianDistance": 0.495,
     "windowStart": "2003-01-02",
     "windowEnd": "2026-12-04",
     "sampleDays": 6020,
@@ -1064,7 +1064,7 @@
         "SPX": {
           "name": "S&P 500",
           "n": 40,
-          "median": 15.96,
+          "median": 15.75,
           "up": 98,
           "best": 28.7,
           "worst": -14.7
@@ -1072,7 +1072,7 @@
         "XLY": {
           "name": "Cyclicals",
           "n": 40,
-          "median": 11.27,
+          "median": 10.59,
           "up": 90,
           "best": 30.4,
           "worst": -18.7
@@ -1080,47 +1080,47 @@
         "XLP": {
           "name": "Defensives",
           "n": 40,
-          "median": 10.46,
+          "median": 10.97,
           "up": 90,
           "best": 25.8,
           "worst": -4.5
         },
         "BTC": {
           "name": "Bitcoin",
-          "n": 28,
-          "median": 23.84,
-          "up": 57,
+          "n": 27,
+          "median": 22.75,
+          "up": 56,
           "best": 177.3,
           "worst": -45.8
         },
         "UST5": {
           "name": "5y Treasuries",
           "n": 40,
-          "median": 3.08,
-          "up": 78,
+          "median": 3.19,
+          "up": 80,
           "best": 9.6,
           "worst": -2.6
         },
         "UST10": {
           "name": "10y Treasuries",
           "n": 40,
-          "median": 3.63,
-          "up": 68,
+          "median": 4.03,
+          "up": 70,
           "best": 15.3,
           "worst": -7.8
         },
         "UST30": {
           "name": "30y Treasuries",
           "n": 40,
-          "median": 0.73,
-          "up": 55,
+          "median": 1.06,
+          "up": 57,
           "best": 25.1,
           "worst": -16.9
         },
         "HYG": {
           "name": "High yield",
           "n": 40,
-          "median": 6.99,
+          "median": 6.59,
           "up": 98,
           "best": 10.9,
           "worst": -12.9
@@ -1136,7 +1136,7 @@
         "GOLD": {
           "name": "Gold",
           "n": 40,
-          "median": 20.16,
+          "median": 20.8,
           "up": 98,
           "best": 83.4,
           "worst": -8.2
@@ -1144,15 +1144,15 @@
         "DXY": {
           "name": "Dollar",
           "n": 40,
-          "median": -1.75,
-          "up": 40,
+          "median": -1.93,
+          "up": 38,
           "best": 7.3,
           "worst": -10.4
         },
         "COPPER": {
           "name": "Copper",
           "n": 40,
-          "median": 15.23,
+          "median": 13.84,
           "up": 85,
           "best": 179.9,
           "worst": -24.5
