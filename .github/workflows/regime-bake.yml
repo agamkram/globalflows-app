@@ -28,6 +28,10 @@
 name: Regime bake
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/trigger-regime-bake"
   schedule:
     - cron: "47 8 * * *"
       timezone: "America/New_York"

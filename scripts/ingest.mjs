@@ -740,9 +740,18 @@ async function main() {
       let got;
       if (s.pipe === "fred") {
         if (!s.fred) throw new Error("missing fred id");
-        got = apiKey
-          ? await fetchFredApi(s.fred, apiKey)
-          : await fetchFred(s.fred, s);
+        // The observations API 500s under a full morning pull. The public CSV
+        // is the same series, so a dead API call must not blank the row.
+        if (apiKey) {
+          try {
+            got = await fetchFredApi(s.fred, apiKey);
+          } catch (err) {
+            process.stdout.write(`API fail (${err.message}); CSV… `);
+            got = await fetchFred(s.fred, s);
+          }
+        } else {
+          got = await fetchFred(s.fred, s);
+        }
       } else if (s.pipe === "nyfed") {
         got = await fetchNyfedSofr();
       } else if (s.pipe === "yahoo") {
