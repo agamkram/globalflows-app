@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:00:12.307Z",
+  "generatedAt": "2026-12-16T06:48:04.553Z",
   "catalogTitle": "GlobalFlows series book",
   "defaultGroup": "street",
   "layers": [
@@ -154,7 +154,7 @@
   ],
   "lightDist": {
     "version": 1,
-    "fittedAt": "2026-12-15T11:01:25.190Z",
+    "fittedAt": "2026-12-16T06:48:20.369Z",
     "n": 6026,
     "refSd": 0.5307,
     "lights": {
@@ -167,16 +167,16 @@
         "sd": 0.5239
       },
       "growth": {
-        "mean": -0.004,
-        "sd": 0.4253
+        "mean": -0.0038,
+        "sd": 0.4254
       },
       "inflation": {
-        "mean": -0.0342,
-        "sd": 0.398
+        "mean": -0.0343,
+        "sd": 0.3979
       },
       "risk": {
         "mean": 0.0651,
-        "sd": 0.5339
+        "sd": 0.534
       }
     },
     "sampleFrom": "2003-01-02",
@@ -184,15 +184,15 @@
     "outputScale": {
       "liquidity": 0.8896,
       "rates": 0.7629,
-      "growth": 1.0328,
+      "growth": 1.0326,
       "inflation": 0.7662,
       "risk": 1.0186
     },
     "outputSd": {
       "liquidity": 0.5965,
       "rates": 0.6956,
-      "growth": 0.5138,
-      "inflation": 0.6927,
+      "growth": 0.514,
+      "inflation": 0.6926,
       "risk": 0.521
     },
     "outputTargetSd": 0.5307,
@@ -203,7 +203,7 @@
       "id": "liquidity",
       "label": "Liquidity",
       "state": "neutral",
-      "score": -0.3940502365944892,
+      "score": -0.41353488397814486,
       "n": 6,
       "nAnchor": 6,
       "words": {
@@ -238,8 +238,8 @@
       ],
       "impulse": {
         "horizon": "1m",
-        "score": -1.125,
-        "dir": "down"
+        "score": 0.14229142499654615,
+        "dir": "flat"
       },
       "word": "Leaning tight"
     },
@@ -247,7 +247,7 @@
       "id": "rates",
       "label": "Rates",
       "state": "tight",
-      "score": -0.6098312913821609,
+      "score": -0.5964074323569016,
       "n": 6,
       "nAnchor": 6,
       "words": {
@@ -275,7 +275,7 @@
       ],
       "impulse": {
         "horizon": "1m",
-        "score": -0.7352783540802224,
+        "score": -0.2665283540802217,
         "dir": "down"
       },
       "word": "Tight"
@@ -284,7 +284,7 @@
       "id": "growth",
       "label": "Growth",
       "state": "neutral",
-      "score": 0.1309258586010059,
+      "score": 0.25054807386878836,
       "n": 12,
       "nAnchor": 12,
       "words": {
@@ -325,16 +325,16 @@
       ],
       "impulse": {
         "horizon": "1m",
-        "score": -0.9171149138903115,
+        "score": -0.488543485318883,
         "dir": "down"
       },
-      "word": "Mid"
+      "word": "Leaning strong"
     },
     "inflation": {
       "id": "inflation",
       "label": "Inflation",
       "state": "neutral",
-      "score": 0.3748327155797778,
+      "score": 0.36924396607586424,
       "n": 6,
       "nAnchor": 6,
       "words": {
@@ -361,8 +361,8 @@
       ],
       "impulse": {
         "horizon": "1m",
-        "score": 0.29218251064336487,
-        "dir": "up"
+        "score": 0.15638043511354632,
+        "dir": "flat"
       },
       "word": "Leaning hot"
     },
@@ -370,7 +370,7 @@
       "id": "risk",
       "label": "Risk",
       "state": "neutral",
-      "score": -0.19121262706618025,
+      "score": -0.20318172182774957,
       "n": 4,
       "nAnchor": 4,
       "words": {
@@ -393,7 +393,7 @@
       ],
       "impulse": {
         "horizon": "1m",
-        "score": -1.1975000000000002,
+        "score": -1.281875,
         "dir": "down"
       },
       "word": "Neutral"
@@ -473,7 +473,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 6
+      "staleDays": 7
     },
     "WRESBAL": {
       "id": "WRESBAL",
@@ -542,7 +542,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 6
+      "staleDays": 7
     },
     "RRPONTSYD": {
       "id": "RRPONTSYD",
@@ -564,9 +564,9 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/RRPONTSYD",
-      "latest": 0.329,
-      "asOf": "2026-12-14",
-      "n": 3387,
+      "latest": 0.332,
+      "asOf": "2026-12-15",
+      "n": 3388,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -575,39 +575,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.35700000000000004,
+          "delta": -0.14899999999999997,
           "dir": "down",
           "score": 1.5,
-          "prior": 0.686,
-          "priorDate": "2026-12-07"
+          "prior": 0.481,
+          "priorDate": "2026-12-08"
         },
         "2w": {
-          "delta": 0.08700000000000002,
-          "dir": "up",
-          "score": -1.0875000000000004,
-          "prior": 0.242,
-          "priorDate": "2026-11-30"
+          "delta": -0.23799999999999993,
+          "dir": "down",
+          "score": 1.5,
+          "prior": 0.57,
+          "priorDate": "2026-12-01"
         },
         "1m": {
-          "delta": 0.0040000000000000036,
+          "delta": 0.007000000000000006,
           "dir": "flat",
-          "score": -0.050000000000000044,
+          "score": -0.08750000000000008,
           "prior": 0.325,
           "priorDate": "2026-11-13"
         },
         "3m": {
-          "delta": -1.091,
+          "delta": -0.36799999999999994,
           "dir": "down",
           "score": 1.5,
-          "prior": 1.42,
-          "priorDate": "2026-09-14"
+          "prior": 0.7,
+          "priorDate": "2026-09-15"
         },
         "6m": {
-          "delta": -0.25199999999999995,
+          "delta": -10.389,
           "dir": "down",
           "score": 1.5,
-          "prior": 0.581,
-          "priorDate": "2026-06-15"
+          "prior": 10.721,
+          "priorDate": "2026-06-16"
         }
       },
       "status": "ok",
@@ -680,7 +680,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 6
+      "staleDays": 7
     },
     "WSHOSHO": {
       "id": "WSHOSHO",
@@ -749,7 +749,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 6
+      "staleDays": 7
     },
     "M2SL": {
       "id": "M2SL",
@@ -818,7 +818,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 75
+      "staleDays": 76
     },
     "TOTLL": {
       "id": "TOTLL",
@@ -887,7 +887,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 13
+      "staleDays": 14
     },
     "CHINA_CREDIT_GDP": {
       "id": "CHINA_CREDIT_GDP",
@@ -957,7 +957,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 258
+      "staleDays": 259
     },
     "BUSLOANS": {
       "id": "BUSLOANS",
@@ -1026,7 +1026,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 13
+      "staleDays": 14
     },
     "GFDEBTN": {
       "id": "GFDEBTN",
@@ -1095,7 +1095,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 258
+      "staleDays": 259
     },
     "TRESEGCNM052N": {
       "id": "TRESEGCNM052N",
@@ -1164,7 +1164,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 197
+      "staleDays": 198
     },
     "ECBASSETS": {
       "id": "ECBASSETS",
@@ -1186,9 +1186,9 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/ECBASSETSW",
-      "latest": 5891667,
-      "asOf": "2026-12-04",
-      "n": 1458,
+      "latest": 5898671,
+      "asOf": "2026-12-11",
+      "n": 1459,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -1197,43 +1197,43 @@
       },
       "impulse": {
         "1w": {
-          "delta": -25813,
-          "dir": "down",
-          "score": -0.27382954603510345,
+          "delta": 7004,
+          "dir": "flat",
+          "score": 0.0742116317387425,
+          "prior": 5891667,
+          "priorDate": "2026-12-04"
+        },
+        "2w": {
+          "delta": -18809,
+          "dir": "flat",
+          "score": -0.19929277289748826,
           "prior": 5917480,
           "priorDate": "2026-11-27"
         },
-        "2w": {
-          "delta": -31396,
-          "dir": "down",
-          "score": -0.3330551438158334,
-          "prior": 5923063,
-          "priorDate": "2026-11-20"
-        },
         "1m": {
-          "delta": -53743,
-          "dir": "down",
-          "score": -0.5701166579849132,
-          "prior": 5945410,
-          "priorDate": "2026-10-30"
+          "delta": -14502,
+          "dir": "flat",
+          "score": -0.15365749335740203,
+          "prior": 5913173,
+          "priorDate": "2026-11-06"
         },
         "3m": {
-          "delta": -20511,
+          "delta": -12566,
           "dir": "flat",
-          "score": -0.21758485331910304,
-          "prior": 5912178,
-          "priorDate": "2026-09-04"
+          "score": -0.13314439811950862,
+          "prior": 5911237,
+          "priorDate": "2026-09-11"
         },
         "6m": {
-          "delta": -244650,
+          "delta": -236962,
           "dir": "down",
           "score": -1.5,
-          "prior": 6136317,
-          "priorDate": "2026-06-05"
+          "prior": 6135633,
+          "priorDate": "2026-06-12"
         }
       },
       "status": "ok",
-      "staleDays": 11
+      "staleDays": 5
     },
     "JPNASSETS": {
       "id": "JPNASSETS",
@@ -1302,7 +1302,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 44
+      "staleDays": 45
     },
     "SOFR": {
       "id": "SOFR",
@@ -1324,9 +1324,9 @@
       "freshness": "live",
       "source": "NY Fed Markets",
       "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/sofr",
-      "latest": 4.13,
-      "asOf": "2026-12-11",
-      "n": 2172,
+      "latest": 4.14,
+      "asOf": "2026-12-14",
+      "n": 2173,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -1335,43 +1335,43 @@
       },
       "impulse": {
         "1w": {
-          "delta": 0.21999999999999975,
+          "delta": 0.22999999999999954,
           "dir": "up",
           "score": -1.5,
           "prior": 3.91,
-          "priorDate": "2026-12-04"
+          "priorDate": "2026-12-07"
         },
         "2w": {
-          "delta": 0.1499999999999999,
+          "delta": 0.10999999999999943,
           "dir": "up",
-          "score": -1.5,
-          "prior": 3.98,
-          "priorDate": "2026-11-27"
+          "score": -1.374999999999993,
+          "prior": 4.03,
+          "priorDate": "2026-11-30"
         },
         "1m": {
           "delta": 0.23999999999999977,
           "dir": "up",
           "score": -1.5,
-          "prior": 3.89,
-          "priorDate": "2026-11-10"
+          "prior": 3.9,
+          "priorDate": "2026-11-13"
         },
         "3m": {
-          "delta": 0.5099999999999998,
+          "delta": 0.5199999999999996,
           "dir": "up",
           "score": -1.5,
           "prior": 3.62,
-          "priorDate": "2026-09-11"
+          "priorDate": "2026-09-14"
         },
         "6m": {
-          "delta": 0.48,
+          "delta": 0.44999999999999973,
           "dir": "up",
           "score": -1.5,
-          "prior": 3.65,
-          "priorDate": "2026-06-12"
+          "prior": 3.69,
+          "priorDate": "2026-06-15"
         }
       },
       "status": "ok",
-      "staleDays": 4
+      "staleDays": 2
     },
     "EFFR": {
       "id": "EFFR",
@@ -1394,8 +1394,8 @@
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/DFF",
       "latest": 4.14,
-      "asOf": "2026-12-11",
-      "n": 13494,
+      "asOf": "2026-12-14",
+      "n": 13497,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -1408,39 +1408,39 @@
           "dir": "up",
           "score": -1.5,
           "prior": 3.89,
-          "priorDate": "2026-12-04"
+          "priorDate": "2026-12-07"
         },
         "2w": {
-          "delta": 0.2599999999999998,
+          "delta": 0.24999999999999956,
           "dir": "up",
           "score": -1.5,
-          "prior": 3.88,
-          "priorDate": "2026-11-27"
+          "prior": 3.89,
+          "priorDate": "2026-11-30"
         },
         "1m": {
           "delta": 0.2599999999999998,
           "dir": "up",
           "score": -1.5,
           "prior": 3.88,
-          "priorDate": "2026-11-11"
+          "priorDate": "2026-11-14"
         },
         "3m": {
           "delta": 0.5099999999999998,
           "dir": "up",
           "score": -1.5,
           "prior": 3.63,
-          "priorDate": "2026-09-11"
+          "priorDate": "2026-09-14"
         },
         "6m": {
-          "delta": 0.5199999999999996,
+          "delta": 0.5099999999999998,
           "dir": "up",
           "score": -1.5,
-          "prior": 3.62,
-          "priorDate": "2026-06-12"
+          "prior": 3.63,
+          "priorDate": "2026-06-15"
         }
       },
       "status": "ok",
-      "staleDays": 4
+      "staleDays": 2
     },
     "CPFF": {
       "id": "CPFF",
@@ -1463,8 +1463,8 @@
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/CPFF",
       "latest": 0.24,
-      "asOf": "2026-12-11",
-      "n": 6780,
+      "asOf": "2026-12-14",
+      "n": 6781,
       "anchor": {
         "kind": "cp_ff",
         "score": -0.05555555555555555,
@@ -1473,25 +1473,25 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.09000000000000002,
+          "delta": -0.10999999999999999,
           "dir": "down",
-          "score": 1.1250000000000002,
-          "prior": 0.33,
-          "priorDate": "2026-12-04"
+          "score": 1.3749999999999998,
+          "prior": 0.35,
+          "priorDate": "2026-12-07"
         },
         "2w": {
-          "delta": -0.25,
+          "delta": -0.13,
           "dir": "down",
           "score": 1.5,
-          "prior": 0.49,
-          "priorDate": "2026-11-23"
+          "prior": 0.37,
+          "priorDate": "2026-11-30"
         },
         "1m": {
-          "delta": 0.09,
-          "dir": "up",
-          "score": -1.125,
-          "prior": 0.15,
-          "priorDate": "2026-11-09"
+          "delta": 0.01999999999999999,
+          "dir": "flat",
+          "score": -0.24999999999999986,
+          "prior": 0.22,
+          "priorDate": "2026-11-12"
         },
         "3m": {
           "delta": -0.030000000000000027,
@@ -1509,7 +1509,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 4
+      "staleDays": 2
     },
     "DFEDTAR": {
       "id": "DFEDTAR",
@@ -1578,7 +1578,7 @@
         }
       },
       "status": "stale",
-      "staleDays": 6574
+      "staleDays": 6575
     },
     "DGS3MO": {
       "id": "DGS3MO",
@@ -1600,9 +1600,9 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/DGS3MO",
-      "latest": 4.37,
-      "asOf": "2026-12-11",
-      "n": 9242,
+      "latest": 4.39,
+      "asOf": "2026-12-14",
+      "n": 9243,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -1611,43 +1611,43 @@
       },
       "impulse": {
         "1w": {
-          "delta": 0.03000000000000025,
-          "dir": "up",
-          "score": -0.3750000000000031,
-          "prior": 4.34,
-          "priorDate": "2026-12-04"
+          "delta": 0.019999999999999574,
+          "dir": "flat",
+          "score": -0.24999999999999467,
+          "prior": 4.37,
+          "priorDate": "2026-12-07"
         },
         "2w": {
-          "delta": 0.020000000000000462,
+          "delta": 0.0699999999999994,
           "dir": "up",
-          "score": -0.2500000000000058,
-          "prior": 4.35,
-          "priorDate": "2026-11-27"
+          "score": -0.8749999999999925,
+          "prior": 4.32,
+          "priorDate": "2026-11-30"
         },
         "1m": {
-          "delta": 0.07000000000000028,
+          "delta": 0.0699999999999994,
           "dir": "up",
-          "score": -0.8750000000000036,
-          "prior": 4.3,
-          "priorDate": "2026-11-10"
+          "score": -0.8749999999999925,
+          "prior": 4.32,
+          "priorDate": "2026-11-13"
         },
         "3m": {
-          "delta": 0.2999999999999998,
+          "delta": 0.27999999999999936,
           "dir": "up",
           "score": -1.5,
-          "prior": 4.07,
-          "priorDate": "2026-09-11"
+          "prior": 4.11,
+          "priorDate": "2026-09-14"
         },
         "6m": {
-          "delta": 0.5900000000000003,
+          "delta": 0.5999999999999996,
           "dir": "up",
           "score": -1.5,
-          "prior": 3.78,
-          "priorDate": "2026-06-12"
+          "prior": 3.79,
+          "priorDate": "2026-06-15"
         }
       },
       "status": "ok",
-      "staleDays": 4
+      "staleDays": 2
     },
     "DGS2": {
       "id": "DGS2",
@@ -1669,54 +1669,54 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/DGS2",
-      "latest": 4.74,
-      "asOf": "2026-12-11",
-      "n": 9242,
+      "latest": 4.72,
+      "asOf": "2026-12-14",
+      "n": 9243,
       "anchor": {
         "kind": "real_rate",
-        "score": -0.6525883694412803,
-        "why": "trailing real short rate 1.48% (nominal 4.74 − core PCE 3.3)",
+        "score": -0.6392550361079467,
+        "why": "trailing real short rate 1.46% (nominal 4.72 − core PCE 3.3)",
         "votes": true
       },
       "impulse": {
         "1w": {
-          "delta": -0.04999999999999982,
+          "delta": -0.07000000000000028,
           "dir": "down",
-          "score": 0.6249999999999978,
+          "score": 0.8750000000000036,
           "prior": 4.79,
-          "priorDate": "2026-12-04"
+          "priorDate": "2026-12-07"
         },
         "2w": {
-          "delta": 0.04999999999999982,
-          "dir": "up",
-          "score": -0.6249999999999978,
-          "prior": 4.69,
-          "priorDate": "2026-11-27"
+          "delta": -0.020000000000000462,
+          "dir": "down",
+          "score": 0.2500000000000058,
+          "prior": 4.74,
+          "priorDate": "2026-11-30"
         },
         "1m": {
-          "delta": 0.009999999999999787,
-          "dir": "flat",
-          "score": -0.12499999999999734,
-          "prior": 4.73,
-          "priorDate": "2026-11-10"
+          "delta": -0.16000000000000014,
+          "dir": "down",
+          "score": 1.5,
+          "prior": 4.88,
+          "priorDate": "2026-11-13"
         },
         "3m": {
-          "delta": 0.11000000000000032,
+          "delta": 0.0699999999999994,
           "dir": "up",
-          "score": -1.375000000000004,
-          "prior": 4.63,
-          "priorDate": "2026-09-11"
+          "score": -0.8749999999999925,
+          "prior": 4.65,
+          "priorDate": "2026-09-14"
         },
         "6m": {
-          "delta": 0.6500000000000004,
+          "delta": 0.6499999999999995,
           "dir": "up",
           "score": -1.5,
-          "prior": 4.09,
-          "priorDate": "2026-06-12"
+          "prior": 4.07,
+          "priorDate": "2026-06-15"
         }
       },
       "status": "ok",
-      "staleDays": 4
+      "staleDays": 2
     },
     "DGS5": {
       "id": "DGS5",
@@ -1738,9 +1738,9 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/DGS5",
-      "latest": 4.73,
-      "asOf": "2026-12-11",
-      "n": 9242,
+      "latest": 4.7,
+      "asOf": "2026-12-14",
+      "n": 9243,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -1749,43 +1749,43 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.11999999999999922,
+          "delta": -0.13999999999999968,
           "dir": "down",
-          "score": 1.4999999999999902,
-          "prior": 4.85,
-          "priorDate": "2026-12-04"
+          "score": 1.5,
+          "prior": 4.84,
+          "priorDate": "2026-12-07"
         },
         "2w": {
-          "delta": -0.009999999999999787,
-          "dir": "flat",
-          "score": 0.12499999999999734,
-          "prior": 4.74,
-          "priorDate": "2026-11-27"
+          "delta": -0.05999999999999961,
+          "dir": "down",
+          "score": 0.7499999999999951,
+          "prior": 4.76,
+          "priorDate": "2026-11-30"
         },
         "1m": {
-          "delta": -0.07999999999999918,
+          "delta": -0.28000000000000025,
           "dir": "down",
-          "score": 0.9999999999999898,
-          "prior": 4.81,
-          "priorDate": "2026-11-10"
+          "score": 1.5,
+          "prior": 4.98,
+          "priorDate": "2026-11-13"
         },
         "3m": {
-          "delta": -0.04999999999999982,
+          "delta": -0.09999999999999964,
           "dir": "down",
-          "score": 0.6249999999999978,
-          "prior": 4.78,
-          "priorDate": "2026-09-11"
+          "score": 1.2499999999999956,
+          "prior": 4.8,
+          "priorDate": "2026-09-14"
         },
         "6m": {
           "delta": 0.5200000000000005,
           "dir": "up",
           "score": -1.5,
-          "prior": 4.21,
-          "priorDate": "2026-06-12"
+          "prior": 4.18,
+          "priorDate": "2026-06-15"
         }
       },
       "status": "ok",
-      "staleDays": 4
+      "staleDays": 2
     },
     "DGS10": {
       "id": "DGS10",
@@ -1807,9 +1807,9 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/DGS10",
-      "latest": 4.88,
-      "asOf": "2026-12-11",
-      "n": 9242,
+      "latest": 4.86,
+      "asOf": "2026-12-14",
+      "n": 9243,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -1818,43 +1818,43 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.1299999999999999,
+          "delta": -0.14999999999999947,
           "dir": "down",
           "score": 1.5,
           "prior": 5.01,
-          "priorDate": "2026-12-04"
+          "priorDate": "2026-12-07"
         },
         "2w": {
-          "delta": -0.0600000000000005,
+          "delta": -0.0699999999999994,
           "dir": "down",
-          "score": 0.7500000000000062,
-          "prior": 4.94,
-          "priorDate": "2026-11-27"
+          "score": 0.8749999999999925,
+          "prior": 4.93,
+          "priorDate": "2026-11-30"
         },
         "1m": {
-          "delta": -0.10000000000000053,
+          "delta": -0.29000000000000004,
           "dir": "down",
-          "score": 1.2500000000000067,
-          "prior": 4.98,
-          "priorDate": "2026-11-10"
+          "score": 1.5,
+          "prior": 5.15,
+          "priorDate": "2026-11-13"
         },
         "3m": {
-          "delta": -0.08000000000000007,
+          "delta": -0.10999999999999943,
           "dir": "down",
-          "score": 1.0000000000000009,
-          "prior": 4.96,
-          "priorDate": "2026-09-11"
+          "score": 1.374999999999993,
+          "prior": 4.97,
+          "priorDate": "2026-09-14"
         },
         "6m": {
-          "delta": 0.39999999999999947,
+          "delta": 0.39000000000000057,
           "dir": "up",
           "score": -1.5,
-          "prior": 4.48,
-          "priorDate": "2026-06-12"
+          "prior": 4.47,
+          "priorDate": "2026-06-15"
         }
       },
       "status": "ok",
-      "staleDays": 4
+      "staleDays": 2
     },
     "DGS30": {
       "id": "DGS30",
@@ -1876,9 +1876,9 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/DGS30",
-      "latest": 5.26,
-      "asOf": "2026-12-11",
-      "n": 9242,
+      "latest": 5.24,
+      "asOf": "2026-12-14",
+      "n": 9243,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -1887,43 +1887,43 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.11000000000000032,
+          "delta": -0.1299999999999999,
           "dir": "down",
-          "score": 1.3070342205323233,
+          "score": 1.5,
           "prior": 5.37,
-          "priorDate": "2026-12-04"
+          "priorDate": "2026-12-07"
         },
         "2w": {
-          "delta": -0.07000000000000028,
+          "delta": -0.0699999999999994,
           "dir": "down",
-          "score": 0.8317490494296612,
-          "prior": 5.33,
-          "priorDate": "2026-11-27"
+          "score": 0.83492366412213,
+          "prior": 5.31,
+          "priorDate": "2026-11-30"
         },
         "1m": {
-          "delta": -0.08999999999999986,
+          "delta": -0.22999999999999954,
           "dir": "down",
-          "score": 1.0693916349809869,
-          "prior": 5.35,
-          "priorDate": "2026-11-10"
+          "score": 1.5,
+          "prior": 5.47,
+          "priorDate": "2026-11-13"
         },
         "3m": {
-          "delta": -0.08999999999999986,
+          "delta": -0.09999999999999964,
           "dir": "down",
-          "score": 1.0693916349809869,
-          "prior": 5.35,
-          "priorDate": "2026-09-11"
+          "score": 1.192748091603049,
+          "prior": 5.34,
+          "priorDate": "2026-09-14"
         },
         "6m": {
-          "delta": 0.29000000000000004,
+          "delta": 0.27000000000000046,
           "dir": "up",
           "score": -1.5,
           "prior": 4.97,
-          "priorDate": "2026-06-12"
+          "priorDate": "2026-06-15"
         }
       },
       "status": "ok",
-      "staleDays": 4
+      "staleDays": 2
     },
     "T10Y2Y": {
       "id": "T10Y2Y",
@@ -1945,50 +1945,50 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/T10Y2Y",
-      "latest": 0.14,
-      "asOf": "2026-12-14",
-      "n": 9243,
+      "latest": 0.17,
+      "asOf": "2026-12-15",
+      "n": 9244,
       "anchor": {
         "kind": "curve",
-        "score": -0.2666666666666666,
-        "why": "2s10s 0.14 pp",
+        "score": -0.21666666666666667,
+        "why": "2s10s 0.17 pp",
         "votes": true
       },
       "impulse": {
         "1w": {
-          "delta": -0.07999999999999999,
-          "dir": "down",
-          "score": -0.9999999999999998,
-          "prior": 0.22,
-          "priorDate": "2026-12-07"
+          "delta": -0.009999999999999981,
+          "dir": "flat",
+          "score": -0.12499999999999976,
+          "prior": 0.18,
+          "priorDate": "2026-12-08"
         },
         "2w": {
           "delta": -0.04999999999999999,
           "dir": "down",
           "score": -0.6249999999999999,
-          "prior": 0.19,
-          "priorDate": "2026-11-30"
+          "prior": 0.22,
+          "priorDate": "2026-12-01"
         },
         "1m": {
-          "delta": -0.13,
+          "delta": -0.1,
           "dir": "down",
-          "score": -1.5,
+          "score": -1.25,
           "prior": 0.27,
           "priorDate": "2026-11-13"
         },
         "3m": {
-          "delta": -0.18,
+          "delta": -0.16,
           "dir": "down",
           "score": -1.5,
-          "prior": 0.32,
-          "priorDate": "2026-09-14"
+          "prior": 0.33,
+          "priorDate": "2026-09-15"
         },
         "6m": {
-          "delta": -0.26,
+          "delta": -0.21,
           "dir": "down",
           "score": -1.5,
-          "prior": 0.4,
-          "priorDate": "2026-06-15"
+          "prior": 0.38,
+          "priorDate": "2026-06-16"
         }
       },
       "status": "ok",
@@ -2014,9 +2014,9 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/T10Y3M",
-      "latest": 0.47,
-      "asOf": "2026-12-14",
-      "n": 9243,
+      "latest": 0.45,
+      "asOf": "2026-12-15",
+      "n": 9244,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -2025,39 +2025,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.17000000000000004,
+          "delta": -0.19,
           "dir": "down",
           "score": -1.5,
           "prior": 0.64,
-          "priorDate": "2026-12-07"
+          "priorDate": "2026-12-08"
         },
         "2w": {
-          "delta": -0.14,
+          "delta": -0.29,
           "dir": "down",
           "score": -1.5,
-          "prior": 0.61,
-          "priorDate": "2026-11-30"
+          "prior": 0.74,
+          "priorDate": "2026-12-01"
         },
         "1m": {
-          "delta": -0.36,
+          "delta": -0.37999999999999995,
           "dir": "down",
           "score": -1.5,
           "prior": 0.83,
           "priorDate": "2026-11-13"
         },
         "3m": {
-          "delta": -0.39,
+          "delta": -0.44,
           "dir": "down",
           "score": -1.5,
-          "prior": 0.86,
-          "priorDate": "2026-09-14"
+          "prior": 0.89,
+          "priorDate": "2026-09-15"
         },
         "6m": {
-          "delta": -0.21000000000000008,
+          "delta": -0.19,
           "dir": "down",
           "score": -1.5,
-          "prior": 0.68,
-          "priorDate": "2026-06-15"
+          "prior": 0.64,
+          "priorDate": "2026-06-16"
         }
       },
       "status": "ok",
@@ -2083,54 +2083,54 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/DFII5",
-      "latest": 2.64,
-      "asOf": "2026-12-11",
-      "n": 5990,
+      "latest": 2.63,
+      "asOf": "2026-12-14",
+      "n": 5991,
       "anchor": {
         "kind": "tips_real",
         "score": -1,
-        "why": "TIPS real yield 2.64%",
+        "why": "TIPS real yield 2.63%",
         "votes": true
       },
       "impulse": {
         "1w": {
-          "delta": -0.08999999999999986,
+          "delta": -0.10000000000000009,
           "dir": "down",
-          "score": 1.1249999999999982,
+          "score": 1.250000000000001,
           "prior": 2.73,
-          "priorDate": "2026-12-04"
+          "priorDate": "2026-12-07"
         },
         "2w": {
-          "delta": 0.06000000000000005,
+          "delta": 0.040000000000000036,
           "dir": "up",
-          "score": -0.7500000000000007,
-          "prior": 2.58,
-          "priorDate": "2026-11-27"
+          "score": -0.5000000000000004,
+          "prior": 2.59,
+          "priorDate": "2026-11-30"
         },
         "1m": {
-          "delta": 0.08000000000000007,
-          "dir": "up",
-          "score": -1.0000000000000009,
-          "prior": 2.56,
-          "priorDate": "2026-11-10"
+          "delta": -0.050000000000000266,
+          "dir": "down",
+          "score": 0.6250000000000033,
+          "prior": 2.68,
+          "priorDate": "2026-11-13"
         },
         "3m": {
-          "delta": 0.26000000000000023,
+          "delta": 0.22999999999999998,
           "dir": "up",
           "score": -1.5,
-          "prior": 2.38,
-          "priorDate": "2026-09-11"
+          "prior": 2.4,
+          "priorDate": "2026-09-14"
         },
         "6m": {
-          "delta": 0.8200000000000001,
+          "delta": 0.8499999999999999,
           "dir": "up",
           "score": -1.5,
-          "prior": 1.82,
-          "priorDate": "2026-06-12"
+          "prior": 1.78,
+          "priorDate": "2026-06-15"
         }
       },
       "status": "ok",
-      "staleDays": 4
+      "staleDays": 2
     },
     "DFII10": {
       "id": "DFII10",
@@ -2152,54 +2152,54 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/DFII10",
-      "latest": 2.79,
-      "asOf": "2026-12-11",
-      "n": 5990,
+      "latest": 2.78,
+      "asOf": "2026-12-14",
+      "n": 5991,
       "anchor": {
         "kind": "tips_real",
         "score": -1,
-        "why": "TIPS real yield 2.79%",
+        "why": "TIPS real yield 2.78%",
         "votes": true
       },
       "impulse": {
         "1w": {
-          "delta": -0.10999999999999988,
+          "delta": -0.11000000000000032,
           "dir": "down",
-          "score": 1.3749999999999984,
-          "prior": 2.9,
-          "priorDate": "2026-12-04"
+          "score": 1.375000000000004,
+          "prior": 2.89,
+          "priorDate": "2026-12-07"
         },
         "2w": {
           "delta": 0,
           "dir": "flat",
           "score": 0,
-          "prior": 2.79,
-          "priorDate": "2026-11-27"
+          "prior": 2.78,
+          "priorDate": "2026-11-30"
         },
         "1m": {
-          "delta": 0.010000000000000231,
-          "dir": "flat",
-          "score": -0.1250000000000029,
-          "prior": 2.78,
-          "priorDate": "2026-11-10"
+          "delta": -0.13000000000000034,
+          "dir": "down",
+          "score": 1.5,
+          "prior": 2.91,
+          "priorDate": "2026-11-13"
         },
         "3m": {
-          "delta": 0.18999999999999995,
+          "delta": 0.17999999999999972,
           "dir": "up",
           "score": -1.5,
           "prior": 2.6,
-          "priorDate": "2026-09-11"
+          "priorDate": "2026-09-14"
         },
         "6m": {
-          "delta": 0.6200000000000001,
+          "delta": 0.6299999999999999,
           "dir": "up",
           "score": -1.5,
-          "prior": 2.17,
-          "priorDate": "2026-06-12"
+          "prior": 2.15,
+          "priorDate": "2026-06-15"
         }
       },
       "status": "ok",
-      "staleDays": 4
+      "staleDays": 2
     },
     "T5YIE": {
       "id": "T5YIE",
@@ -2221,9 +2221,9 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/T5YIE",
-      "latest": 2.07,
-      "asOf": "2026-12-14",
-      "n": 5991,
+      "latest": 2.03,
+      "asOf": "2026-12-15",
+      "n": 5992,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -2232,39 +2232,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.040000000000000036,
-          "dir": "down",
-          "score": -0.5000000000000004,
-          "prior": 2.11,
-          "priorDate": "2026-12-07"
-        },
-        "2w": {
           "delta": -0.10000000000000009,
           "dir": "down",
           "score": -1.250000000000001,
-          "prior": 2.17,
-          "priorDate": "2026-11-30"
+          "prior": 2.13,
+          "priorDate": "2026-12-08"
+        },
+        "2w": {
+          "delta": -0.17000000000000037,
+          "dir": "down",
+          "score": -1.5,
+          "prior": 2.2,
+          "priorDate": "2026-12-01"
         },
         "1m": {
-          "delta": -0.22999999999999998,
+          "delta": -0.27,
           "dir": "down",
           "score": -1.5,
           "prior": 2.3,
           "priorDate": "2026-11-13"
         },
         "3m": {
-          "delta": -0.33000000000000007,
+          "delta": -0.38000000000000034,
           "dir": "down",
           "score": -1.5,
-          "prior": 2.4,
-          "priorDate": "2026-09-14"
+          "prior": 2.41,
+          "priorDate": "2026-09-15"
         },
         "6m": {
           "delta": -0.33000000000000007,
           "dir": "down",
           "score": -1.5,
-          "prior": 2.4,
-          "priorDate": "2026-06-15"
+          "prior": 2.36,
+          "priorDate": "2026-06-16"
         }
       },
       "status": "ok",
@@ -2290,9 +2290,9 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/T10YIE",
-      "latest": 2.08,
-      "asOf": "2026-12-14",
-      "n": 5991,
+      "latest": 2.07,
+      "asOf": "2026-12-15",
+      "n": 5992,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -2301,39 +2301,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.040000000000000036,
+          "delta": -0.06000000000000005,
           "dir": "down",
-          "score": -0.5000000000000004,
-          "prior": 2.12,
-          "priorDate": "2026-12-07"
+          "score": -0.7500000000000007,
+          "prior": 2.13,
+          "priorDate": "2026-12-08"
         },
         "2w": {
-          "delta": -0.06999999999999984,
+          "delta": -0.11000000000000032,
           "dir": "down",
-          "score": -0.874999999999998,
-          "prior": 2.15,
-          "priorDate": "2026-11-30"
+          "score": -1.375000000000004,
+          "prior": 2.18,
+          "priorDate": "2026-12-01"
         },
         "1m": {
-          "delta": -0.16000000000000014,
+          "delta": -0.17000000000000037,
           "dir": "down",
           "score": -1.5,
           "prior": 2.24,
           "priorDate": "2026-11-13"
         },
         "3m": {
-          "delta": -0.29000000000000004,
+          "delta": -0.31000000000000005,
           "dir": "down",
           "score": -1.5,
-          "prior": 2.37,
-          "priorDate": "2026-09-14"
+          "prior": 2.38,
+          "priorDate": "2026-09-15"
         },
         "6m": {
-          "delta": -0.23999999999999977,
+          "delta": -0.2200000000000002,
           "dir": "down",
           "score": -1.5,
-          "prior": 2.32,
-          "priorDate": "2026-06-15"
+          "prior": 2.29,
+          "priorDate": "2026-06-16"
         }
       },
       "status": "ok",
@@ -2359,50 +2359,50 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/T5YIFR",
-      "latest": 2.09,
-      "asOf": "2026-12-14",
-      "n": 5991,
+      "latest": 2.11,
+      "asOf": "2026-12-15",
+      "n": 5992,
       "anchor": {
         "kind": "bei_5y5y",
-        "score": -0.35,
+        "score": -0.31666666666666665,
         "why": "5y5y 2.1% — 2.3 is the CPI-equivalent of a 2% PCE target",
         "votes": true
       },
       "impulse": {
         "1w": {
-          "delta": -0.040000000000000036,
+          "delta": -0.020000000000000018,
           "dir": "flat",
-          "score": -0.1250000000000001,
+          "score": -0.06250000000000006,
           "prior": 2.13,
-          "priorDate": "2026-12-07"
+          "priorDate": "2026-12-08"
         },
         "2w": {
-          "delta": -0.040000000000000036,
+          "delta": -0.050000000000000266,
           "dir": "flat",
-          "score": -0.1250000000000001,
-          "prior": 2.13,
-          "priorDate": "2026-11-30"
+          "score": -0.15625000000000083,
+          "prior": 2.16,
+          "priorDate": "2026-12-01"
         },
         "1m": {
-          "delta": -0.0900000000000003,
-          "dir": "down",
-          "score": -0.28125000000000094,
+          "delta": -0.07000000000000028,
+          "dir": "flat",
+          "score": -0.2187500000000009,
           "prior": 2.18,
           "priorDate": "2026-11-13"
         },
         "3m": {
-          "delta": -0.25,
+          "delta": -0.2400000000000002,
           "dir": "down",
-          "score": -0.78125,
-          "prior": 2.34,
-          "priorDate": "2026-09-14"
+          "score": -0.7500000000000007,
+          "prior": 2.35,
+          "priorDate": "2026-09-15"
         },
         "6m": {
-          "delta": -0.15000000000000036,
+          "delta": -0.11000000000000032,
           "dir": "down",
-          "score": -0.4687500000000011,
-          "prior": 2.24,
-          "priorDate": "2026-06-15"
+          "score": -0.343750000000001,
+          "prior": 2.22,
+          "priorDate": "2026-06-16"
         }
       },
       "status": "ok",
@@ -2475,7 +2475,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 4
+      "staleDays": 5
     },
     "RBUSBIS": {
       "id": "RBUSBIS",
@@ -2544,7 +2544,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 75
+      "staleDays": 76
     },
     "IRLTLT01DEM156N": {
       "id": "IRLTLT01DEM156N",
@@ -2566,9 +2566,9 @@
       "freshness": "lagged",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/IRLTLT01DEM156N",
-      "latest": 3.4159090909,
-      "asOf": "2026-10-01",
-      "n": 442,
+      "latest": 3.2955,
+      "asOf": "2026-11-01",
+      "n": 443,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -2577,43 +2577,43 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.05818181820000001,
+          "delta": -0.12040909089999996,
           "dir": "down",
-          "score": 0.7272727275000002,
-          "prior": 3.4740909091,
-          "priorDate": "2026-09-01"
+          "score": 1.5,
+          "prior": 3.4159090909,
+          "priorDate": "2026-10-01"
         },
         "2w": {
-          "delta": -0.05818181820000001,
+          "delta": -0.12040909089999996,
           "dir": "down",
-          "score": 0.7272727275000002,
-          "prior": 3.4740909091,
-          "priorDate": "2026-09-01"
+          "score": 1.5,
+          "prior": 3.4159090909,
+          "priorDate": "2026-10-01"
         },
         "1m": {
-          "delta": -0.05818181820000001,
+          "delta": -0.12040909089999996,
           "dir": "down",
-          "score": 0.7272727275000002,
-          "prior": 3.4740909091,
-          "priorDate": "2026-09-01"
+          "score": 1.5,
+          "prior": 3.4159090909,
+          "priorDate": "2026-10-01"
         },
         "3m": {
-          "delta": 0.3454743082912999,
+          "delta": 0.10978571428571016,
           "dir": "up",
-          "score": -1.5,
-          "prior": 3.0704347826087,
-          "priorDate": "2026-07-01"
+          "score": -1.372321428571377,
+          "prior": 3.18571428571429,
+          "priorDate": "2026-08-01"
         },
         "6m": {
-          "delta": 0.41490909090000017,
+          "delta": 0.2490000000000001,
           "dir": "up",
           "score": -1.5,
-          "prior": 3.001,
-          "priorDate": "2026-04-01"
+          "prior": 3.0465,
+          "priorDate": "2026-05-01"
         }
       },
       "status": "ok",
-      "staleDays": 75
+      "staleDays": 45
     },
     "IRLTLT01GBM156N": {
       "id": "IRLTLT01GBM156N",
@@ -2635,9 +2635,9 @@
       "freshness": "lagged",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/IRLTLT01GBM156N",
-      "latest": 5.3393,
-      "asOf": "2026-10-01",
-      "n": 442,
+      "latest": 5.1974,
+      "asOf": "2026-11-01",
+      "n": 443,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -2646,43 +2646,43 @@
       },
       "impulse": {
         "1w": {
-          "delta": 0.09719999999999995,
-          "dir": "up",
-          "score": -1.137789597887363,
-          "prior": 5.2421,
-          "priorDate": "2026-09-01"
+          "delta": -0.1418999999999997,
+          "dir": "down",
+          "score": 1.5,
+          "prior": 5.3393,
+          "priorDate": "2026-10-01"
         },
         "2w": {
-          "delta": 0.09719999999999995,
-          "dir": "up",
-          "score": -1.137789597887363,
-          "prior": 5.2421,
-          "priorDate": "2026-09-01"
+          "delta": -0.1418999999999997,
+          "dir": "down",
+          "score": 1.5,
+          "prior": 5.3393,
+          "priorDate": "2026-10-01"
         },
         "1m": {
-          "delta": 0.09719999999999995,
-          "dir": "up",
-          "score": -1.137789597887363,
-          "prior": 5.2421,
-          "priorDate": "2026-09-01"
+          "delta": -0.1418999999999997,
+          "dir": "down",
+          "score": 1.5,
+          "prior": 5.3393,
+          "priorDate": "2026-10-01"
         },
         "3m": {
-          "delta": 0.40749999999999975,
+          "delta": 0.2088000000000001,
           "dir": "up",
           "score": -1.5,
-          "prior": 4.9318,
-          "priorDate": "2026-07-01"
+          "prior": 4.9886,
+          "priorDate": "2026-08-01"
         },
         "6m": {
-          "delta": 0.5185999999999993,
+          "delta": 0.2557999999999998,
           "dir": "up",
           "score": -1.5,
-          "prior": 4.8207,
-          "priorDate": "2026-04-01"
+          "prior": 4.9416,
+          "priorDate": "2026-05-01"
         }
       },
       "status": "ok",
-      "staleDays": 75
+      "staleDays": 45
     },
     "IRLTLT01JPM156N": {
       "id": "IRLTLT01JPM156N",
@@ -2704,9 +2704,9 @@
       "freshness": "lagged",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/IRLTLT01JPM156N",
-      "latest": 2.755,
-      "asOf": "2026-10-01",
-      "n": 442,
+      "latest": 2.64,
+      "asOf": "2026-11-01",
+      "n": 443,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -2715,43 +2715,43 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.29499999999999993,
+          "delta": -0.11499999999999977,
           "dir": "down",
-          "score": 1.5,
-          "prior": 3.05,
-          "priorDate": "2026-09-01"
+          "score": 1.4374999999999971,
+          "prior": 2.755,
+          "priorDate": "2026-10-01"
         },
         "2w": {
-          "delta": -0.29499999999999993,
+          "delta": -0.11499999999999977,
           "dir": "down",
-          "score": 1.5,
-          "prior": 3.05,
-          "priorDate": "2026-09-01"
+          "score": 1.4374999999999971,
+          "prior": 2.755,
+          "priorDate": "2026-10-01"
         },
         "1m": {
-          "delta": -0.29499999999999993,
+          "delta": -0.11499999999999977,
           "dir": "down",
-          "score": 1.5,
-          "prior": 3.05,
-          "priorDate": "2026-09-01"
+          "score": 1.4374999999999971,
+          "prior": 2.755,
+          "priorDate": "2026-10-01"
         },
         "3m": {
-          "delta": -0.03500000000000014,
+          "delta": -0.2999999999999998,
           "dir": "down",
-          "score": 0.4375000000000018,
-          "prior": 2.79,
-          "priorDate": "2026-07-01"
+          "score": 1.5,
+          "prior": 2.94,
+          "priorDate": "2026-08-01"
         },
         "6m": {
-          "delta": 0.23999999999999977,
-          "dir": "up",
-          "score": -1.5,
-          "prior": 2.515,
-          "priorDate": "2026-04-01"
+          "delta": -0.009999999999999787,
+          "dir": "flat",
+          "score": 0.12499999999999734,
+          "prior": 2.65,
+          "priorDate": "2026-05-01"
         }
       },
       "status": "ok",
-      "staleDays": 75
+      "staleDays": 45
     },
     "DE10Y": {
       "id": "DE10Y",
@@ -2773,9 +2773,9 @@
       "freshness": "live",
       "source": "Deutsche Bundesbank",
       "sourceUrl": "https://www.bundesbank.de/en/statistics/money-and-capital-markets/interest-rates-and-yields/daily-term-structure-on-listed-federal-securities-651570",
-      "latest": 3.16,
-      "asOf": "2026-12-14",
-      "n": 7452,
+      "latest": 3.14,
+      "asOf": "2026-12-15",
+      "n": 7453,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -2784,39 +2784,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.09999999999999964,
+          "delta": -0.10999999999999988,
           "dir": "down",
-          "score": 1.2499999999999956,
-          "prior": 3.26,
-          "priorDate": "2026-12-07"
+          "score": 1.3749999999999984,
+          "prior": 3.25,
+          "priorDate": "2026-12-08"
         },
         "2w": {
-          "delta": -0.1499999999999999,
+          "delta": -0.18999999999999995,
           "dir": "down",
           "score": 1.5,
-          "prior": 3.31,
-          "priorDate": "2026-11-30"
+          "prior": 3.33,
+          "priorDate": "2026-12-01"
         },
         "1m": {
-          "delta": -0.25,
+          "delta": -0.27,
           "dir": "down",
           "score": 1.5,
           "prior": 3.41,
           "priorDate": "2026-11-13"
         },
         "3m": {
-          "delta": -0.3899999999999997,
+          "delta": -0.43999999999999995,
           "dir": "down",
           "score": 1.5,
-          "prior": 3.55,
-          "priorDate": "2026-09-14"
+          "prior": 3.58,
+          "priorDate": "2026-09-15"
         },
         "6m": {
           "delta": 0.16000000000000014,
           "dir": "up",
           "score": -1.5,
-          "prior": 3,
-          "priorDate": "2026-06-15"
+          "prior": 2.98,
+          "priorDate": "2026-06-16"
         }
       },
       "status": "ok",
@@ -2889,7 +2889,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 4
+      "staleDays": 5
     },
     "JP10Y": {
       "id": "JP10Y",
@@ -2911,9 +2911,9 @@
       "freshness": "live",
       "source": "Japan Ministry of Finance",
       "sourceUrl": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/index.htm",
-      "latest": 2.591,
-      "asOf": "2026-12-14",
-      "n": 9998,
+      "latest": 2.621,
+      "asOf": "2026-12-15",
+      "n": 9999,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -2922,39 +2922,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.17999999999999972,
+          "delta": -0.0990000000000002,
           "dir": "down",
-          "score": 1.5,
-          "prior": 2.771,
-          "priorDate": "2026-12-07"
+          "score": 1.2375000000000025,
+          "prior": 2.72,
+          "priorDate": "2026-12-08"
         },
         "2w": {
-          "delta": -0.11899999999999977,
+          "delta": -0.1030000000000002,
           "dir": "down",
-          "score": 1.4874999999999972,
-          "prior": 2.71,
-          "priorDate": "2026-11-30"
+          "score": 1.2875000000000025,
+          "prior": 2.724,
+          "priorDate": "2026-12-01"
         },
         "1m": {
-          "delta": -0.30799999999999983,
+          "delta": -0.278,
           "dir": "down",
           "score": 1.5,
           "prior": 2.899,
           "priorDate": "2026-11-13"
         },
         "3m": {
-          "delta": -0.3969999999999998,
+          "delta": -0.40700000000000003,
           "dir": "down",
           "score": 1.5,
-          "prior": 2.988,
-          "priorDate": "2026-09-14"
+          "prior": 3.028,
+          "priorDate": "2026-09-15"
         },
         "6m": {
-          "delta": 0.002000000000000224,
-          "dir": "flat",
-          "score": -0.025000000000002798,
-          "prior": 2.589,
-          "priorDate": "2026-06-15"
+          "delta": -0.03399999999999981,
+          "dir": "down",
+          "score": 0.4249999999999976,
+          "prior": 2.655,
+          "priorDate": "2026-06-16"
         }
       },
       "status": "ok",
@@ -3027,7 +3027,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 1
+      "staleDays": 2
     },
     "DXY": {
       "id": "DXY",
@@ -3049,9 +3049,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/DX-Y.NYB",
-      "latest": 105.93599700927734,
-      "asOf": "2026-12-15",
-      "n": 11965,
+      "latest": 106.04000091552734,
+      "asOf": "2026-12-16",
+      "n": 11966,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -3060,39 +3060,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": 1.1959991455078125,
+          "delta": 1.3899993896484375,
           "dir": "up",
-          "score": -0.7056142265569281,
-          "prior": 104.73999786376953,
-          "priorDate": "2026-12-08"
+          "score": -0.8192659477835437,
+          "prior": 104.6500015258789,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": 1.2159957885742188,
+          "delta": 1.2000045776367188,
           "dir": "up",
-          "score": -0.717411823473309,
-          "prior": 104.72000122070312,
-          "priorDate": "2026-12-01"
+          "score": -0.7072829635492082,
+          "prior": 104.83999633789062,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": 2.5259933471679688,
+          "delta": 2.4899978637695312,
           "dir": "up",
-          "score": -1.4902827051712382,
-          "prior": 103.41000366210938,
-          "priorDate": "2026-11-13"
+          "score": -1.4676052917951992,
+          "prior": 103.55000305175781,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": 6.2859954833984375,
+          "delta": 5.730003356933594,
           "dir": "up",
           "score": -1.5,
-          "prior": 99.6500015258789,
-          "priorDate": "2026-09-15"
+          "prior": 100.30999755859375,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": 6.39599609375,
+          "delta": 5.950004577636719,
           "dir": "up",
           "score": -1.5,
-          "prior": 99.54000091552734,
-          "priorDate": "2026-06-16"
+          "prior": 100.08999633789062,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -3118,9 +3118,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/EURUSD=X",
-      "latest": 1.0743446350097656,
-      "asOf": "2026-12-15",
-      "n": 5989,
+      "latest": 1.0739984512329102,
+      "asOf": "2026-12-16",
+      "n": 5990,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -3129,39 +3129,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.012800931930541992,
+          "delta": -0.012603759765625,
           "dir": "flat",
-          "score": -0.1600116491317749,
-          "prior": 1.0871455669403076,
-          "priorDate": "2026-12-08"
+          "score": -0.1575469970703125,
+          "prior": 1.0866022109985352,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -0.013948678970336914,
+          "delta": -0.011848688125610352,
           "dir": "flat",
-          "score": -0.17435848712921143,
-          "prior": 1.0882933139801025,
-          "priorDate": "2026-12-01"
+          "score": -0.1481086015701294,
+          "prior": 1.0858471393585205,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -0.02879929542541504,
+          "delta": -0.028488755226135254,
           "dir": "down",
-          "score": -0.359991192817688,
-          "prior": 1.1031439304351807,
-          "priorDate": "2026-11-15"
+          "score": -0.3561094403266907,
+          "prior": 1.1024872064590454,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -0.07941722869873047,
+          "delta": -0.07298779487609863,
           "dir": "down",
-          "score": -0.9927153587341309,
-          "prior": 1.153761863708496,
-          "priorDate": "2026-09-15"
+          "score": -0.9123474359512329,
+          "prior": 1.1469862461090088,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -0.08665060997009277,
+          "delta": -0.07673633098602295,
           "dir": "down",
-          "score": -1.0831326246261597,
-          "prior": 1.1609952449798584,
-          "priorDate": "2026-06-16"
+          "score": -0.9592041373252869,
+          "prior": 1.150734782218933,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -3187,9 +3187,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/JPY=X",
-      "latest": 161.87399291992188,
-      "asOf": "2026-12-15",
-      "n": 7825,
+      "latest": 162.0570068359375,
+      "asOf": "2026-12-16",
+      "n": 7826,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -3198,39 +3198,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": 1.5419921875,
+          "delta": 1.3230133056640625,
           "dir": "up",
-          "score": -0.5953674829435134,
-          "prior": 160.33200073242188,
-          "priorDate": "2026-12-08"
+          "score": -0.5102422488138111,
+          "prior": 160.73399353027344,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": 2.26300048828125,
+          "delta": 1.3470001220703125,
           "dir": "up",
-          "score": -0.8737507981751365,
-          "prior": 159.61099243164062,
-          "priorDate": "2026-12-01"
+          "score": -0.5194931664671795,
+          "prior": 160.7100067138672,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": 2.308990478515625,
+          "delta": 2.277008056640625,
           "dir": "up",
-          "score": -0.8915076616329395,
-          "prior": 159.56500244140625,
-          "priorDate": "2026-11-15"
+          "score": -0.878166308995903,
+          "prior": 159.77999877929688,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": 6.6079864501953125,
+          "delta": 6.042999267578125,
           "dir": "up",
           "score": -1.5,
-          "prior": 155.26600646972656,
-          "priorDate": "2026-09-15"
+          "prior": 156.01400756835938,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": 1.454986572265625,
+          "delta": 1.457000732421875,
           "dir": "up",
-          "score": -0.5617743723143186,
-          "prior": 160.41900634765625,
-          "priorDate": "2026-06-16"
+          "score": -0.561916744942455,
+          "prior": 160.60000610351562,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -3256,9 +3256,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/USDCNY=X",
-      "latest": 6.686100006103516,
-      "asOf": "2026-12-15",
-      "n": 6406,
+      "latest": 6.707600116729736,
+      "asOf": "2026-12-16",
+      "n": 6407,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -3267,39 +3267,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": 0.019999980926513672,
-          "dir": "flat",
-          "score": -0.18695484763405015,
-          "prior": 6.666100025177002,
-          "priorDate": "2026-12-08"
+          "delta": 0.033299922943115234,
+          "dir": "up",
+          "score": -0.3102816428716095,
+          "prior": 6.674300193786621,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": 0.022099971771240234,
-          "dir": "flat",
-          "score": -0.20658503977529796,
-          "prior": 6.664000034332275,
-          "priorDate": "2026-12-01"
+          "delta": 0.044300079345703125,
+          "dir": "up",
+          "score": -0.4127787749601777,
+          "prior": 6.663300037384033,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": 0.015600204467773438,
-          "dir": "flat",
-          "score": -0.14582683153793444,
-          "prior": 6.670499801635742,
-          "priorDate": "2026-11-15"
+          "delta": 0.03660011291503906,
+          "dir": "up",
+          "score": -0.34103211541853307,
+          "prior": 6.671000003814697,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -0.025100231170654297,
+          "delta": 0.0016002655029296875,
           "dir": "flat",
-          "score": 0.23463071846574554,
-          "prior": 6.71120023727417,
-          "priorDate": "2026-09-15"
+          "score": -0.014910935683784942,
+          "prior": 6.705999851226807,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -0.07109975814819336,
+          "delta": -0.049599647521972656,
           "dir": "down",
-          "score": 0.6646228564044134,
+          "score": 0.46215903097614486,
           "prior": 6.757199764251709,
-          "priorDate": "2026-06-16"
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -3325,9 +3325,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/GBPUSD=X",
-      "latest": 1.2835488319396973,
-      "asOf": "2026-12-15",
-      "n": 6010,
+      "latest": 1.281443476676941,
+      "asOf": "2026-12-16",
+      "n": 6011,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -3336,39 +3336,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.016283392906188965,
-          "dir": "flat",
-          "score": -0.20354241132736206,
-          "prior": 1.2998322248458862,
-          "priorDate": "2026-12-08"
+          "delta": -0.020199179649353027,
+          "dir": "down",
+          "score": -0.25248974561691284,
+          "prior": 1.301642656326294,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -0.020572185516357422,
+          "delta": -0.02008068561553955,
           "dir": "down",
-          "score": -0.2571523189544678,
-          "prior": 1.3041210174560547,
-          "priorDate": "2026-12-01"
+          "score": -0.2510085701942444,
+          "prior": 1.3015241622924805,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -0.03883516788482666,
+          "delta": -0.0402064323425293,
           "dir": "down",
-          "score": -0.48543959856033325,
-          "prior": 1.322383999824524,
-          "priorDate": "2026-11-15"
+          "score": -0.5025804042816162,
+          "prior": 1.3216499090194702,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -0.06379687786102295,
+          "delta": -0.056850552558898926,
           "dir": "down",
-          "score": -0.7974609732627869,
-          "prior": 1.3473457098007202,
-          "priorDate": "2026-09-15"
+          "score": -0.7106319069862366,
+          "prior": 1.3382940292358398,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -0.059093594551086426,
+          "delta": -0.04867982864379883,
           "dir": "down",
-          "score": -0.7386699318885803,
-          "prior": 1.3426424264907837,
-          "priorDate": "2026-06-16"
+          "score": -0.6084978580474854,
+          "prior": 1.3301233053207397,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -3394,9 +3394,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/AUDUSD=X",
-      "latest": 0.6446622014045715,
-      "asOf": "2026-12-15",
-      "n": 5380,
+      "latest": 0.6415191292762756,
+      "asOf": "2026-12-16",
+      "n": 5381,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -3405,39 +3405,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.01333773136138916,
+          "delta": -0.016180872917175293,
           "dir": "flat",
-          "score": -0.1667216420173645,
-          "prior": 0.6579999327659607,
-          "priorDate": "2026-12-08"
+          "score": -0.20226091146469116,
+          "prior": 0.6577000021934509,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -0.016709089279174805,
-          "dir": "flat",
-          "score": -0.20886361598968506,
-          "prior": 0.6613712906837463,
-          "priorDate": "2026-12-01"
+          "delta": -0.02077198028564453,
+          "dir": "down",
+          "score": -0.25964975357055664,
+          "prior": 0.6622911095619202,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -0.033074140548706055,
+          "delta": -0.036380767822265625,
           "dir": "down",
-          "score": -0.4134267568588257,
-          "prior": 0.6777363419532776,
-          "priorDate": "2026-11-15"
+          "score": -0.4547595977783203,
+          "prior": 0.6778998970985413,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -0.06788796186447144,
+          "delta": -0.0672910213470459,
           "dir": "down",
-          "score": -0.8485995233058929,
-          "prior": 0.712550163269043,
-          "priorDate": "2026-09-15"
+          "score": -0.8411377668380737,
+          "prior": 0.7088101506233215,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -0.06188780069351196,
+          "delta": -0.06033080816268921,
           "dir": "down",
-          "score": -0.7735975086688995,
-          "prior": 0.7065500020980835,
-          "priorDate": "2026-06-16"
+          "score": -0.7541351020336151,
+          "prior": 0.7018499374389648,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -3463,9 +3463,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/MXN=X",
-      "latest": 19.7810001373291,
-      "asOf": "2026-12-15",
-      "n": 6013,
+      "latest": 19.895790100097656,
+      "asOf": "2026-12-16",
+      "n": 6014,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -3474,39 +3474,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.05069923400878906,
+          "delta": 0.02671051025390625,
           "dir": "flat",
-          "score": 0.16018917666198274,
-          "prior": 19.83169937133789,
-          "priorDate": "2026-12-08"
+          "score": -0.08390754438351994,
+          "prior": 19.86907958984375,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": 0.10160064697265625,
+          "delta": 0.2383899688720703,
           "dir": "up",
-          "score": -0.32101715745948217,
-          "prior": 19.679399490356445,
-          "priorDate": "2026-12-01"
+          "score": -0.7488706394440331,
+          "prior": 19.657400131225586,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": 1.2609996795654297,
+          "delta": 1.3699607849121094,
           "dir": "up",
           "score": -1.5,
-          "prior": 18.520000457763672,
-          "priorDate": "2026-11-15"
+          "prior": 18.525829315185547,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": 2.6345996856689453,
+          "delta": 2.6555099487304688,
           "dir": "up",
           "score": -1.5,
-          "prior": 17.146400451660156,
-          "priorDate": "2026-09-15"
+          "prior": 17.240280151367188,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": 2.5744895935058594,
+          "delta": 2.5980892181396484,
           "dir": "up",
           "score": -1.5,
-          "prior": 17.206510543823242,
-          "priorDate": "2026-06-16"
+          "prior": 17.297700881958008,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -3579,7 +3579,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 44
+      "staleDays": 45
     },
     "INDPRO": {
       "id": "INDPRO",
@@ -3648,7 +3648,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 75
+      "staleDays": 76
     },
     "PAYEMS": {
       "id": "PAYEMS",
@@ -3717,7 +3717,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 44
+      "staleDays": 45
     },
     "UNRATE": {
       "id": "UNRATE",
@@ -3786,7 +3786,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 44
+      "staleDays": 45
     },
     "EA_UNRATE": {
       "id": "EA_UNRATE",
@@ -3808,9 +3808,9 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/LRHUTTTTATM156S",
-      "latest": 6.3,
-      "asOf": "2026-09-01",
-      "n": 405,
+      "latest": 6.6,
+      "asOf": "2026-10-01",
+      "n": 406,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -3819,43 +3819,43 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.40000000000000036,
-          "dir": "down",
-          "score": 1.5,
-          "prior": 6.7,
-          "priorDate": "2026-08-01"
+          "delta": 0.1999999999999993,
+          "dir": "up",
+          "score": -1.5,
+          "prior": 6.4,
+          "priorDate": "2026-09-01"
         },
         "2w": {
-          "delta": -0.40000000000000036,
-          "dir": "down",
-          "score": 1.5,
-          "prior": 6.7,
-          "priorDate": "2026-08-01"
+          "delta": 0.1999999999999993,
+          "dir": "up",
+          "score": -1.5,
+          "prior": 6.4,
+          "priorDate": "2026-09-01"
         },
         "1m": {
-          "delta": -0.40000000000000036,
-          "dir": "down",
-          "score": 1.5,
-          "prior": 6.7,
-          "priorDate": "2026-08-01"
+          "delta": 0.1999999999999993,
+          "dir": "up",
+          "score": -1.5,
+          "prior": 6.4,
+          "priorDate": "2026-09-01"
         },
         "3m": {
-          "delta": 0.5,
+          "delta": 0.39999999999999947,
           "dir": "up",
           "score": -1.5,
-          "prior": 5.8,
-          "priorDate": "2026-06-01"
+          "prior": 6.2,
+          "priorDate": "2026-07-01"
         },
         "6m": {
-          "delta": 0.5999999999999996,
+          "delta": 0.6999999999999993,
           "dir": "up",
           "score": -1.5,
-          "prior": 5.7,
-          "priorDate": "2026-03-01"
+          "prior": 5.9,
+          "priorDate": "2026-04-01"
         }
       },
       "status": "ok",
-      "staleDays": 105
+      "staleDays": 76
     },
     "JP_UNRATE": {
       "id": "JP_UNRATE",
@@ -3878,8 +3878,8 @@
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/LRHUTTTTJPM156S",
       "latest": 2.4,
-      "asOf": "2026-09-01",
-      "n": 441,
+      "asOf": "2026-10-01",
+      "n": 442,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -3888,43 +3888,43 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.10000000000000009,
-          "dir": "down",
-          "score": 1.250000000000001,
-          "prior": 2.5,
-          "priorDate": "2026-08-01"
+          "delta": 0,
+          "dir": "flat",
+          "score": 0,
+          "prior": 2.4,
+          "priorDate": "2026-09-01"
         },
         "2w": {
-          "delta": -0.10000000000000009,
-          "dir": "down",
-          "score": 1.250000000000001,
-          "prior": 2.5,
-          "priorDate": "2026-08-01"
+          "delta": 0,
+          "dir": "flat",
+          "score": 0,
+          "prior": 2.4,
+          "priorDate": "2026-09-01"
         },
         "1m": {
-          "delta": -0.10000000000000009,
-          "dir": "down",
-          "score": 1.250000000000001,
-          "prior": 2.5,
-          "priorDate": "2026-08-01"
+          "delta": 0,
+          "dir": "flat",
+          "score": 0,
+          "prior": 2.4,
+          "priorDate": "2026-09-01"
         },
         "3m": {
+          "delta": 0,
+          "dir": "flat",
+          "score": 0,
+          "prior": 2.4,
+          "priorDate": "2026-07-01"
+        },
+        "6m": {
           "delta": -0.10000000000000009,
           "dir": "down",
           "score": 1.250000000000001,
           "prior": 2.5,
-          "priorDate": "2026-06-01"
-        },
-        "6m": {
-          "delta": -0.30000000000000027,
-          "dir": "down",
-          "score": 1.5,
-          "prior": 2.7,
-          "priorDate": "2026-03-01"
+          "priorDate": "2026-04-01"
         }
       },
       "status": "ok",
-      "staleDays": 105
+      "staleDays": 76
     },
     "ICSA": {
       "id": "ICSA",
@@ -3993,7 +3993,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 10
+      "staleDays": 11
     },
     "CCSA": {
       "id": "CCSA",
@@ -4062,7 +4062,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 17
+      "staleDays": 18
     },
     "JTSJOL": {
       "id": "JTSJOL",
@@ -4131,7 +4131,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 75
+      "staleDays": 76
     },
     "JTSQUR": {
       "id": "JTSQUR",
@@ -4200,7 +4200,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 75
+      "staleDays": 76
     },
     "CES0500000003": {
       "id": "CES0500000003",
@@ -4269,7 +4269,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 44
+      "staleDays": 45
     },
     "RSAFS": {
       "id": "RSAFS",
@@ -4338,7 +4338,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 75
+      "staleDays": 76
     },
     "DGORDER": {
       "id": "DGORDER",
@@ -4407,7 +4407,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 75
+      "staleDays": 76
     },
     "HOUST": {
       "id": "HOUST",
@@ -4476,7 +4476,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 75
+      "staleDays": 76
     },
     "PERMIT": {
       "id": "PERMIT",
@@ -4545,7 +4545,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 75
+      "staleDays": 76
     },
     "CPIAUCSL": {
       "id": "CPIAUCSL",
@@ -4614,7 +4614,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 44
+      "staleDays": 45
     },
     "CPILFESL": {
       "id": "CPILFESL",
@@ -4683,7 +4683,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 44
+      "staleDays": 45
     },
     "PCEPI": {
       "id": "PCEPI",
@@ -4752,7 +4752,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 75
+      "staleDays": 76
     },
     "PCEPILFE": {
       "id": "PCEPILFE",
@@ -4821,7 +4821,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 75
+      "staleDays": 76
     },
     "MICH": {
       "id": "MICH",
@@ -4890,7 +4890,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 75
+      "staleDays": 76
     },
     "GDPC1": {
       "id": "GDPC1",
@@ -4959,7 +4959,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 167
+      "staleDays": 168
     },
     "GDP": {
       "id": "GDP",
@@ -5028,7 +5028,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 167
+      "staleDays": 168
     },
     "COPPER": {
       "id": "COPPER",
@@ -5050,9 +5050,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/HG=F",
-      "latest": 5.303999900817871,
-      "asOf": "2026-12-15",
-      "n": 6604,
+      "latest": 5.338500022888184,
+      "asOf": "2026-12-16",
+      "n": 6605,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -5061,39 +5061,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.1985001564025879,
+          "delta": -0.23999977111816406,
           "dir": "down",
           "score": -1.5,
-          "prior": 5.502500057220459,
-          "priorDate": "2026-12-08"
+          "prior": 5.578499794006348,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -0.20000028610229492,
+          "delta": -0.2505002021789551,
           "dir": "down",
           "score": -1.5,
-          "prior": 5.504000186920166,
-          "priorDate": "2026-12-01"
+          "prior": 5.589000225067139,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -0.7755002975463867,
+          "delta": -0.6589999198913574,
           "dir": "down",
           "score": -1.5,
-          "prior": 6.079500198364258,
-          "priorDate": "2026-11-13"
+          "prior": 5.997499942779541,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -1.064500331878662,
+          "delta": -1.0929999351501465,
           "dir": "down",
           "score": -1.5,
-          "prior": 6.368500232696533,
-          "priorDate": "2026-09-15"
+          "prior": 6.43149995803833,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -1.184999942779541,
+          "delta": -1.1430001258850098,
           "dir": "down",
           "score": -1.5,
-          "prior": 6.488999843597412,
-          "priorDate": "2026-06-16"
+          "prior": 6.481500148773193,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -5166,7 +5166,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 0
+      "staleDays": 1
     },
     "BAMLH0A0HYM2": {
       "id": "BAMLH0A0HYM2",
@@ -5188,54 +5188,54 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "latest": 3.8,
-      "asOf": "2026-12-11",
-      "n": 854,
+      "latest": 3.85,
+      "asOf": "2026-12-14",
+      "n": 855,
       "anchor": {
         "kind": "hy",
-        "score": 0.13333333333333341,
-        "why": "High-yield OAS 3.8% — 2.5 is cycle tights, 4 is typical, 6.5 is stress",
+        "score": 0.09999999999999998,
+        "why": "High-yield OAS 3.9% — 2.5 is cycle tights, 4 is typical, 6.5 is stress",
         "votes": true
       },
       "impulse": {
         "1w": {
+          "delta": 0.2200000000000002,
+          "dir": "up",
+          "score": -0.6875000000000006,
+          "prior": 3.63,
+          "priorDate": "2026-12-07"
+        },
+        "2w": {
           "delta": 0.25,
           "dir": "up",
           "score": -0.78125,
-          "prior": 3.55,
-          "priorDate": "2026-12-04"
-        },
-        "2w": {
-          "delta": 0.11999999999999966,
-          "dir": "up",
-          "score": -0.37499999999999895,
-          "prior": 3.68,
-          "priorDate": "2026-11-27"
+          "prior": 3.6,
+          "priorDate": "2026-11-30"
         },
         "1m": {
-          "delta": 0.5,
+          "delta": 0.6200000000000001,
           "dir": "up",
           "score": -1.5,
-          "prior": 3.3,
-          "priorDate": "2026-11-11"
+          "prior": 3.23,
+          "priorDate": "2026-11-13"
         },
         "3m": {
-          "delta": 1.15,
-          "dir": "up",
-          "score": -1.5,
-          "prior": 2.65,
-          "priorDate": "2026-09-11"
-        },
-        "6m": {
-          "delta": 1.0899999999999999,
+          "delta": 1.1400000000000001,
           "dir": "up",
           "score": -1.5,
           "prior": 2.71,
-          "priorDate": "2026-06-12"
+          "priorDate": "2026-09-14"
+        },
+        "6m": {
+          "delta": 1.19,
+          "dir": "up",
+          "score": -1.5,
+          "prior": 2.66,
+          "priorDate": "2026-06-15"
         }
       },
       "status": "ok",
-      "staleDays": 4
+      "staleDays": 2
     },
     "BAMLC0A0CM": {
       "id": "BAMLC0A0CM",
@@ -5257,9 +5257,9 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
-      "latest": 0.99,
-      "asOf": "2026-12-11",
-      "n": 853,
+      "latest": 1.01,
+      "asOf": "2026-12-14",
+      "n": 854,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -5271,40 +5271,40 @@
           "delta": 0.050000000000000044,
           "dir": "up",
           "score": -0.6250000000000006,
-          "prior": 0.94,
-          "priorDate": "2026-12-04"
+          "prior": 0.96,
+          "priorDate": "2026-12-07"
         },
         "2w": {
-          "delta": 0.020000000000000018,
+          "delta": 0.050000000000000044,
           "dir": "up",
-          "score": -0.2500000000000002,
-          "prior": 0.97,
-          "priorDate": "2026-11-27"
+          "score": -0.6250000000000006,
+          "prior": 0.96,
+          "priorDate": "2026-11-30"
         },
         "1m": {
-          "delta": 0.08999999999999997,
+          "delta": 0.12,
           "dir": "up",
-          "score": -1.1249999999999996,
-          "prior": 0.9,
-          "priorDate": "2026-11-11"
+          "score": -1.5,
+          "prior": 0.89,
+          "priorDate": "2026-11-13"
         },
         "3m": {
-          "delta": 0.18999999999999995,
+          "delta": 0.20999999999999996,
           "dir": "up",
           "score": -1.5,
           "prior": 0.8,
-          "priorDate": "2026-09-11"
+          "priorDate": "2026-09-14"
         },
         "6m": {
-          "delta": 0.25,
+          "delta": 0.28,
           "dir": "up",
           "score": -1.5,
-          "prior": 0.74,
-          "priorDate": "2026-06-12"
+          "prior": 0.73,
+          "priorDate": "2026-06-15"
         }
       },
       "status": "ok",
-      "staleDays": 4
+      "staleDays": 2
     },
     "NFCI": {
       "id": "NFCI",
@@ -5373,7 +5373,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 11
+      "staleDays": 12
     },
     "ANFCI": {
       "id": "ANFCI",
@@ -5442,7 +5442,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 11
+      "staleDays": 12
     },
     "SPX": {
       "id": "SPX",
@@ -5511,7 +5511,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 1
+      "staleDays": 2
     },
     "SPX_EY": {
       "id": "SPX_EY",
@@ -5609,7 +5609,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 1
+      "staleDays": 2
     },
     "XLP": {
       "id": "XLP",
@@ -5678,7 +5678,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 1
+      "staleDays": 2
     },
     "NDX": {
       "id": "NDX",
@@ -5747,7 +5747,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 1
+      "staleDays": 2
     },
     "RTY": {
       "id": "RTY",
@@ -5816,7 +5816,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 1
+      "staleDays": 2
     },
     "GOLD": {
       "id": "GOLD",
@@ -5838,9 +5838,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/GC=F",
-      "latest": 3725.199951171875,
-      "asOf": "2026-12-15",
-      "n": 6600,
+      "latest": 3699,
+      "asOf": "2026-12-16",
+      "n": 6601,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -5849,39 +5849,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -71.900146484375,
+          "delta": -102.800048828125,
           "dir": "down",
-          "score": -1.206313544017896,
-          "prior": 3797.10009765625,
-          "priorDate": "2026-12-08"
+          "score": -1.5,
+          "prior": 3801.800048828125,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": 97.5,
+          "delta": 19.5,
           "dir": "up",
-          "score": 1.5,
-          "prior": 3627.699951171875,
-          "priorDate": "2026-12-01"
+          "score": 0.3294809407948094,
+          "prior": 3679.5,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -161.10009765625,
+          "delta": -154,
           "dir": "down",
           "score": -1.5,
-          "prior": 3886.300048828125,
-          "priorDate": "2026-11-13"
+          "prior": 3853,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -607.599853515625,
+          "delta": -688.5,
           "dir": "down",
           "score": -1.5,
-          "prior": 4332.7998046875,
-          "priorDate": "2026-09-15"
+          "prior": 4387.5,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -629.199951171875,
+          "delta": -682.39990234375,
           "dir": "down",
           "score": -1.5,
-          "prior": 4354.39990234375,
-          "priorDate": "2026-06-16"
+          "prior": 4381.39990234375,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -5907,9 +5907,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/BTC-USD",
-      "latest": 45313.5703125,
-      "asOf": "2026-12-15",
-      "n": 4473,
+      "latest": 44338.19140625,
+      "asOf": "2026-12-16",
+      "n": 4474,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -5918,39 +5918,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -1983.94921875,
+          "delta": -6081.9375,
           "dir": "down",
           "score": -1.5,
-          "prior": 47297.51953125,
-          "priorDate": "2026-12-08"
+          "prior": 50420.12890625,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -14308.01171875,
+          "delta": -14529.80078125,
           "dir": "down",
           "score": -1.5,
-          "prior": 59621.58203125,
-          "priorDate": "2026-12-01"
+          "prior": 58867.9921875,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -19991.4921875,
+          "delta": -20517.65234375,
           "dir": "down",
           "score": -1.5,
-          "prior": 65305.0625,
-          "priorDate": "2026-11-15"
+          "prior": 64855.84375,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -30298.9375,
+          "delta": -31812.12890625,
           "dir": "down",
           "score": -1.5,
-          "prior": 75612.5078125,
-          "priorDate": "2026-09-15"
+          "prior": 76150.3203125,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -20287.0703125,
+          "delta": -20080.25390625,
           "dir": "down",
           "score": -1.5,
-          "prior": 65600.640625,
-          "priorDate": "2026-06-16"
+          "prior": 64418.4453125,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -5976,9 +5976,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/CL=F",
-      "latest": 76.62000274658203,
-      "asOf": "2026-12-15",
-      "n": 6608,
+      "latest": 76.41999816894531,
+      "asOf": "2026-12-16",
+      "n": 6609,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -5987,39 +5987,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -5.6699981689453125,
+          "delta": -5.590003967285156,
           "dir": "down",
           "score": -1.5,
-          "prior": 82.29000091552734,
-          "priorDate": "2026-12-08"
+          "prior": 82.01000213623047,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -9.790000915527344,
+          "delta": -10.569999694824219,
           "dir": "down",
           "score": -1.5,
-          "prior": 86.41000366210938,
-          "priorDate": "2026-12-01"
+          "prior": 86.98999786376953,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -11.939994812011719,
+          "delta": -9.300003051757812,
           "dir": "down",
           "score": -1.5,
-          "prior": 88.55999755859375,
-          "priorDate": "2026-11-13"
+          "prior": 85.72000122070312,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -29.209999084472656,
+          "delta": -26.01000213623047,
           "dir": "down",
           "score": -1.5,
-          "prior": 105.83000183105469,
-          "priorDate": "2026-09-15"
+          "prior": 102.43000030517578,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": 0.5699996948242188,
-          "dir": "up",
-          "score": 0.46495666470206276,
-          "prior": 76.05000305175781,
-          "priorDate": "2026-06-16"
+          "delta": -0.37000274658203125,
+          "dir": "down",
+          "score": -0.30260628389774413,
+          "prior": 76.79000091552734,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -6045,9 +6045,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/BZ=F",
-      "latest": 82.25,
-      "asOf": "2026-12-15",
-      "n": 4826,
+      "latest": 82.30999755859375,
+      "asOf": "2026-12-16",
+      "n": 4827,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -6056,39 +6056,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -8.5,
+          "delta": -7.3899993896484375,
           "dir": "down",
           "score": -1.5,
-          "prior": 90.75,
-          "priorDate": "2026-12-08"
+          "prior": 89.69999694824219,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -12.540000915527344,
+          "delta": -13.020004272460938,
           "dir": "down",
           "score": -1.5,
-          "prior": 94.79000091552734,
-          "priorDate": "2026-12-01"
+          "prior": 95.33000183105469,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -13.589996337890625,
+          "delta": -10.1300048828125,
           "dir": "down",
           "score": -1.5,
-          "prior": 95.83999633789062,
-          "priorDate": "2026-11-13"
+          "prior": 92.44000244140625,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -26.5,
+          "delta": -23.520004272460938,
           "dir": "down",
           "score": -1.5,
-          "prior": 108.75,
-          "priorDate": "2026-09-15"
+          "prior": 105.83000183105469,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": 3.2900009155273438,
+          "delta": 2.7599945068359375,
           "dir": "up",
           "score": 1.5,
-          "prior": 78.95999908447266,
-          "priorDate": "2026-06-16"
+          "prior": 79.55000305175781,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -6161,7 +6161,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 44
+      "staleDays": 45
     },
     "ROW_UST": {
       "id": "ROW_UST",
@@ -6230,7 +6230,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 167
+      "staleDays": 168
     },
     "TREAST": {
       "id": "TREAST",
@@ -6299,7 +6299,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 6
+      "staleDays": 7
     },
     "FYGFDPUN": {
       "id": "FYGFDPUN",
@@ -6368,7 +6368,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 258
+      "staleDays": 259
     },
     "DFEDTARU": {
       "id": "DFEDTARU",
@@ -6391,8 +6391,8 @@
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/DFEDTARU",
       "latest": 4.25,
-      "asOf": "2026-12-14",
-      "n": 6573,
+      "asOf": "2026-12-15",
+      "n": 6574,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -6405,35 +6405,35 @@
           "dir": "up",
           "score": -1.5,
           "prior": 4,
-          "priorDate": "2026-12-07"
+          "priorDate": "2026-12-08"
         },
         "2w": {
           "delta": 0.25,
           "dir": "up",
           "score": -1.5,
           "prior": 4,
-          "priorDate": "2026-11-30"
+          "priorDate": "2026-12-01"
         },
         "1m": {
           "delta": 0.25,
           "dir": "up",
           "score": -1.5,
           "prior": 4,
-          "priorDate": "2026-11-14"
+          "priorDate": "2026-11-15"
         },
         "3m": {
           "delta": 0.5,
           "dir": "up",
           "score": -1.5,
           "prior": 3.75,
-          "priorDate": "2026-09-14"
+          "priorDate": "2026-09-15"
         },
         "6m": {
           "delta": 0.5,
           "dir": "up",
           "score": -1.5,
           "prior": 3.75,
-          "priorDate": "2026-06-15"
+          "priorDate": "2026-06-16"
         }
       },
       "status": "ok",
@@ -6460,8 +6460,8 @@
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/DFEDTARL",
       "latest": 4,
-      "asOf": "2026-12-14",
-      "n": 6573,
+      "asOf": "2026-12-15",
+      "n": 6574,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -6474,35 +6474,35 @@
           "dir": "up",
           "score": -1.5,
           "prior": 3.75,
-          "priorDate": "2026-12-07"
+          "priorDate": "2026-12-08"
         },
         "2w": {
           "delta": 0.25,
           "dir": "up",
           "score": -1.5,
           "prior": 3.75,
-          "priorDate": "2026-11-30"
+          "priorDate": "2026-12-01"
         },
         "1m": {
           "delta": 0.25,
           "dir": "up",
           "score": -1.5,
           "prior": 3.75,
-          "priorDate": "2026-11-14"
+          "priorDate": "2026-11-15"
         },
         "3m": {
           "delta": 0.5,
           "dir": "up",
           "score": -1.5,
           "prior": 3.5,
-          "priorDate": "2026-09-14"
+          "priorDate": "2026-09-15"
         },
         "6m": {
           "delta": 0.5,
           "dir": "up",
           "score": -1.5,
           "prior": 3.5,
-          "priorDate": "2026-06-15"
+          "priorDate": "2026-06-16"
         }
       },
       "status": "ok",
@@ -6575,7 +6575,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 5
+      "staleDays": 6
     },
     "THREEFFTP10": {
       "id": "THREEFFTP10",
@@ -6597,9 +6597,9 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/THREEFFTP10",
-      "latest": 1.5921,
-      "asOf": "2026-12-04",
-      "n": 9217,
+      "latest": 1.5353,
+      "asOf": "2026-12-11",
+      "n": 9222,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -6608,43 +6608,43 @@
       },
       "impulse": {
         "1w": {
-          "delta": 0.011900000000000022,
-          "dir": "flat",
-          "score": -0.14875000000000027,
+          "delta": -0.05679999999999996,
+          "dir": "down",
+          "score": 0.7099999999999995,
+          "prior": 1.5921,
+          "priorDate": "2026-12-04"
+        },
+        "2w": {
+          "delta": -0.04489999999999994,
+          "dir": "down",
+          "score": 0.5612499999999992,
           "prior": 1.5802,
           "priorDate": "2026-11-27"
         },
-        "2w": {
-          "delta": 0.0041999999999999815,
-          "dir": "flat",
-          "score": -0.05249999999999977,
-          "prior": 1.5879,
-          "priorDate": "2026-11-20"
-        },
         "1m": {
-          "delta": -0.007399999999999851,
-          "dir": "flat",
-          "score": 0.09249999999999814,
-          "prior": 1.5995,
-          "priorDate": "2026-11-04"
+          "delta": -0.09419999999999984,
+          "dir": "down",
+          "score": 1.177499999999998,
+          "prior": 1.6295,
+          "priorDate": "2026-11-10"
         },
         "3m": {
-          "delta": -0.008799999999999919,
-          "dir": "flat",
-          "score": 0.10999999999999899,
-          "prior": 1.6009,
-          "priorDate": "2026-09-04"
+          "delta": -0.12569999999999992,
+          "dir": "down",
+          "score": 1.5,
+          "prior": 1.661,
+          "priorDate": "2026-09-11"
         },
         "6m": {
-          "delta": 0.0817000000000001,
+          "delta": 0.07250000000000001,
           "dir": "up",
-          "score": -1.0212500000000013,
-          "prior": 1.5104,
-          "priorDate": "2026-06-05"
+          "score": -0.9062500000000001,
+          "prior": 1.4628,
+          "priorDate": "2026-06-12"
         }
       },
       "status": "ok",
-      "staleDays": 11
+      "staleDays": 5
     },
     "THREEFFTP2": {
       "id": "THREEFFTP2",
@@ -6666,9 +6666,9 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/THREEFFTP2",
-      "latest": 0.636,
-      "asOf": "2026-12-04",
-      "n": 9217,
+      "latest": 0.5732,
+      "asOf": "2026-12-11",
+      "n": 9222,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -6677,43 +6677,43 @@
       },
       "impulse": {
         "1w": {
-          "delta": 0.05259999999999998,
-          "dir": "up",
-          "score": -0.6574999999999998,
+          "delta": -0.06279999999999997,
+          "dir": "down",
+          "score": 0.7849999999999996,
+          "prior": 0.636,
+          "priorDate": "2026-12-04"
+        },
+        "2w": {
+          "delta": -0.010199999999999987,
+          "dir": "flat",
+          "score": 0.12749999999999984,
           "prior": 0.5834,
           "priorDate": "2026-11-27"
         },
-        "2w": {
-          "delta": 0.02970000000000006,
-          "dir": "up",
-          "score": -0.37125000000000075,
-          "prior": 0.6063,
-          "priorDate": "2026-11-20"
-        },
         "1m": {
-          "delta": 0.02200000000000002,
-          "dir": "up",
-          "score": -0.27500000000000024,
-          "prior": 0.614,
-          "priorDate": "2026-11-04"
+          "delta": -0.0532999999999999,
+          "dir": "down",
+          "score": 0.6662499999999988,
+          "prior": 0.6265,
+          "priorDate": "2026-11-10"
         },
         "3m": {
-          "delta": 0.0464,
-          "dir": "up",
-          "score": -0.58,
-          "prior": 0.5896,
-          "priorDate": "2026-09-04"
+          "delta": -0.10719999999999996,
+          "dir": "down",
+          "score": 1.3399999999999994,
+          "prior": 0.6804,
+          "priorDate": "2026-09-11"
         },
         "6m": {
-          "delta": 0.1421,
+          "delta": 0.10640000000000005,
           "dir": "up",
-          "score": -1.5,
-          "prior": 0.4939,
-          "priorDate": "2026-06-05"
+          "score": -1.3300000000000005,
+          "prior": 0.4668,
+          "priorDate": "2026-06-12"
         }
       },
       "status": "ok",
-      "staleDays": 11
+      "staleDays": 5
     },
     "T10YFF": {
       "id": "T10YFF",
@@ -6735,9 +6735,9 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/T10YFF",
-      "latest": 0.74,
-      "asOf": "2026-12-11",
-      "n": 9242,
+      "latest": 0.72,
+      "asOf": "2026-12-14",
+      "n": 9243,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -6746,43 +6746,43 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.3800000000000001,
+          "delta": -0.40000000000000013,
           "dir": "down",
           "score": -1.5,
           "prior": 1.12,
-          "priorDate": "2026-12-04"
+          "priorDate": "2026-12-07"
         },
         "2w": {
           "delta": -0.32000000000000006,
           "dir": "down",
           "score": -1.5,
-          "prior": 1.06,
-          "priorDate": "2026-11-27"
+          "prior": 1.04,
+          "priorDate": "2026-11-30"
         },
         "1m": {
-          "delta": -0.3600000000000001,
+          "delta": -0.55,
           "dir": "down",
           "score": -1.5,
-          "prior": 1.1,
-          "priorDate": "2026-11-10"
+          "prior": 1.27,
+          "priorDate": "2026-11-13"
         },
         "3m": {
-          "delta": -0.5900000000000001,
+          "delta": -0.6200000000000001,
           "dir": "down",
           "score": -1.5,
-          "prior": 1.33,
-          "priorDate": "2026-09-11"
+          "prior": 1.34,
+          "priorDate": "2026-09-14"
         },
         "6m": {
           "delta": -0.12,
           "dir": "down",
           "score": -1.5,
-          "prior": 0.86,
-          "priorDate": "2026-06-12"
+          "prior": 0.84,
+          "priorDate": "2026-06-15"
         }
       },
       "status": "ok",
-      "staleDays": 4
+      "staleDays": 2
     },
     "USDCHF": {
       "id": "USDCHF",
@@ -6804,9 +6804,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/CHF=X",
-      "latest": 0.8678399920463562,
-      "asOf": "2026-12-15",
-      "n": 6063,
+      "latest": 0.8704100251197815,
+      "asOf": "2026-12-16",
+      "n": 6064,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -6815,39 +6815,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": 0.015500009059906006,
+          "delta": 0.014600038528442383,
           "dir": "flat",
-          "score": -0.19375011324882507,
-          "prior": 0.8523399829864502,
-          "priorDate": "2026-12-08"
+          "score": -0.18250048160552979,
+          "prior": 0.8558099865913391,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": 0.02640998363494873,
+          "delta": 0.023370027542114258,
           "dir": "up",
-          "score": -0.33012479543685913,
-          "prior": 0.8414300084114075,
-          "priorDate": "2026-12-01"
+          "score": -0.2921253442764282,
+          "prior": 0.8470399975776672,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": 0.029879987239837646,
+          "delta": 0.03130000829696655,
           "dir": "up",
-          "score": -0.3734998404979706,
-          "prior": 0.8379600048065186,
-          "priorDate": "2026-11-15"
+          "score": -0.3912501037120819,
+          "prior": 0.8391100168228149,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": 0.048774003982543945,
+          "delta": 0.04509001970291138,
           "dir": "up",
-          "score": -0.6096750497817993,
-          "prior": 0.8190659880638123,
-          "priorDate": "2026-09-15"
+          "score": -0.5636252462863922,
+          "prior": 0.8253200054168701,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": 0.07472997903823853,
+          "delta": 0.07100003957748413,
           "dir": "up",
-          "score": -0.9341247379779816,
-          "prior": 0.7931100130081177,
-          "priorDate": "2026-06-16"
+          "score": -0.8875004947185516,
+          "prior": 0.7994099855422974,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -6873,9 +6873,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/CAD=X",
-      "latest": 1.4427299499511719,
-      "asOf": "2026-12-15",
-      "n": 6072,
+      "latest": 1.4443800449371338,
+      "asOf": "2026-12-16",
+      "n": 6073,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -6884,39 +6884,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": 0.01765000820159912,
+          "delta": 0.01965010166168213,
           "dir": "flat",
-          "score": -0.220625102519989,
-          "prior": 1.4250799417495728,
-          "priorDate": "2026-12-08"
+          "score": -0.2456262707710266,
+          "prior": 1.4247299432754517,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": 0.014609932899475098,
+          "delta": 0.01707005500793457,
           "dir": "flat",
-          "score": -0.18262416124343872,
-          "prior": 1.4281200170516968,
-          "priorDate": "2026-12-01"
+          "score": -0.21337568759918213,
+          "prior": 1.4273099899291992,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": 0.016029953956604004,
+          "delta": 0.017510056495666504,
           "dir": "flat",
-          "score": -0.20037442445755005,
-          "prior": 1.4266999959945679,
-          "priorDate": "2026-11-15"
+          "score": -0.2188757061958313,
+          "prior": 1.4268699884414673,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": 0.05032992362976074,
+          "delta": 0.04556000232696533,
           "dir": "up",
-          "score": -0.6291240453720093,
-          "prior": 1.3924000263214111,
-          "priorDate": "2026-09-15"
+          "score": -0.5695000290870667,
+          "prior": 1.3988200426101685,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": 0.04315996170043945,
+          "delta": 0.034399986267089844,
           "dir": "up",
-          "score": -0.5394995212554932,
-          "prior": 1.3995699882507324,
-          "priorDate": "2026-06-16"
+          "score": -0.42999982833862305,
+          "prior": 1.409980058670044,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -6942,9 +6942,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/BRL=X",
-      "latest": 5.769199848175049,
-      "asOf": "2026-12-15",
-      "n": 5578,
+      "latest": 5.784999847412109,
+      "asOf": "2026-12-16",
+      "n": 5579,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -6953,39 +6953,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": 0.08080005645751953,
+          "delta": 0.07429981231689453,
           "dir": "up",
-          "score": -0.8753386364648853,
-          "prior": 5.688399791717529,
-          "priorDate": "2026-12-08"
+          "score": -0.8027205518221857,
+          "prior": 5.710700035095215,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": 0.20179986953735352,
+          "delta": 0.19429969787597656,
           "dir": "up",
           "score": -1.5,
-          "prior": 5.567399978637695,
-          "priorDate": "2026-12-01"
+          "prior": 5.590700149536133,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": 0.12839984893798828,
+          "delta": 0.12019968032836914,
           "dir": "up",
-          "score": -1.3910058187987342,
-          "prior": 5.6407999992370605,
-          "priorDate": "2026-11-15"
+          "score": -1.2986136938073978,
+          "prior": 5.66480016708374,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": 0.6262998580932617,
+          "delta": 0.6340999603271484,
           "dir": "up",
           "score": -1.5,
-          "prior": 5.142899990081787,
-          "priorDate": "2026-09-15"
+          "prior": 5.150899887084961,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": 0.667299747467041,
+          "delta": 0.6628999710083008,
           "dir": "up",
           "score": -1.5,
-          "prior": 5.101900100708008,
-          "priorDate": "2026-06-16"
+          "prior": 5.122099876403809,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -7011,9 +7011,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/EURJPY=X",
-      "latest": 173.8679962158203,
-      "asOf": "2026-12-15",
-      "n": 6223,
+      "latest": 173.97799682617188,
+      "asOf": "2026-12-16",
+      "n": 6224,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -7022,39 +7022,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.4329986572265625,
+          "delta": -0.667999267578125,
           "dir": "flat",
-          "score": -0.15564920897269613,
-          "prior": 174.30099487304688,
-          "priorDate": "2026-12-08"
+          "score": -0.23997261139491566,
+          "prior": 174.64599609375,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": 0.167999267578125,
+          "delta": -0.52099609375,
           "dir": "flat",
-          "score": 0.06039037920813985,
-          "prior": 173.6999969482422,
-          "priorDate": "2026-12-01"
+          "score": -0.18716306920069442,
+          "prior": 174.49899291992188,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -2.0120086669921875,
+          "delta": -2.1800079345703125,
           "dir": "down",
-          "score": -0.7232529529524171,
-          "prior": 175.8800048828125,
-          "priorDate": "2026-11-15"
+          "score": -0.7831478600525424,
+          "prior": 176.1580047607422,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -5.2760009765625,
+          "delta": -4.9929962158203125,
           "dir": "down",
           "score": -1.5,
-          "prior": 179.1439971923828,
-          "priorDate": "2026-09-15"
+          "prior": 178.9709930419922,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -12.373001098632812,
+          "delta": -10.8280029296875,
           "dir": "down",
           "score": -1.5,
-          "prior": 186.24099731445312,
-          "priorDate": "2026-06-16"
+          "prior": 184.80599975585938,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -7080,54 +7080,54 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/GACDISA066MSFRBNY",
-      "latest": 7.8,
-      "asOf": "2026-11-01",
-      "n": 305,
+      "latest": 15.9,
+      "asOf": "2026-12-01",
+      "n": 306,
       "anchor": {
         "kind": "empire_mfg",
-        "score": 0.020689655172413782,
-        "why": "Empire manufacturing 7.8",
+        "score": 0.5793103448275863,
+        "why": "Empire manufacturing 15.9",
         "votes": true
       },
       "impulse": {
         "1w": {
-          "delta": -17.7,
-          "dir": "down",
-          "score": -1.5,
-          "prior": 25.5,
-          "priorDate": "2026-10-01"
+          "delta": 8.100000000000001,
+          "dir": "up",
+          "score": 1.5,
+          "prior": 7.8,
+          "priorDate": "2026-11-01"
         },
         "2w": {
-          "delta": -17.7,
-          "dir": "down",
-          "score": -1.5,
-          "prior": 25.5,
-          "priorDate": "2026-10-01"
+          "delta": 8.100000000000001,
+          "dir": "up",
+          "score": 1.5,
+          "prior": 7.8,
+          "priorDate": "2026-11-01"
         },
         "1m": {
-          "delta": -17.7,
-          "dir": "down",
-          "score": -1.5,
-          "prior": 25.5,
-          "priorDate": "2026-10-01"
+          "delta": 8.100000000000001,
+          "dir": "up",
+          "score": 1.5,
+          "prior": 7.8,
+          "priorDate": "2026-11-01"
         },
         "3m": {
-          "delta": -12.8,
-          "dir": "down",
-          "score": -1.5,
-          "prior": 20.6,
-          "priorDate": "2026-08-01"
+          "delta": 8.3,
+          "dir": "up",
+          "score": 1.5,
+          "prior": 7.6,
+          "priorDate": "2026-09-01"
         },
         "6m": {
-          "delta": -11.8,
-          "dir": "down",
-          "score": -1.5,
-          "prior": 19.6,
-          "priorDate": "2026-05-01"
+          "delta": 10.2,
+          "dir": "up",
+          "score": 1.5,
+          "prior": 5.7,
+          "priorDate": "2026-06-01"
         }
       },
       "status": "ok",
-      "staleDays": 44
+      "staleDays": 15
     },
     "PHILLY_MFG": {
       "id": "PHILLY_MFG",
@@ -7196,7 +7196,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 44
+      "staleDays": 45
     },
     "CFNAI": {
       "id": "CFNAI",
@@ -7265,7 +7265,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 75
+      "staleDays": 76
     },
     "WEI": {
       "id": "WEI",
@@ -7334,7 +7334,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 10
+      "staleDays": 11
     },
     "CSUSHPISA": {
       "id": "CSUSHPISA",
@@ -7403,7 +7403,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 105
+      "staleDays": 106
     },
     "EXHOSLUSM495S": {
       "id": "EXHOSLUSM495S",
@@ -7472,7 +7472,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 44
+      "staleDays": 45
     },
     "UMCSENT": {
       "id": "UMCSENT",
@@ -7541,7 +7541,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 75
+      "staleDays": 76
     },
     "PPIACO": {
       "id": "PPIACO",
@@ -7563,9 +7563,9 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/PPIACO",
-      "latest": 12.790157756791288,
-      "asOf": "2026-10-01",
-      "n": 430,
+      "latest": 11.055155509060244,
+      "asOf": "2026-11-01",
+      "n": 431,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -7574,43 +7574,43 @@
       },
       "impulse": {
         "1w": {
-          "delta": 0.41904340631389125,
-          "dir": "up",
-          "score": 1.5,
-          "prior": 12.371114350477397,
-          "priorDate": "2026-09-01"
+          "delta": -2.287976064938869,
+          "dir": "down",
+          "score": -1.5,
+          "prior": 13.343131573999113,
+          "priorDate": "2026-10-01"
         },
         "2w": {
-          "delta": 0.41904340631389125,
-          "dir": "up",
-          "score": 1.5,
-          "prior": 12.371114350477397,
-          "priorDate": "2026-09-01"
+          "delta": -2.287976064938869,
+          "dir": "down",
+          "score": -1.5,
+          "prior": 13.343131573999113,
+          "priorDate": "2026-10-01"
         },
         "1m": {
-          "delta": 0.41904340631389125,
-          "dir": "up",
-          "score": 1.5,
-          "prior": 12.371114350477397,
-          "priorDate": "2026-09-01"
+          "delta": -2.287976064938869,
+          "dir": "down",
+          "score": -1.5,
+          "prior": 13.343131573999113,
+          "priorDate": "2026-10-01"
         },
         "3m": {
-          "delta": 4.222094271019939,
+          "delta": 1.2962756494593108,
           "dir": "up",
           "score": 1.5,
-          "prior": 8.568063485771349,
-          "priorDate": "2026-07-01"
+          "prior": 9.758879859600933,
+          "priorDate": "2026-08-01"
         },
         "6m": {
-          "delta": 3.3742315671259746,
-          "dir": "up",
-          "score": 1.5,
-          "prior": 9.415926189665313,
-          "priorDate": "2026-04-01"
+          "delta": -1.1619638439577908,
+          "dir": "down",
+          "score": -1.5,
+          "prior": 12.217119353018035,
+          "priorDate": "2026-05-01"
         }
       },
       "status": "ok",
-      "staleDays": 75
+      "staleDays": 45
     },
     "PPIFIS": {
       "id": "PPIFIS",
@@ -7632,54 +7632,54 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/PPIFIS",
-      "latest": 6.5242390603500455,
-      "asOf": "2026-10-01",
-      "n": 192,
+      "latest": 5.7443033617117,
+      "asOf": "2026-11-01",
+      "n": 193,
       "anchor": {
         "kind": "ppi_yoy",
-        "score": 1,
-        "why": "final-demand PPI +6.5% over 12m",
+        "score": 0.8320674137137112,
+        "why": "final-demand PPI +5.7% over 12m",
         "votes": true
       },
       "impulse": {
         "1w": {
-          "delta": 0.23184996254312917,
-          "dir": "up",
-          "score": 0.7245311329472787,
-          "prior": 6.292389097806916,
-          "priorDate": "2026-09-01"
+          "delta": -0.56523073516479,
+          "dir": "down",
+          "score": -1.5,
+          "prior": 6.30953409687649,
+          "priorDate": "2026-10-01"
         },
         "2w": {
-          "delta": 0.23184996254312917,
-          "dir": "up",
-          "score": 0.7245311329472787,
-          "prior": 6.292389097806916,
-          "priorDate": "2026-09-01"
+          "delta": -0.56523073516479,
+          "dir": "down",
+          "score": -1.5,
+          "prior": 6.30953409687649,
+          "priorDate": "2026-10-01"
         },
         "1m": {
-          "delta": 0.23184996254312917,
-          "dir": "up",
-          "score": 0.7245311329472787,
-          "prior": 6.292389097806916,
-          "priorDate": "2026-09-01"
+          "delta": -0.56523073516479,
+          "dir": "down",
+          "score": -1.5,
+          "prior": 6.30953409687649,
+          "priorDate": "2026-10-01"
         },
         "3m": {
-          "delta": 1.6865752034545212,
+          "delta": 0.2375966040590205,
           "dir": "up",
-          "score": 1.5,
-          "prior": 4.837663856895524,
-          "priorDate": "2026-07-01"
+          "score": 0.7424893876844391,
+          "prior": 5.50670675765268,
+          "priorDate": "2026-08-01"
         },
         "6m": {
-          "delta": 0.8312384846837828,
-          "dir": "up",
-          "score": 1.5,
-          "prior": 5.693000575666263,
-          "priorDate": "2026-04-01"
+          "delta": -0.14217885599567825,
+          "dir": "down",
+          "score": -0.44430892498649455,
+          "prior": 5.886482217707378,
+          "priorDate": "2026-05-01"
         }
       },
       "status": "ok",
-      "staleDays": 75
+      "staleDays": 45
     },
     "MEDIAN_CPI": {
       "id": "MEDIAN_CPI",
@@ -7748,7 +7748,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 44
+      "staleDays": 45
     },
     "TRIMMED_CPI": {
       "id": "TRIMMED_CPI",
@@ -7817,7 +7817,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 44
+      "staleDays": 45
     },
     "SHELTER_CPI": {
       "id": "SHELTER_CPI",
@@ -7886,7 +7886,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 44
+      "staleDays": 45
     },
     "SUPERCORE": {
       "id": "SUPERCORE",
@@ -7955,7 +7955,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 44
+      "staleDays": 45
     },
     "CORESTICK": {
       "id": "CORESTICK",
@@ -8024,7 +8024,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 44
+      "staleDays": 45
     },
     "EA_HICP": {
       "id": "EA_HICP",
@@ -8093,7 +8093,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 75
+      "staleDays": 76
     },
     "BAA10Y": {
       "id": "BAA10Y",
@@ -8115,54 +8115,54 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/BAA10Y",
-      "latest": 1.6,
-      "asOf": "2026-12-11",
-      "n": 9236,
+      "latest": 1.62,
+      "asOf": "2026-12-14",
+      "n": 9237,
       "anchor": {
         "kind": "baa10y",
-        "score": 0.769230769230769,
-        "why": "Baa over 10s 1.60pp — 2.1 is the 40-year median, 3.3 is crisis",
+        "score": 0.7384615384615383,
+        "why": "Baa over 10s 1.62pp — 2.1 is the 40-year median, 3.3 is crisis",
         "votes": true
       },
       "impulse": {
         "1w": {
-          "delta": 0.040000000000000036,
+          "delta": 0.06000000000000005,
           "dir": "up",
-          "score": -0.5000000000000004,
+          "score": -0.7500000000000007,
           "prior": 1.56,
-          "priorDate": "2026-12-04"
+          "priorDate": "2026-12-07"
         },
         "2w": {
           "delta": 0.040000000000000036,
           "dir": "up",
           "score": -0.5000000000000004,
-          "prior": 1.56,
-          "priorDate": "2026-11-27"
+          "prior": 1.58,
+          "priorDate": "2026-11-30"
         },
         "1m": {
+          "delta": 0.15000000000000013,
+          "dir": "up",
+          "score": -1.5,
+          "prior": 1.47,
+          "priorDate": "2026-11-13"
+        },
+        "3m": {
+          "delta": 0.15000000000000013,
+          "dir": "up",
+          "score": -1.5,
+          "prior": 1.47,
+          "priorDate": "2026-09-14"
+        },
+        "6m": {
           "delta": 0.09000000000000008,
           "dir": "up",
           "score": -1.1250000000000009,
-          "prior": 1.51,
-          "priorDate": "2026-11-10"
-        },
-        "3m": {
-          "delta": 0.10000000000000009,
-          "dir": "up",
-          "score": -1.250000000000001,
-          "prior": 1.5,
-          "priorDate": "2026-09-11"
-        },
-        "6m": {
-          "delta": 0.07000000000000006,
-          "dir": "up",
-          "score": -0.8750000000000008,
           "prior": 1.53,
-          "priorDate": "2026-06-12"
+          "priorDate": "2026-06-15"
         }
       },
       "status": "ok",
-      "staleDays": 4
+      "staleDays": 2
     },
     "BBB_OAS": {
       "id": "BBB_OAS",
@@ -8184,54 +8184,54 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/BAMLC0A4CBBB",
-      "latest": 1.24,
-      "asOf": "2026-12-11",
-      "n": 854,
+      "latest": 1.26,
+      "asOf": "2026-12-14",
+      "n": 855,
       "anchor": {
         "kind": "bbb",
-        "score": -0.22500000000000012,
-        "why": "BBB OAS 1.2%",
+        "score": -0.27500000000000013,
+        "why": "BBB OAS 1.3%",
         "votes": true
       },
       "impulse": {
         "1w": {
-          "delta": 0.06000000000000005,
+          "delta": 0.050000000000000044,
           "dir": "flat",
-          "score": -0.18750000000000017,
-          "prior": 1.18,
-          "priorDate": "2026-12-04"
+          "score": -0.15625000000000014,
+          "prior": 1.21,
+          "priorDate": "2026-12-07"
         },
         "2w": {
-          "delta": 0.020000000000000018,
+          "delta": 0.050000000000000044,
           "dir": "flat",
-          "score": -0.06250000000000006,
-          "prior": 1.22,
-          "priorDate": "2026-11-27"
+          "score": -0.15625000000000014,
+          "prior": 1.21,
+          "priorDate": "2026-11-30"
         },
         "1m": {
-          "delta": 0.11999999999999988,
+          "delta": 0.1499999999999999,
           "dir": "up",
-          "score": -0.3749999999999996,
-          "prior": 1.12,
-          "priorDate": "2026-11-11"
+          "score": -0.4687499999999997,
+          "prior": 1.11,
+          "priorDate": "2026-11-13"
         },
         "3m": {
-          "delta": 0.27,
+          "delta": 0.28,
           "dir": "up",
-          "score": -0.84375,
-          "prior": 0.97,
-          "priorDate": "2026-09-11"
+          "score": -0.8750000000000001,
+          "prior": 0.98,
+          "priorDate": "2026-09-14"
         },
         "6m": {
-          "delta": 0.30999999999999994,
+          "delta": 0.33999999999999997,
           "dir": "up",
-          "score": -0.9687499999999998,
-          "prior": 0.93,
-          "priorDate": "2026-06-12"
+          "score": -1.0624999999999998,
+          "prior": 0.92,
+          "priorDate": "2026-06-15"
         }
       },
       "status": "ok",
-      "staleDays": 4
+      "staleDays": 2
     },
     "HY_CCC_OAS": {
       "id": "HY_CCC_OAS",
@@ -8253,9 +8253,9 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
-      "latest": 13.8,
-      "asOf": "2026-12-11",
-      "n": 854,
+      "latest": 13.74,
+      "asOf": "2026-12-14",
+      "n": 855,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -8264,43 +8264,43 @@
       },
       "impulse": {
         "1w": {
-          "delta": 0.22000000000000064,
+          "delta": 0.09999999999999964,
           "dir": "up",
-          "score": -0.9963768115942057,
-          "prior": 13.58,
-          "priorDate": "2026-12-04"
+          "score": -0.4548762736535646,
+          "prior": 13.64,
+          "priorDate": "2026-12-07"
         },
         "2w": {
-          "delta": -0.28999999999999915,
-          "dir": "down",
-          "score": 1.3134057971014452,
-          "prior": 14.09,
-          "priorDate": "2026-11-27"
+          "delta": 0.02999999999999936,
+          "dir": "flat",
+          "score": -0.13646288209606697,
+          "prior": 13.71,
+          "priorDate": "2026-11-30"
         },
         "1m": {
-          "delta": 0.5,
+          "delta": 0.5800000000000001,
           "dir": "up",
           "score": -1.5,
-          "prior": 13.3,
-          "priorDate": "2026-11-11"
+          "prior": 13.16,
+          "priorDate": "2026-11-13"
         },
         "3m": {
-          "delta": 3.040000000000001,
+          "delta": 2.9299999999999997,
           "dir": "up",
           "score": -1.5,
-          "prior": 10.76,
-          "priorDate": "2026-09-11"
+          "prior": 10.81,
+          "priorDate": "2026-09-14"
         },
         "6m": {
-          "delta": 4.32,
+          "delta": 4.370000000000001,
           "dir": "up",
           "score": -1.5,
-          "prior": 9.48,
-          "priorDate": "2026-06-12"
+          "prior": 9.37,
+          "priorDate": "2026-06-15"
         }
       },
       "status": "ok",
-      "staleDays": 4
+      "staleDays": 2
     },
     "EPU": {
       "id": "EPU",
@@ -8322,9 +8322,9 @@
       "freshness": "live",
       "source": "FRED API",
       "sourceUrl": "https://fred.stlouisfed.org/series/USEPUINDXD",
-      "latest": 713.7,
-      "asOf": "2026-12-13",
-      "n": 13496,
+      "latest": 458.81,
+      "asOf": "2026-12-14",
+      "n": 13497,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -8333,39 +8333,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": 259.14000000000004,
+          "delta": 19.55000000000001,
           "dir": "up",
           "score": -1.5,
-          "prior": 454.56,
-          "priorDate": "2026-12-06"
+          "prior": 439.26,
+          "priorDate": "2026-12-07"
         },
         "2w": {
-          "delta": 30.31000000000006,
+          "delta": 239.22,
           "dir": "up",
           "score": -1.5,
-          "prior": 683.39,
-          "priorDate": "2026-11-29"
+          "prior": 219.59,
+          "priorDate": "2026-11-30"
         },
         "1m": {
-          "delta": 209.16000000000003,
-          "dir": "up",
-          "score": -1.5,
-          "prior": 504.54,
-          "priorDate": "2026-11-13"
+          "delta": -37.31,
+          "dir": "down",
+          "score": 1.5,
+          "prior": 496.12,
+          "priorDate": "2026-11-14"
         },
         "3m": {
-          "delta": 298.49000000000007,
+          "delta": 264.43,
           "dir": "up",
           "score": -1.5,
-          "prior": 415.21,
-          "priorDate": "2026-09-13"
+          "prior": 194.38,
+          "priorDate": "2026-09-14"
         },
         "6m": {
-          "delta": 431.69000000000005,
+          "delta": 80.5,
           "dir": "up",
           "score": -1.5,
-          "prior": 282.01,
-          "priorDate": "2026-06-14"
+          "prior": 378.31,
+          "priorDate": "2026-06-15"
         }
       },
       "status": "ok",
@@ -8438,7 +8438,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 44
+      "staleDays": 45
     },
     "HYG": {
       "id": "HYG",
@@ -8499,15 +8499,15 @@
           "priorDate": "2026-09-14"
         },
         "6m": {
-          "delta": -1.5951461791992188,
+          "delta": -1.5951385498046875,
           "dir": "down",
-          "score": -1.3100740893425176,
-          "prior": 77.69514465332031,
+          "score": -1.3100678234139005,
+          "prior": 77.69513702392578,
           "priorDate": "2026-06-15"
         }
       },
       "status": "ok",
-      "staleDays": 1
+      "staleDays": 2
     },
     "LQD": {
       "id": "LQD",
@@ -8576,7 +8576,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 1
+      "staleDays": 2
     },
     "SKEW": {
       "id": "SKEW",
@@ -8645,7 +8645,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 1
+      "staleDays": 2
     },
     "SILVER": {
       "id": "SILVER",
@@ -8667,9 +8667,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/SI=F",
-      "latest": 42.95500183105469,
-      "asOf": "2026-12-15",
-      "n": 6601,
+      "latest": 42.494998931884766,
+      "asOf": "2026-12-16",
+      "n": 6602,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -8678,39 +8678,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -1.9689979553222656,
+          "delta": -2.9720001220703125,
           "dir": "down",
           "score": -1.5,
-          "prior": 44.92399978637695,
-          "priorDate": "2026-12-08"
+          "prior": 45.46699905395508,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": 0.15700149536132812,
-          "dir": "flat",
-          "score": 0.22843890214873436,
-          "prior": 42.79800033569336,
-          "priorDate": "2026-12-01"
+          "delta": -1.7420005798339844,
+          "dir": "down",
+          "score": -1.5,
+          "prior": 44.23699951171875,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -6.075996398925781,
+          "delta": -4.290000915527344,
           "dir": "down",
           "score": -1.5,
-          "prior": 49.03099822998047,
-          "priorDate": "2026-11-13"
+          "prior": 46.78499984741211,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -20.28099822998047,
+          "delta": -21.79300308227539,
           "dir": "down",
           "score": -1.5,
-          "prior": 63.236000061035156,
-          "priorDate": "2026-09-15"
+          "prior": 64.28800201416016,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -26.944000244140625,
+          "delta": -28.201000213623047,
           "dir": "down",
           "score": -1.5,
-          "prior": 69.89900207519531,
-          "priorDate": "2026-06-16"
+          "prior": 70.69599914550781,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -8783,7 +8783,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 1
+      "staleDays": 2
     },
     "EWZ": {
       "id": "EWZ",
@@ -8852,7 +8852,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 1
+      "staleDays": 2
     },
     "EFA": {
       "id": "EFA",
@@ -8921,7 +8921,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 1
+      "staleDays": 2
     },
     "FEZ": {
       "id": "FEZ",
@@ -8990,7 +8990,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 1
+      "staleDays": 2
     },
     "EWJ": {
       "id": "EWJ",
@@ -9059,7 +9059,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 1
+      "staleDays": 2
     },
     "EEM": {
       "id": "EEM",
@@ -9128,7 +9128,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 1
+      "staleDays": 2
     },
     "FXI": {
       "id": "FXI",
@@ -9197,7 +9197,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 1
+      "staleDays": 2
     },
     "JNK": {
       "id": "JNK",
@@ -9266,7 +9266,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 1
+      "staleDays": 2
     },
     "IEF": {
       "id": "IEF",
@@ -9327,15 +9327,15 @@
           "priorDate": "2026-09-14"
         },
         "6m": {
-          "delta": -0.3377685546875,
+          "delta": -0.33777618408203125,
           "dir": "flat",
-          "score": -0.22938753610760437,
-          "prior": 92.36776733398438,
+          "score": -0.22939271743070042,
+          "prior": 92.3677749633789,
           "priorDate": "2026-06-15"
         }
       },
       "status": "ok",
-      "staleDays": 1
+      "staleDays": 2
     },
     "SHY": {
       "id": "SHY",
@@ -9389,22 +9389,22 @@
           "priorDate": "2026-11-13"
         },
         "3m": {
-          "delta": 0.8534317016601562,
+          "delta": 0.853424072265625,
           "dir": "up",
-          "score": 0.6548739515319394,
-          "prior": 80.59656524658203,
+          "score": 0.6548680971774142,
+          "prior": 80.59657287597656,
           "priorDate": "2026-09-14"
         },
         "6m": {
-          "delta": 0.815582275390625,
+          "delta": 0.8155899047851562,
           "dir": "up",
-          "score": 0.6258304987329303,
-          "prior": 80.63441467285156,
+          "score": 0.6258363530874554,
+          "prior": 80.63440704345703,
           "priorDate": "2026-06-15"
         }
       },
       "status": "ok",
-      "staleDays": 1
+      "staleDays": 2
     },
     "TIP": {
       "id": "TIP",
@@ -9465,15 +9465,15 @@
           "priorDate": "2026-09-14"
         },
         "6m": {
-          "delta": -1.8304824829101562,
+          "delta": -1.830474853515625,
           "dir": "down",
-          "score": -1.0880185784279617,
-          "prior": 106.98048400878906,
+          "score": -1.0880140436000845,
+          "prior": 106.98047637939453,
           "priorDate": "2026-06-15"
         }
       },
       "status": "ok",
-      "staleDays": 1
+      "staleDays": 2
     },
     "PLAT": {
       "id": "PLAT",
@@ -9495,9 +9495,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/PL=F",
-      "latest": 1291.4000244140625,
-      "asOf": "2026-12-15",
-      "n": 6627,
+      "latest": 1281.800048828125,
+      "asOf": "2026-12-16",
+      "n": 6628,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -9506,39 +9506,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -38,
+          "delta": -73.7999267578125,
           "dir": "down",
           "score": -1.5,
-          "prior": 1329.4000244140625,
-          "priorDate": "2026-12-08"
+          "prior": 1355.5999755859375,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -3.4000244140625,
-          "dir": "flat",
-          "score": -0.16455127912462525,
-          "prior": 1294.800048828125,
-          "priorDate": "2026-12-01"
+          "delta": -40.699951171875,
+          "dir": "down",
+          "score": -1.5,
+          "prior": 1322.5,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -197.0999755859375,
+          "delta": -166.199951171875,
           "dir": "down",
           "score": -1.5,
-          "prior": 1488.5,
-          "priorDate": "2026-11-13"
+          "prior": 1448,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -481.7999267578125,
+          "delta": -501.39990234375,
           "dir": "down",
           "score": -1.5,
-          "prior": 1773.199951171875,
-          "priorDate": "2026-09-15"
+          "prior": 1783.199951171875,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -520.699951171875,
+          "delta": -508.89990234375,
           "dir": "down",
           "score": -1.5,
-          "prior": 1812.0999755859375,
-          "priorDate": "2026-06-16"
+          "prior": 1790.699951171875,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -9564,9 +9564,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/NG=F",
-      "latest": 3.8980000019073486,
-      "asOf": "2026-12-15",
-      "n": 6605,
+      "latest": 3.930999994277954,
+      "asOf": "2026-12-16",
+      "n": 6606,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -9575,39 +9575,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": 0.2909998893737793,
+          "delta": 0.28299999237060547,
           "dir": "up",
           "score": 1.5,
-          "prior": 3.6070001125335693,
-          "priorDate": "2026-12-08"
+          "prior": 3.6480000019073486,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": 0.41300010681152344,
+          "delta": 0.3789999485015869,
           "dir": "up",
           "score": 1.5,
-          "prior": 3.484999895095825,
-          "priorDate": "2026-12-01"
+          "prior": 3.552000045776367,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": 0.6679999828338623,
+          "delta": 0.8090000152587891,
           "dir": "up",
           "score": 1.5,
-          "prior": 3.2300000190734863,
-          "priorDate": "2026-11-13"
+          "prior": 3.121999979019165,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": 0.9790000915527344,
+          "delta": 1.0399999618530273,
           "dir": "up",
           "score": 1.5,
-          "prior": 2.9189999103546143,
-          "priorDate": "2026-09-15"
+          "prior": 2.8910000324249268,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": 0.6589999198913574,
+          "delta": 0.7860000133514404,
           "dir": "up",
           "score": 1.5,
-          "prior": 3.239000082015991,
-          "priorDate": "2026-06-16"
+          "prior": 3.1449999809265137,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -9633,9 +9633,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/ETH-USD",
-      "latest": 1385.510009765625,
-      "asOf": "2026-12-15",
-      "n": 3324,
+      "latest": 1389.8499755859375,
+      "asOf": "2026-12-16",
+      "n": 3325,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -9644,39 +9644,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -43.3214111328125,
+          "delta": -119.7572021484375,
           "dir": "down",
           "score": -1.5,
-          "prior": 1428.8314208984375,
-          "priorDate": "2026-12-08"
+          "prior": 1509.607177734375,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -276.14306640625,
+          "delta": -255.1663818359375,
           "dir": "down",
           "score": -1.5,
-          "prior": 1661.653076171875,
-          "priorDate": "2026-12-01"
+          "prior": 1645.016357421875,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -449.9852294921875,
+          "delta": -429.4259033203125,
           "dir": "down",
           "score": -1.5,
-          "prior": 1835.4952392578125,
-          "priorDate": "2026-11-15"
+          "prior": 1819.27587890625,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -1013.576904296875,
+          "delta": -1026.2698974609375,
           "dir": "down",
           "score": -1.5,
-          "prior": 2399.0869140625,
-          "priorDate": "2026-09-15"
+          "prior": 2416.119873046875,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -404.88818359375,
+          "delta": -358.0355224609375,
           "dir": "down",
           "score": -1.5,
-          "prior": 1790.398193359375,
-          "priorDate": "2026-06-16"
+          "prior": 1747.885498046875,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -9749,7 +9749,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 1
+      "staleDays": 2
     },
     "EWY": {
       "id": "EWY",
@@ -9818,7 +9818,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 1
+      "staleDays": 2
     },
     "INDA": {
       "id": "INDA",
@@ -9887,7 +9887,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 1
+      "staleDays": 2
     },
     "EMB": {
       "id": "EMB",
@@ -9941,22 +9941,22 @@
           "priorDate": "2026-11-13"
         },
         "3m": {
-          "delta": -1.80877685546875,
+          "delta": -1.8087692260742188,
           "dir": "down",
-          "score": -1.2547009476283972,
-          "prior": 91.90877532958984,
+          "score": -1.2546956553180058,
+          "prior": 91.90876770019531,
           "priorDate": "2026-09-14"
         },
         "6m": {
-          "delta": -4.025932312011719,
+          "delta": -4.0259246826171875,
           "dir": "down",
           "score": -1.5,
-          "prior": 94.12593078613281,
+          "prior": 94.12592315673828,
           "priorDate": "2026-06-15"
         }
       },
       "status": "ok",
-      "staleDays": 1
+      "staleDays": 2
     },
     "AGG": {
       "id": "AGG",
@@ -10025,7 +10025,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 1
+      "staleDays": 2
     },
     "PALL": {
       "id": "PALL",
@@ -10047,9 +10047,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/PA=F",
-      "latest": 893.5,
-      "asOf": "2026-12-15",
-      "n": 6638,
+      "latest": 884,
+      "asOf": "2026-12-16",
+      "n": 6639,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -10058,39 +10058,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -30.4000244140625,
+          "delta": -39.5,
           "dir": "down",
           "score": -1.5,
-          "prior": 923.9000244140625,
-          "priorDate": "2026-12-08"
+          "prior": 923.5,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": 10.70001220703125,
-          "dir": "up",
-          "score": 0.7484619618796341,
-          "prior": 882.7999877929688,
-          "priorDate": "2026-12-01"
+          "delta": -78.20001220703125,
+          "dir": "down",
+          "score": -1.5,
+          "prior": 962.2000122070312,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -112.5,
+          "delta": -87.79998779296875,
           "dir": "down",
           "score": -1.5,
-          "prior": 1006,
-          "priorDate": "2026-11-13"
+          "prior": 971.7999877929688,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -395.699951171875,
+          "delta": -416.0999755859375,
           "dir": "down",
           "score": -1.5,
-          "prior": 1289.199951171875,
-          "priorDate": "2026-09-15"
+          "prior": 1300.0999755859375,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -462.4000244140625,
+          "delta": -465.0999755859375,
           "dir": "down",
           "score": -1.5,
-          "prior": 1355.9000244140625,
-          "priorDate": "2026-06-16"
+          "prior": 1349.0999755859375,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -10116,9 +10116,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/RB=F",
-      "latest": 2.3227999210357666,
-      "asOf": "2026-12-15",
-      "n": 6563,
+      "latest": 2.336400032043457,
+      "asOf": "2026-12-16",
+      "n": 6564,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -10127,39 +10127,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.16480016708374023,
+          "delta": -0.1531999111175537,
           "dir": "down",
           "score": -1.5,
-          "prior": 2.487600088119507,
-          "priorDate": "2026-12-08"
+          "prior": 2.4895999431610107,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -0.2109999656677246,
+          "delta": -0.23849987983703613,
           "dir": "down",
           "score": -1.5,
-          "prior": 2.533799886703491,
-          "priorDate": "2026-12-01"
+          "prior": 2.574899911880493,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -0.2986001968383789,
+          "delta": -0.20149993896484375,
           "dir": "down",
           "score": -1.5,
-          "prior": 2.6214001178741455,
-          "priorDate": "2026-11-13"
+          "prior": 2.537899971008301,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -1.1424000263214111,
+          "delta": -1.1485998630523682,
           "dir": "down",
           "score": -1.5,
-          "prior": 3.4651999473571777,
-          "priorDate": "2026-09-15"
+          "prior": 3.484999895095825,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -0.5577001571655273,
+          "delta": -0.573199987411499,
           "dir": "down",
           "score": -1.5,
-          "prior": 2.880500078201294,
-          "priorDate": "2026-06-16"
+          "prior": 2.909600019454956,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -10185,9 +10185,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/HO=F",
-      "latest": 3.134000062942505,
-      "asOf": "2026-12-15",
-      "n": 6602,
+      "latest": 3.136899948120117,
+      "asOf": "2026-12-16",
+      "n": 6603,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -10196,39 +10196,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.2705998420715332,
+          "delta": -0.23180007934570312,
           "dir": "down",
           "score": -1.5,
-          "prior": 3.404599905014038,
-          "priorDate": "2026-12-08"
+          "prior": 3.3687000274658203,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -0.6217000484466553,
+          "delta": -0.6263999938964844,
           "dir": "down",
           "score": -1.5,
-          "prior": 3.75570011138916,
-          "priorDate": "2026-12-01"
+          "prior": 3.7632999420166016,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -1.124500036239624,
+          "delta": -0.9449000358581543,
           "dir": "down",
           "score": -1.5,
-          "prior": 4.258500099182129,
-          "priorDate": "2026-11-13"
+          "prior": 4.0817999839782715,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -2.128000020980835,
+          "delta": -2.109600067138672,
           "dir": "down",
           "score": -1.5,
-          "prior": 5.26200008392334,
-          "priorDate": "2026-09-15"
+          "prior": 5.246500015258789,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -0.03620004653930664,
+          "delta": -0.057700157165527344,
           "dir": "down",
-          "score": -0.452500581741333,
-          "prior": 3.1702001094818115,
-          "priorDate": "2026-06-16"
+          "score": -0.7212519645690918,
+          "prior": 3.1946001052856445,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -10254,7 +10254,7 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/TTF=F",
-      "latest": 70.82499694824219,
+      "latest": 71.68099975585938,
       "asOf": "2026-12-15",
       "n": 2302,
       "anchor": {
@@ -10265,35 +10265,35 @@
       },
       "impulse": {
         "1w": {
-          "delta": -8.615005493164062,
+          "delta": -7.759002685546875,
           "dir": "down",
           "score": -1.5,
           "prior": 79.44000244140625,
           "priorDate": "2026-12-08"
         },
         "2w": {
-          "delta": -12.912002563476562,
+          "delta": -12.055999755859375,
           "dir": "down",
           "score": -1.5,
           "prior": 83.73699951171875,
           "priorDate": "2026-12-01"
         },
         "1m": {
-          "delta": -20.12700653076172,
+          "delta": -19.27100372314453,
           "dir": "down",
           "score": -1.5,
           "prior": 90.9520034790039,
           "priorDate": "2026-11-13"
         },
         "3m": {
-          "delta": -9.235000610351562,
+          "delta": -8.378997802734375,
           "dir": "down",
           "score": -1.5,
           "prior": 80.05999755859375,
           "priorDate": "2026-09-15"
         },
         "6m": {
-          "delta": 29.05599594116211,
+          "delta": 29.911998748779297,
           "dir": "up",
           "score": 1.5,
           "prior": 41.76900100708008,
@@ -10301,7 +10301,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 0
+      "staleDays": 1
     },
     "CORN": {
       "id": "CORN",
@@ -10323,9 +10323,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/ZC=F",
-      "latest": 444.75,
-      "asOf": "2026-12-15",
-      "n": 6610,
+      "latest": 442.25,
+      "asOf": "2026-12-16",
+      "n": 6611,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -10334,39 +10334,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": 7.75,
+          "delta": 3,
           "dir": "up",
-          "score": 1.0890949971894321,
-          "prior": 437,
-          "priorDate": "2026-12-08"
+          "score": 0.4239683436970039,
+          "prior": 439.25,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -1.25,
-          "dir": "flat",
-          "score": -0.17566048341765036,
-          "prior": 446,
-          "priorDate": "2026-12-01"
+          "delta": -6.75,
+          "dir": "down",
+          "score": -0.9539287733182589,
+          "prior": 449,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -0.75,
-          "dir": "flat",
-          "score": -0.10539629005059022,
-          "prior": 445.5,
-          "priorDate": "2026-11-13"
+          "delta": -6.5,
+          "dir": "down",
+          "score": -0.9185980780101751,
+          "prior": 448.75,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -91,
+          "delta": -92,
           "dir": "down",
           "score": -1.5,
-          "prior": 535.75,
-          "priorDate": "2026-09-15"
+          "prior": 534.25,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": 31,
+          "delta": 21.25,
           "dir": "up",
           "score": 1.5,
-          "prior": 413.75,
-          "priorDate": "2026-06-16"
+          "prior": 421,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -10392,9 +10392,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/ZW=F",
-      "latest": 551.75,
-      "asOf": "2026-12-15",
-      "n": 6622,
+      "latest": 560.25,
+      "asOf": "2026-12-16",
+      "n": 6623,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -10403,39 +10403,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -1.5,
-          "dir": "flat",
-          "score": -0.16991391028545538,
-          "prior": 553.25,
-          "priorDate": "2026-12-08"
+          "delta": 20.75,
+          "dir": "up",
+          "score": 1.5,
+          "prior": 539.5,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -12.75,
+          "delta": -4.25,
           "dir": "down",
-          "score": -1.4442682374263707,
+          "score": -0.47411869701026327,
           "prior": 564.5,
-          "priorDate": "2026-12-01"
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -41.5,
+          "delta": -26.75,
           "dir": "down",
           "score": -1.5,
-          "prior": 593.25,
-          "priorDate": "2026-11-13"
+          "prior": 587,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -176.75,
+          "delta": -170.5,
           "dir": "down",
           "score": -1.5,
-          "prior": 728.5,
-          "priorDate": "2026-09-15"
+          "prior": 730.75,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -44.25,
+          "delta": -52.5,
           "dir": "down",
           "score": -1.5,
-          "prior": 596,
-          "priorDate": "2026-06-16"
+          "prior": 612.75,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -10461,9 +10461,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/ZS=F",
-      "latest": 1243.5,
-      "asOf": "2026-12-15",
-      "n": 6602,
+      "latest": 1245.25,
+      "asOf": "2026-12-16",
+      "n": 6603,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -10472,39 +10472,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -21,
+          "delta": -24.25,
           "dir": "down",
-          "score": -1.0554885404101326,
-          "prior": 1264.5,
-          "priorDate": "2026-12-08"
+          "score": -1.2171250752860872,
+          "prior": 1269.5,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -27.5,
+          "delta": -28,
           "dir": "down",
-          "score": -1.3821873743466022,
-          "prior": 1271,
-          "priorDate": "2026-12-01"
+          "score": -1.4053402931138326,
+          "prior": 1273.25,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": 0.5,
-          "dir": "flat",
-          "score": 0.025130679533574587,
-          "prior": 1243,
-          "priorDate": "2026-11-13"
+          "delta": 16.25,
+          "dir": "up",
+          "score": 0.8155992772535635,
+          "prior": 1229,
+          "priorDate": "2026-11-16"
         },
         "3m": {
           "delta": -75.25,
           "dir": "down",
           "score": -1.5,
-          "prior": 1318.75,
-          "priorDate": "2026-09-15"
+          "prior": 1320.5,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": 113.5,
+          "delta": 113.25,
           "dir": "up",
           "score": 1.5,
-          "prior": 1130,
-          "priorDate": "2026-06-16"
+          "prior": 1132,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -10530,9 +10530,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/BNB-USD",
-      "latest": 428.7699890136719,
-      "asOf": "2026-12-15",
-      "n": 3324,
+      "latest": 430.1300048828125,
+      "asOf": "2026-12-16",
+      "n": 3325,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -10541,39 +10541,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -17.249267578125,
+          "delta": -27.8414306640625,
           "dir": "down",
           "score": -1.5,
-          "prior": 446.0192565917969,
-          "priorDate": "2026-12-08"
+          "prior": 457.971435546875,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -136.31613159179688,
+          "delta": -128.1446533203125,
           "dir": "down",
           "score": -1.5,
-          "prior": 565.0861206054688,
-          "priorDate": "2026-12-01"
+          "prior": 558.274658203125,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -167.21902465820312,
+          "delta": -160.561279296875,
           "dir": "down",
           "score": -1.5,
-          "prior": 595.989013671875,
-          "priorDate": "2026-11-15"
+          "prior": 590.6912841796875,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -283.3906555175781,
+          "delta": -295.4459228515625,
           "dir": "down",
           "score": -1.5,
-          "prior": 712.16064453125,
-          "priorDate": "2026-09-15"
+          "prior": 725.575927734375,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -175.57614135742188,
+          "delta": -170.82867431640625,
           "dir": "down",
           "score": -1.5,
-          "prior": 604.3461303710938,
-          "priorDate": "2026-06-16"
+          "prior": 600.9586791992188,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -10599,9 +10599,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/XRP-USD",
-      "latest": 0.7462999820709229,
-      "asOf": "2026-12-15",
-      "n": 3324,
+      "latest": 0.7372999787330627,
+      "asOf": "2026-12-16",
+      "n": 3325,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -10610,39 +10610,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.042632997035980225,
+          "delta": -0.07843202352523804,
           "dir": "down",
-          "score": -0.5329124629497528,
-          "prior": 0.7889329791069031,
-          "priorDate": "2026-12-08"
+          "score": -0.9804002940654755,
+          "prior": 0.8157320022583008,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -0.20015203952789307,
+          "delta": -0.18880802392959595,
           "dir": "down",
           "score": -1.5,
-          "prior": 0.9464520215988159,
-          "priorDate": "2026-12-01"
+          "prior": 0.9261080026626587,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -0.22831302881240845,
+          "delta": -0.21737003326416016,
           "dir": "down",
           "score": -1.5,
-          "prior": 0.9746130108833313,
-          "priorDate": "2026-11-15"
+          "prior": 0.9546700119972229,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -0.5383920669555664,
+          "delta": -0.5620409846305847,
           "dir": "down",
           "score": -1.5,
-          "prior": 1.2846920490264893,
-          "priorDate": "2026-09-15"
+          "prior": 1.2993409633636475,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -0.4696890115737915,
+          "delta": -0.44778507947921753,
           "dir": "down",
           "score": -1.5,
-          "prior": 1.2159889936447144,
-          "priorDate": "2026-06-16"
+          "prior": 1.1850850582122803,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -10668,9 +10668,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/SOL-USD",
-      "latest": 55.7400016784668,
-      "asOf": "2026-12-15",
-      "n": 2441,
+      "latest": 55.22999954223633,
+      "asOf": "2026-12-16",
+      "n": 2442,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -10679,39 +10679,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -3.91033935546875,
+          "delta": -7.154117584228516,
           "dir": "down",
           "score": -1.5,
-          "prior": 59.65034103393555,
-          "priorDate": "2026-12-08"
+          "prior": 62.384117126464844,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -16.671955108642578,
+          "delta": -15.212627410888672,
           "dir": "down",
           "score": -1.5,
-          "prior": 72.41195678710938,
-          "priorDate": "2026-12-01"
+          "prior": 70.442626953125,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -16.938922882080078,
+          "delta": -16.275318145751953,
           "dir": "down",
           "score": -1.5,
-          "prior": 72.67892456054688,
-          "priorDate": "2026-11-15"
+          "prior": 71.50531768798828,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -41.14836502075195,
+          "delta": -43.411861419677734,
           "dir": "down",
           "score": -1.5,
-          "prior": 96.88836669921875,
-          "priorDate": "2026-09-15"
+          "prior": 98.64186096191406,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -17.673786163330078,
+          "delta": -16.700984954833984,
           "dir": "down",
           "score": -1.5,
-          "prior": 73.41378784179688,
-          "priorDate": "2026-06-16"
+          "prior": 71.93098449707031,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -10737,9 +10737,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/TRX-USD",
-      "latest": 0.2774028480052948,
-      "asOf": "2026-12-15",
-      "n": 3324,
+      "latest": 0.28053367137908936,
+      "asOf": "2026-12-16",
+      "n": 3325,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -10748,39 +10748,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": 0.008271843194961548,
+          "delta": 0.008832663297653198,
           "dir": "flat",
-          "score": 0.10339803993701935,
-          "prior": 0.26913100481033325,
-          "priorDate": "2026-12-08"
+          "score": 0.11040829122066498,
+          "prior": 0.27170100808143616,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -0.010817140340805054,
+          "delta": -0.010483324527740479,
           "dir": "flat",
-          "score": -0.13521425426006317,
-          "prior": 0.28821998834609985,
-          "priorDate": "2026-12-01"
+          "score": -0.13104155659675598,
+          "prior": 0.29101699590682983,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -0.027848154306411743,
+          "delta": -0.024449318647384644,
           "dir": "down",
-          "score": -0.3481019288301468,
-          "prior": 0.30525100231170654,
-          "priorDate": "2026-11-15"
+          "score": -0.30561648309230804,
+          "prior": 0.304982990026474,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -0.05541914701461792,
+          "delta": -0.05487433075904846,
           "dir": "down",
-          "score": -0.692739337682724,
-          "prior": 0.3328219950199127,
-          "priorDate": "2026-09-15"
+          "score": -0.6859291344881058,
+          "prior": 0.3354080021381378,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -0.03920814394950867,
+          "delta": -0.040940314531326294,
           "dir": "down",
-          "score": -0.49010179936885834,
-          "prior": 0.31661099195480347,
-          "priorDate": "2026-06-16"
+          "score": -0.5117539316415787,
+          "prior": 0.32147398591041565,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -10806,9 +10806,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/HYPE32196-USD",
-      "latest": 60.2599983215332,
-      "asOf": "2026-12-15",
-      "n": 746,
+      "latest": 62.959999084472656,
+      "asOf": "2026-12-16",
+      "n": 747,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -10817,39 +10817,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": 0.9762916564941406,
-          "dir": "up",
-          "score": 1.01258264570976,
-          "prior": 59.28370666503906,
-          "priorDate": "2026-12-08"
+          "delta": -1.4135818481445312,
+          "dir": "down",
+          "score": -1.4032539198499132,
+          "prior": 64.37358093261719,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -7.440975189208984,
+          "delta": -1.2424087524414062,
           "dir": "down",
-          "score": -1.5,
-          "prior": 67.70097351074219,
-          "priorDate": "2026-12-01"
+          "score": -1.2333314510282174,
+          "prior": 64.20240783691406,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -7.807094573974609,
+          "delta": -6.914306640625,
           "dir": "down",
           "score": -1.5,
-          "prior": 68.06709289550781,
-          "priorDate": "2026-11-15"
+          "prior": 69.87430572509766,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -16.656269073486328,
+          "delta": -15.278411865234375,
           "dir": "down",
           "score": -1.5,
-          "prior": 76.91626739501953,
-          "priorDate": "2026-09-15"
+          "prior": 78.23841094970703,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -13.269481658935547,
+          "delta": -8.13140869140625,
           "dir": "down",
           "score": -1.5,
-          "prior": 73.52947998046875,
-          "priorDate": "2026-06-16"
+          "prior": 71.0914077758789,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -10875,9 +10875,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/ZEC-USD",
-      "latest": 625.760009765625,
-      "asOf": "2026-12-15",
-      "n": 3324,
+      "latest": 627.0900268554688,
+      "asOf": "2026-12-16",
+      "n": 3325,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -10886,39 +10886,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -142.77740478515625,
+          "delta": -168.361572265625,
           "dir": "down",
           "score": -1.5,
-          "prior": 768.5374145507812,
-          "priorDate": "2026-12-08"
+          "prior": 795.4515991210938,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -200.7200927734375,
+          "delta": -141.310546875,
           "dir": "down",
           "score": -1.5,
-          "prior": 826.4801025390625,
-          "priorDate": "2026-12-01"
+          "prior": 768.4005737304688,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -286.8558349609375,
+          "delta": -277.779296875,
           "dir": "down",
           "score": -1.5,
-          "prior": 912.6158447265625,
-          "priorDate": "2026-11-15"
+          "prior": 904.8693237304688,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -485.1859130859375,
+          "delta": -708.0093383789062,
           "dir": "down",
           "score": -1.5,
-          "prior": 1110.9459228515625,
-          "priorDate": "2026-09-15"
+          "prior": 1335.099365234375,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": 121.94802856445312,
+          "delta": 150.24942016601562,
           "dir": "up",
           "score": 1.5,
-          "prior": 503.8119812011719,
-          "priorDate": "2026-06-16"
+          "prior": 476.8406066894531,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -10944,9 +10944,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/DOGE-USD",
-      "latest": 0.04495999962091446,
-      "asOf": "2026-12-15",
-      "n": 3324,
+      "latest": 0.04402000084519386,
+      "asOf": "2026-12-16",
+      "n": 3325,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -10955,39 +10955,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.003570001572370529,
+          "delta": -0.005399998277425766,
           "dir": "flat",
-          "score": -0.044625019654631615,
-          "prior": 0.04853000119328499,
-          "priorDate": "2026-12-08"
+          "score": -0.06749997846782207,
+          "prior": 0.04941999912261963,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -0.013746000826358795,
+          "delta": -0.013673998415470123,
           "dir": "flat",
-          "score": -0.17182501032948494,
-          "prior": 0.058706000447273254,
-          "priorDate": "2026-12-01"
+          "score": -0.17092498019337654,
+          "prior": 0.057693999260663986,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -0.014896001666784286,
+          "delta": -0.014847997575998306,
           "dir": "flat",
-          "score": -0.18620002083480358,
-          "prior": 0.059856001287698746,
-          "priorDate": "2026-11-15"
+          "score": -0.18559996969997883,
+          "prior": 0.05886799842119217,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -0.03511600196361542,
+          "delta": -0.03684600070118904,
           "dir": "down",
-          "score": -0.4389500245451927,
-          "prior": 0.08007600158452988,
-          "priorDate": "2026-09-15"
+          "score": -0.460575008764863,
+          "prior": 0.0808660015463829,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -0.04215499758720398,
+          "delta": -0.04177699610590935,
           "dir": "down",
-          "score": -0.5269374698400497,
-          "prior": 0.08711499720811844,
-          "priorDate": "2026-06-16"
+          "score": -0.5222124513238668,
+          "prior": 0.08579699695110321,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -11013,9 +11013,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/XMR-USD",
-      "latest": 352.4986267089844,
-      "asOf": "2026-12-15",
-      "n": 3324,
+      "latest": 357.6090393066406,
+      "asOf": "2026-12-16",
+      "n": 3325,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -11024,39 +11024,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": 6.385833740234375,
-          "dir": "up",
-          "score": 1.1322444359312334,
-          "prior": 346.11279296875,
-          "priorDate": "2026-12-08"
+          "delta": 1.032989501953125,
+          "dir": "flat",
+          "score": 0.1805375054200187,
+          "prior": 356.5760498046875,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -35.204925537109375,
+          "delta": -30.461669921875,
           "dir": "down",
           "score": -1.5,
-          "prior": 387.70355224609375,
-          "priorDate": "2026-12-01"
+          "prior": 388.0707092285156,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -145.3792724609375,
+          "delta": -135.36715698242188,
           "dir": "down",
           "score": -1.5,
-          "prior": 497.8778991699219,
-          "priorDate": "2026-11-15"
+          "prior": 492.9761962890625,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -153.38088989257812,
+          "delta": -140.27279663085938,
           "dir": "down",
           "score": -1.5,
-          "prior": 505.8795166015625,
-          "priorDate": "2026-09-15"
+          "prior": 497.8818359375,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": 6.967010498046875,
+          "delta": 20.9251708984375,
           "dir": "up",
-          "score": 1.2352903618186815,
-          "prior": 345.5316162109375,
-          "priorDate": "2026-06-16"
+          "score": 1.5,
+          "prior": 336.6838684082031,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -11082,9 +11082,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/LEO-USD",
-      "latest": 9.474529266357422,
-      "asOf": "2026-12-15",
-      "n": 2766,
+      "latest": 9.495526313781738,
+      "asOf": "2026-12-16",
+      "n": 2767,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -11093,39 +11093,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": 0.38210582733154297,
+          "delta": 0.4180440902709961,
           "dir": "up",
           "score": 1.5,
-          "prior": 9.092423439025879,
-          "priorDate": "2026-12-08"
+          "prior": 9.077482223510742,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": 0.1375112533569336,
+          "delta": 0.18918418884277344,
           "dir": "up",
-          "score": 0.9071113818103781,
-          "prior": 9.337018013000488,
-          "priorDate": "2026-12-01"
+          "score": 1.2452192129163029,
+          "prior": 9.306342124938965,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": 0.3082742691040039,
+          "delta": 0.30512428283691406,
           "dir": "up",
           "score": 1.5,
-          "prior": 9.166254997253418,
-          "priorDate": "2026-11-15"
+          "prior": 9.190402030944824,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": 0.6495380401611328,
+          "delta": 0.5163307189941406,
           "dir": "up",
           "score": 1.5,
-          "prior": 8.824991226196289,
-          "priorDate": "2026-09-15"
+          "prior": 8.979195594787598,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -0.26491641998291016,
+          "delta": -0.20383548736572266,
           "dir": "down",
-          "score": -1.5,
-          "prior": 9.739445686340332,
-          "priorDate": "2026-06-16"
+          "score": -1.3416547476538851,
+          "prior": 9.699361801147461,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -11151,9 +11151,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/LINK-USD",
-      "latest": 6.9120001792907715,
-      "asOf": "2026-12-15",
-      "n": 3324,
+      "latest": 6.949999809265137,
+      "asOf": "2026-12-16",
+      "n": 3325,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -11162,39 +11162,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.3568549156188965,
+          "delta": -0.6127099990844727,
           "dir": "down",
           "score": -1.5,
-          "prior": 7.268855094909668,
-          "priorDate": "2026-12-08"
+          "prior": 7.562709808349609,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -1.9914698600769043,
+          "delta": -1.8853158950805664,
           "dir": "down",
           "score": -1.5,
-          "prior": 8.903470039367676,
-          "priorDate": "2026-12-01"
+          "prior": 8.835315704345703,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -2.3712992668151855,
+          "delta": -2.1731929779052734,
           "dir": "down",
           "score": -1.5,
-          "prior": 9.283299446105957,
-          "priorDate": "2026-11-15"
+          "prior": 9.12319278717041,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -3.9790358543395996,
+          "delta": -4.097363471984863,
           "dir": "down",
           "score": -1.5,
-          "prior": 10.891036033630371,
-          "priorDate": "2026-09-15"
+          "prior": 11.04736328125,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -1.3525433540344238,
+          "delta": -1.12725830078125,
           "dir": "down",
           "score": -1.5,
-          "prior": 8.264543533325195,
-          "priorDate": "2026-06-16"
+          "prior": 8.077258110046387,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -11220,9 +11220,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/ADA-USD",
-      "latest": 0.11979000270366669,
-      "asOf": "2026-12-15",
-      "n": 3324,
+      "latest": 0.12001000344753265,
+      "asOf": "2026-12-16",
+      "n": 3325,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -11231,39 +11231,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.007773995399475098,
+          "delta": -0.010703995823860168,
           "dir": "flat",
-          "score": -0.09717494249343872,
-          "prior": 0.12756399810314178,
-          "priorDate": "2026-12-08"
+          "score": -0.1337999477982521,
+          "prior": 0.13071399927139282,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -0.02853699028491974,
+          "delta": -0.023602992296218872,
           "dir": "down",
-          "score": -0.35671237856149673,
-          "prior": 0.14832699298858643,
-          "priorDate": "2026-12-01"
+          "score": -0.2950374037027359,
+          "prior": 0.14361299574375153,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -0.03545500338077545,
+          "delta": -0.03289300203323364,
           "dir": "down",
-          "score": -0.44318754225969315,
-          "prior": 0.15524500608444214,
-          "priorDate": "2026-11-15"
+          "score": -0.41116252541542053,
+          "prior": 0.1529030054807663,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -0.07563300430774689,
+          "delta": -0.07606999576091766,
           "dir": "down",
-          "score": -0.9454125538468361,
-          "prior": 0.19542300701141357,
-          "priorDate": "2026-09-15"
+          "score": -0.9508749470114708,
+          "prior": 0.19607999920845032,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -0.052358001470565796,
+          "delta": -0.046581000089645386,
           "dir": "down",
-          "score": -0.6544750183820724,
-          "prior": 0.17214800417423248,
-          "priorDate": "2026-06-16"
+          "score": -0.5822625011205673,
+          "prior": 0.16659100353717804,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -11289,9 +11289,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/XLM-USD",
-      "latest": 0.1185000017285347,
-      "asOf": "2026-12-15",
-      "n": 3324,
+      "latest": 0.11587800085544586,
+      "asOf": "2026-12-16",
+      "n": 3325,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -11300,39 +11300,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.0028560012578964233,
+          "delta": -0.007166996598243713,
           "dir": "flat",
-          "score": -0.03570001572370529,
-          "prior": 0.12135600298643112,
-          "priorDate": "2026-12-08"
+          "score": -0.08958745747804642,
+          "prior": 0.12304499745368958,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -0.004997000098228455,
+          "delta": -0.0049619972705841064,
           "dir": "flat",
-          "score": -0.06246250122785568,
-          "prior": 0.12349700182676315,
-          "priorDate": "2026-12-01"
+          "score": -0.06202496588230133,
+          "prior": 0.12083999812602997,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -0.023012004792690277,
+          "delta": -0.02180500328540802,
           "dir": "down",
-          "score": -0.28765005990862846,
-          "prior": 0.14151200652122498,
-          "priorDate": "2026-11-15"
+          "score": -0.27256254106760025,
+          "prior": 0.13768300414085388,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -0.057611994445323944,
+          "delta": -0.06770500540733337,
           "dir": "down",
-          "score": -0.7201499305665493,
-          "prior": 0.17611199617385864,
-          "priorDate": "2026-09-15"
+          "score": -0.8463125675916672,
+          "prior": 0.18358300626277924,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -0.0975480005145073,
+          "delta": -0.10965099930763245,
           "dir": "down",
-          "score": -1.2193500064313412,
-          "prior": 0.216048002243042,
-          "priorDate": "2026-06-16"
+          "score": -1.3706374913454056,
+          "prior": 0.2255290001630783,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -11358,9 +11358,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/BCH-USD",
-      "latest": 179.5399932861328,
-      "asOf": "2026-12-15",
-      "n": 3324,
+      "latest": 180.0800018310547,
+      "asOf": "2026-12-16",
+      "n": 3325,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -11369,39 +11369,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": -7.6873931884765625,
+          "delta": -7.391876220703125,
           "dir": "down",
           "score": -1.5,
-          "prior": 187.22738647460938,
-          "priorDate": "2026-12-08"
+          "prior": 187.4718780517578,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -32.644317626953125,
+          "delta": -33.44273376464844,
           "dir": "down",
           "score": -1.5,
-          "prior": 212.18431091308594,
-          "priorDate": "2026-12-01"
+          "prior": 213.52273559570312,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -30.9283447265625,
+          "delta": -28.273574829101562,
           "dir": "down",
           "score": -1.5,
-          "prior": 210.4683380126953,
-          "priorDate": "2026-11-15"
+          "prior": 208.35357666015625,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -37.42718505859375,
+          "delta": -40.91357421875,
           "dir": "down",
           "score": -1.5,
-          "prior": 216.96717834472656,
-          "priorDate": "2026-09-15"
+          "prior": 220.9935760498047,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -35.97715759277344,
+          "delta": -32.17204284667969,
           "dir": "down",
           "score": -1.5,
-          "prior": 215.51715087890625,
-          "priorDate": "2026-06-16"
+          "prior": 212.25204467773438,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -11427,9 +11427,9 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/LTC-USD",
-      "latest": 38.856998443603516,
-      "asOf": "2026-12-15",
-      "n": 4473,
+      "latest": 41.9379997253418,
+      "asOf": "2026-12-16",
+      "n": 4474,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -11438,39 +11438,39 @@
       },
       "impulse": {
         "1w": {
-          "delta": 3.908966064453125,
+          "delta": 6.018604278564453,
           "dir": "up",
           "score": 1.5,
-          "prior": 34.94803237915039,
-          "priorDate": "2026-12-08"
+          "prior": 35.919395446777344,
+          "priorDate": "2026-12-09"
         },
         "2w": {
-          "delta": -3.9546966552734375,
-          "dir": "down",
-          "score": -1.5,
-          "prior": 42.81169509887695,
-          "priorDate": "2026-12-01"
+          "delta": 0.3014030456542969,
+          "dir": "up",
+          "score": 0.4491795144442842,
+          "prior": 41.6365966796875,
+          "priorDate": "2026-12-02"
         },
         "1m": {
-          "delta": -6.6513824462890625,
+          "delta": -2.4989089965820312,
           "dir": "down",
           "score": -1.5,
-          "prior": 45.50838088989258,
-          "priorDate": "2026-11-15"
+          "prior": 44.43690872192383,
+          "priorDate": "2026-11-16"
         },
         "3m": {
-          "delta": -12.396686553955078,
+          "delta": -9.746353149414062,
           "dir": "down",
           "score": -1.5,
-          "prior": 51.253684997558594,
-          "priorDate": "2026-09-15"
+          "prior": 51.68435287475586,
+          "priorDate": "2026-09-16"
         },
         "6m": {
-          "delta": -6.776271820068359,
+          "delta": -2.9223899841308594,
           "dir": "down",
           "score": -1.5,
-          "prior": 45.633270263671875,
-          "priorDate": "2026-06-16"
+          "prior": 44.860389709472656,
+          "priorDate": "2026-06-17"
         }
       },
       "status": "ok",
@@ -11562,59 +11562,59 @@
       "freshness": "live",
       "source": "derived (EFFR−target pre-2018-04-02; SOFR−target from 2018-04-02)",
       "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/sofr",
-      "latest": -12.00000000000001,
-      "asOf": "2026-12-11",
-      "n": 12490,
+      "latest": -11.000000000000032,
+      "asOf": "2026-12-14",
+      "n": 12491,
       "norm": {
-        "mean": -16.37142857142857,
-        "sd": 5.76154268834831,
+        "mean": -16.364285714285714,
+        "sd": 5.762618511479272,
         "n": 1260
       },
       "anchor": {
         "kind": "sofr_spread",
-        "score": -0.37936268182729876,
-        "why": "funding -12bp vs the policy ceiling — above normal (5y average -16bp, +0.8σ); above normal means cash is getting scarce",
+        "score": -0.46543821212526026,
+        "why": "funding -11bp vs the policy ceiling — above normal (5y average -16bp, +0.9σ); above normal means cash is getting scarce",
         "votes": true
       },
       "impulse": {
         "1w": {
-          "delta": -3.000000000000025,
+          "delta": -2.000000000000046,
           "dir": "down",
           "score": 1.5,
           "prior": -8.999999999999986,
-          "priorDate": "2026-12-04"
+          "priorDate": "2026-12-07"
         },
         "2w": {
-          "delta": -10.000000000000009,
+          "delta": -14.000000000000057,
           "dir": "down",
           "score": 1.5,
-          "prior": -2.0000000000000018,
-          "priorDate": "2026-11-27"
+          "prior": 3.000000000000025,
+          "priorDate": "2026-11-30"
         },
         "1m": {
           "delta": -1.000000000000023,
           "dir": "down",
           "score": 1.5,
-          "prior": -10.999999999999988,
-          "priorDate": "2026-11-10"
+          "prior": -10.000000000000009,
+          "priorDate": "2026-11-13"
         },
         "3m": {
-          "delta": 0.9999999999999787,
+          "delta": 1.9999999999999574,
           "dir": "up",
           "score": -1.5,
           "prior": -12.99999999999999,
-          "priorDate": "2026-09-11"
+          "priorDate": "2026-09-14"
         },
         "6m": {
-          "delta": -2.0000000000000018,
+          "delta": -5.000000000000027,
           "dir": "down",
           "score": 1.5,
-          "prior": -10.000000000000009,
-          "priorDate": "2026-06-12"
+          "prior": -6.000000000000005,
+          "priorDate": "2026-06-15"
         }
       },
       "status": "ok",
-      "staleDays": 4
+      "staleDays": 2
     },
     "RESERVES_GDP": {
       "id": "RESERVES_GDP",
@@ -11688,7 +11688,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 6
+      "staleDays": 7
     },
     "NETLIQ_GDP": {
       "id": "NETLIQ_GDP",
@@ -11762,7 +11762,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 6
+      "staleDays": 7
     },
     "GLOBAL_CB": {
       "id": "GLOBAL_CB",
@@ -11831,7 +11831,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 6
+      "staleDays": 7
     },
     "GLOBAL_CB_YOY": {
       "id": "GLOBAL_CB_YOY",
@@ -11900,7 +11900,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 6
+      "staleDays": 7
     },
     "DOLLAR_YOY": {
       "id": "DOLLAR_YOY",
@@ -11969,7 +11969,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 4
+      "staleDays": 5
     },
     "G3_10Y": {
       "id": "G3_10Y",
@@ -11991,50 +11991,50 @@
       "freshness": "live",
       "source": "derived (mean of daily Bund, gilt and JGB 10-year)",
       "sourceUrl": "https://www.bundesbank.de/en/statistics/money-and-capital-markets/interest-rates-and-yields/daily-term-structure-on-listed-federal-securities-651570",
-      "latest": 3.4732,
-      "asOf": "2026-12-14",
-      "n": 7531,
+      "latest": 3.4765333333333337,
+      "asOf": "2026-12-15",
+      "n": 7532,
       "anchor": {
         "kind": "g3_10y",
-        "score": -0.15773333333333328,
+        "score": -0.15884444444444457,
         "why": "German, UK and Japanese 10-year average 3.5%",
         "votes": true
       },
       "impulse": {
         "1w": {
-          "delta": -0.13433333333333408,
+          "delta": -0.10683333333333334,
           "dir": "down",
-          "score": 1.5,
-          "prior": 3.607533333333334,
-          "priorDate": "2026-12-07"
+          "score": 1.3354166666666667,
+          "prior": 3.583366666666667,
+          "priorDate": "2026-12-08"
         },
         "2w": {
-          "delta": -0.1513,
+          "delta": -0.17909999999999915,
           "dir": "down",
           "score": 1.5,
-          "prior": 3.6245,
-          "priorDate": "2026-11-30"
+          "prior": 3.655633333333333,
+          "priorDate": "2026-12-01"
         },
         "1m": {
-          "delta": -0.2806666666666673,
+          "delta": -0.27733333333333343,
           "dir": "down",
           "score": 1.5,
           "prior": 3.753866666666667,
           "priorDate": "2026-11-13"
         },
         "3m": {
-          "delta": -0.35350000000000037,
+          "delta": -0.3690666666666669,
           "dir": "down",
           "score": 1.5,
-          "prior": 3.8267,
-          "priorDate": "2026-09-14"
+          "prior": 3.8456000000000006,
+          "priorDate": "2026-09-15"
         },
         "6m": {
-          "delta": 0.17436666666666678,
+          "delta": 0.15950000000000086,
           "dir": "up",
           "score": -1.5,
-          "prior": 3.298833333333333,
-          "priorDate": "2026-06-15"
+          "prior": 3.317033333333333,
+          "priorDate": "2026-06-16"
         }
       },
       "status": "ok",
@@ -12369,7 +12369,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 25
+      "staleDays": 26
     },
     "GOLD_COT": {
       "id": "GOLD_COT",
@@ -12438,7 +12438,7 @@
         }
       },
       "status": "ok",
-      "staleDays": 7
+      "staleDays": 8
     }
   },
   "errors": [
@@ -12454,41 +12454,41 @@
   },
   "valCenter": {
     "THREEFFTP10": {
-      "median": 1.0807,
+      "median": 1.081,
       "scale": 0.75,
-      "n": 5985,
+      "n": 5990,
       "source": "archive-median",
-      "archiveMedian": 1.0807,
+      "archiveMedian": 1.081,
       "sampleFrom": "2003-01-02",
-      "sampleTo": "2026-12-04"
+      "sampleTo": "2026-12-11"
     },
     "DFII10": {
       "median": 1.08,
       "scale": 0.8,
-      "n": 5990,
+      "n": 5991,
       "source": "archive-median",
       "archiveMedian": 1.08,
       "sampleFrom": "2003-01-02",
-      "sampleTo": "2026-12-11"
+      "sampleTo": "2026-12-14"
     },
     "BAMLH0A0HYM2": {
       "median": 3.5,
       "scale": 1.5,
-      "n": 854,
+      "n": 855,
       "source": "band-mid",
       "archiveMedian": 3.09,
       "sampleFrom": "2023-09-11",
-      "sampleTo": "2026-12-11",
+      "sampleTo": "2026-12-14",
       "why": "ICE HY OAS on FRED is ~3y of cycle tights (archive median ~3.05). Centre sits at 3.5 — between that sample and the long-run typical of 4 — so the valuation leg still separates days inside this regime without treating cycle-tights as normal."
     },
     "BAA10Y": {
-      "median": 2.24,
+      "median": 2.235,
       "scale": 0.7,
-      "n": 5985,
+      "n": 5986,
       "source": "archive-median",
-      "archiveMedian": 2.24,
+      "archiveMedian": 2.235,
       "sampleFrom": "2003-01-02",
-      "sampleTo": "2026-12-11"
+      "sampleTo": "2026-12-14"
     },
     "EQUITY_ERP": {
       "median": 3.51,
