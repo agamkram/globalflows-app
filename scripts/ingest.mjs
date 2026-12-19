@@ -291,6 +291,18 @@ async function fetchFredApi(seriesId, apiKey) {
   };
 }
 
+// The observations API 500s under a full morning pull, and the public CSV now
+// answers 403 to cloud runners. Try the API first; the CSV is the last resort.
+async function fetchFredAny(seriesId, apiKey, spec) {
+  if (!apiKey) return fetchFred(seriesId, spec);
+  try {
+    return await fetchFredApi(seriesId, apiKey);
+  } catch (err) {
+    process.stdout.write(`API fail (${err.message}); CSV… `);
+    return fetchFred(seriesId, spec);
+  }
+}
+
 async function fetchNyfedSofr() {
   // Last ~years via search; fall back to last 1000
   const url =
@@ -740,18 +752,7 @@ async function main() {
       let got;
       if (s.pipe === "fred") {
         if (!s.fred) throw new Error("missing fred id");
-        // The observations API 500s under a full morning pull. The public CSV
-        // is the same series, so a dead API call must not blank the row.
-        if (apiKey) {
-          try {
-            got = await fetchFredApi(s.fred, apiKey);
-          } catch (err) {
-            process.stdout.write(`API fail (${err.message}); CSV… `);
-            got = await fetchFred(s.fred, s);
-          }
-        } else {
-          got = await fetchFred(s.fred, s);
-        }
+        got = await fetchFredAny(s.fred, apiKey, s);
       } else if (s.pipe === "nyfed") {
         got = await fetchNyfedSofr();
       } else if (s.pipe === "yahoo") {
@@ -1051,8 +1052,8 @@ async function main() {
   // Adding balance sheets denominated in euro, yen and dollars requires converting
   // them first, and the conversion has to use market rates on the day rather than a
   // single spot rate, or the history becomes a chart of the exchange rate. FRED's
-  // daily FX runs back to 1999 (euro) and 1971 (yen) on the anonymous endpoint,
-  // deeper than the Yahoo pairs already on the tape, so it is fetched here instead.
+  // daily FX runs back to 1999 (euro) and 1971 (yen), deeper than the Yahoo
+  // pairs already on the tape, so it is fetched here instead.
   try {
     const sorted = (a) => [...(a || [])].sort((x, y) => x.date.localeCompare(y.date));
     /** Step a forward-fill cursor to the last print on or before `date`. */
@@ -1081,7 +1082,15 @@ async function main() {
       return out;
     };
 
-    const [eur, jpy] = await Promise.all([fetchFred("DEXUSEU"), fetchFred("DEXJPUS")]);
+    // Dollar, 12m change needs no FX legs, so it lands before they can fail.
+    const dollar = sorted(rawPoints.DTWEXBGS);
+    if (dollar.length > 300)
+      await emitDerived("DOLLAR_YOY", yoy(dollar, 12), "derived (broad dollar, 12-month change)");
+
+    const [eur, jpy] = await Promise.all([
+      fetchFredAny("DEXUSEU", apiKey),
+      fetchFredAny("DEXJPUS", apiKey),
+    ]);
     const usdPerEur = sorted(eur.points); // dollars per euro
     const jpyPerUsd = sorted(jpy.points); // yen per dollar
 
@@ -1112,10 +1121,6 @@ async function main() {
     if (g4.length < 200) throw new Error(`thin G4 overlap (${g4.length})`);
     await emitDerived("GLOBAL_CB", g4, "derived (Fed + ECB + BoJ + China FX reserves, in USD)");
     await emitDerived("GLOBAL_CB_YOY", yoy(g4, 20), "derived (G4 assets, 12-month change)");
-
-    const dollar = sorted(rawPoints.DTWEXBGS);
-    if (dollar.length > 300)
-      await emitDerived("DOLLAR_YOY", yoy(dollar, 12), "derived (broad dollar, 12-month change)");
   } catch (e) {
     console.log(`  GLOBAL_CB FAIL  ${e.message}`);
     errors.push({ id: "GLOBAL_CB", error: String(e.message || e) });
