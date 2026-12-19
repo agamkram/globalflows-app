@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:23:39.874Z",
+  "generatedAt": "2026-12-19T20:21:36.256Z",
   "catalogTitle": "GlobalFlows series book",
   "defaultGroup": "street",
   "layers": [
@@ -154,7 +154,7 @@
   ],
   "lightDist": {
     "version": 1,
-    "fittedAt": "2026-12-19T19:24:14.530Z",
+    "fittedAt": "2026-12-19T20:21:51.200Z",
     "n": 6030,
     "refSd": 0.5307,
     "lights": {
@@ -5517,30 +5517,70 @@
       "id": "SPX_EY",
       "name": "S&P earnings yield",
       "layer": "markets",
+      "street": "markets",
+      "causal": "assets",
       "units": "%",
       "freq": "monthly",
       "sign": 1,
       "light": null,
       "impulseLight": null,
       "weight": 1,
-      "note": "S&P 500 trailing earnings yield (Multpl). Valuation input for Equities — compared with the 10y real yield as EQUITY_ERP.",
+      "marketBucket": "equities",
+      "order": 110,
+      "note": "S&P 500 trailing earnings yield (Robert Shiller’s data; the latest point is the last reported 12-month earnings over today’s S&P close). Valuation input for Equities — compared with the 10y real yield as EQUITY_ERP.",
+      "sub": "Trailing E/P",
+      "search": "SPX_EY",
       "freshness": "live",
-      "source": "multpl",
-      "sourceUrl": "https://www.multpl.com/s-p-500-earnings-yield/table/by-month",
-      "latest": null,
-      "asOf": null,
-      "n": 0,
+      "source": "Shiller (earnings to 2026-09)",
+      "sourceUrl": "https://shillerdata.com/",
+      "latest": 4.047459803048514,
+      "asOf": "2026-12-18",
+      "n": 1916,
       "anchor": {
         "kind": "none",
         "score": null,
-        "why": "empty",
+        "why": "no level anchor — flow/impulse only",
         "votes": false
       },
-      "impulse": null,
-      "status": "empty",
-      "error": "fetch failed",
-      "street": "markets",
-      "causal": "assets"
+      "impulse": {
+        "1w": {
+          "delta": 0.05719247853508014,
+          "dir": "up",
+          "score": 0.7149059816885017,
+          "prior": 3.9902673245134337,
+          "priorDate": "2026-12-01"
+        },
+        "2w": {
+          "delta": 0.05719247853508014,
+          "dir": "up",
+          "score": 0.7149059816885017,
+          "prior": 3.9902673245134337,
+          "priorDate": "2026-12-01"
+        },
+        "1m": {
+          "delta": 0.05719247853508014,
+          "dir": "up",
+          "score": 0.7149059816885017,
+          "prior": 3.9902673245134337,
+          "priorDate": "2026-12-01"
+        },
+        "3m": {
+          "delta": -0.04254019695148603,
+          "dir": "down",
+          "score": -0.5317524618935754,
+          "prior": 4.09,
+          "priorDate": "2026-11-19"
+        },
+        "6m": {
+          "delta": 0.17745980304851372,
+          "dir": "up",
+          "score": 1.5,
+          "prior": 3.87,
+          "priorDate": "2026-11-13"
+        }
+      },
+      "status": "ok",
+      "staleDays": 1
     },
     "XLY": {
       "id": "XLY",
@@ -5601,10 +5641,10 @@
           "priorDate": "2026-09-18"
         },
         "6m": {
-          "delta": 0.9999542236328125,
+          "delta": 0.9999465942382812,
           "dir": "up",
-          "score": 0.5311221207577499,
-          "prior": 116.6700439453125,
+          "score": 0.5311180684320456,
+          "prior": 116.67005157470703,
           "priorDate": "2026-06-18"
         }
       },
@@ -5907,7 +5947,7 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/BTC-USD",
-      "latest": 47023.921875,
+      "latest": 46890.94140625,
       "asOf": "2026-12-19",
       "n": 4477,
       "anchor": {
@@ -5918,35 +5958,35 @@
       },
       "impulse": {
         "1w": {
-          "delta": -578.140625,
+          "delta": -711.12109375,
           "dir": "down",
-          "score": -0.7684129188235642,
+          "score": -0.9478391140479642,
           "prior": 47602.0625,
           "priorDate": "2026-12-12"
         },
         "2w": {
-          "delta": 4005.5859375,
+          "delta": 3872.60546875,
           "dir": "up",
           "score": 1.5,
           "prior": 43018.3359375,
           "priorDate": "2026-12-05"
         },
         "1m": {
-          "delta": -14877.8984375,
+          "delta": -15010.87890625,
           "dir": "down",
           "score": -1.5,
           "prior": 61901.8203125,
           "priorDate": "2026-11-19"
         },
         "3m": {
-          "delta": -34209.7578125,
+          "delta": -34342.73828125,
           "dir": "down",
           "score": -1.5,
           "prior": 81233.6796875,
           "priorDate": "2026-09-19"
         },
         "6m": {
-          "delta": -17215.75390625,
+          "delta": -17348.734375,
           "dir": "down",
           "score": -1.5,
           "prior": 64239.67578125,
@@ -8492,17 +8532,17 @@
           "priorDate": "2026-11-18"
         },
         "3m": {
-          "delta": -0.9091262817382812,
+          "delta": -0.9091339111328125,
           "dir": "down",
-          "score": -0.7472434498227349,
-          "prior": 76.94912719726562,
+          "score": -0.7472497206953345,
+          "prior": 76.94913482666016,
           "priorDate": "2026-09-18"
         },
         "6m": {
-          "delta": -1.197265625,
+          "delta": -1.1972732543945312,
           "dir": "down",
-          "score": -0.9840754952860596,
-          "prior": 77.23726654052734,
+          "score": -0.984081766158659,
+          "prior": 77.23727416992188,
           "priorDate": "2026-06-18"
         }
       },
@@ -8561,10 +8601,10 @@
           "priorDate": "2026-11-18"
         },
         "3m": {
-          "delta": 0.24908447265625,
+          "delta": 0.24907684326171875,
           "dir": "flat",
-          "score": 0.1508505814086731,
-          "prior": 102.95091247558594,
+          "score": 0.1508459608934376,
+          "prior": 102.95092010498047,
           "priorDate": "2026-09-18"
         },
         "6m": {
@@ -8775,10 +8815,10 @@
           "priorDate": "2026-09-18"
         },
         "6m": {
-          "delta": -4.031593322753906,
+          "delta": -4.031585693359375,
           "dir": "down",
           "score": -1.5,
-          "prior": 84.37158966064453,
+          "prior": 84.37158203125,
           "priorDate": "2026-06-18"
         }
       },
@@ -9258,10 +9298,10 @@
           "priorDate": "2026-09-18"
         },
         "6m": {
-          "delta": -1.6350631713867188,
+          "delta": -1.6350479125976562,
           "dir": "down",
-          "score": -1.1167243560932065,
-          "prior": 93.14506530761719,
+          "score": -1.1167139345622903,
+          "prior": 93.14505004882812,
           "priorDate": "2026-06-18"
         }
       },
@@ -9313,10 +9353,10 @@
           "priorDate": "2026-12-04"
         },
         "1m": {
-          "delta": 0.913848876953125,
+          "delta": 0.9138565063476562,
           "dir": "up",
-          "score": 0.6279885291483146,
-          "prior": 90.03614807128906,
+          "score": 0.6279937719979485,
+          "prior": 90.03614044189453,
           "priorDate": "2026-11-18"
         },
         "3m": {
@@ -9389,10 +9429,10 @@
           "priorDate": "2026-11-18"
         },
         "3m": {
-          "delta": 0.8756942749023438,
+          "delta": 0.875701904296875,
           "dir": "up",
-          "score": 0.6747736625514403,
-          "prior": 80.23430633544922,
+          "score": 0.6747795414462081,
+          "prior": 80.23429870605469,
           "priorDate": "2026-09-18"
         },
         "6m": {
@@ -9465,10 +9505,10 @@
           "priorDate": "2026-09-18"
         },
         "6m": {
-          "delta": -2.3898391723632812,
+          "delta": -2.3898468017578125,
           "dir": "down",
-          "score": -1.4330321736746736,
-          "prior": 106.61984252929688,
+          "score": -1.433036748529733,
+          "prior": 106.6198501586914,
           "priorDate": "2026-06-18"
         }
       },
@@ -9633,7 +9673,7 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/ETH-USD",
-      "latest": 1549.719970703125,
+      "latest": 1544.0899658203125,
       "asOf": "2026-12-19",
       "n": 3328,
       "anchor": {
@@ -9644,35 +9684,35 @@
       },
       "impulse": {
         "1w": {
-          "delta": 92.0135498046875,
+          "delta": 86.383544921875,
           "dir": "up",
           "score": 1.5,
           "prior": 1457.7064208984375,
           "priorDate": "2026-12-12"
         },
         "2w": {
-          "delta": 221.8341064453125,
+          "delta": 216.2041015625,
           "dir": "up",
           "score": 1.5,
           "prior": 1327.8858642578125,
           "priorDate": "2026-12-05"
         },
         "1m": {
-          "delta": -205.4698486328125,
+          "delta": -211.099853515625,
           "dir": "down",
           "score": -1.5,
           "prior": 1755.1898193359375,
           "priorDate": "2026-11-19"
         },
         "3m": {
-          "delta": -1082.24267578125,
+          "delta": -1087.8726806640625,
           "dir": "down",
           "score": -1.5,
           "prior": 2631.962646484375,
           "priorDate": "2026-09-19"
         },
         "6m": {
-          "delta": -189.5814208984375,
+          "delta": -195.21142578125,
           "dir": "down",
           "score": -1.5,
           "prior": 1739.3013916015625,
@@ -9941,10 +9981,10 @@
           "priorDate": "2026-11-18"
         },
         "3m": {
-          "delta": -1.8748855590820312,
+          "delta": -1.8748779296875,
           "dir": "down",
-          "score": -1.3060671628210732,
-          "prior": 91.59488677978516,
+          "score": -1.3060618480957977,
+          "prior": 91.59487915039062,
           "priorDate": "2026-09-18"
         },
         "6m": {
@@ -10010,10 +10050,10 @@
           "priorDate": "2026-11-18"
         },
         "3m": {
-          "delta": 0.9538803100585938,
+          "delta": 0.9538650512695312,
           "dir": "up",
-          "score": 0.6240058489362329,
-          "prior": 94.58612060546875,
+          "score": 0.6239958669987484,
+          "prior": 94.58613586425781,
           "priorDate": "2026-09-18"
         },
         "6m": {
@@ -10530,7 +10570,7 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/BNB-USD",
-      "latest": 452.8800048828125,
+      "latest": 451.30999755859375,
       "asOf": "2026-12-19",
       "n": 3328,
       "anchor": {
@@ -10541,35 +10581,35 @@
       },
       "impulse": {
         "1w": {
-          "delta": 3.235443115234375,
-          "dir": "up",
-          "score": 0.4465094341148353,
+          "delta": 1.665435791015625,
+          "dir": "flat",
+          "score": 0.230639111700517,
           "prior": 449.6445617675781,
           "priorDate": "2026-12-12"
         },
         "2w": {
-          "delta": 28.508270263671875,
+          "delta": 26.938262939453125,
           "dir": "up",
           "score": 1.5,
           "prior": 424.3717346191406,
           "priorDate": "2026-12-05"
         },
         "1m": {
-          "delta": -126.71185302734375,
+          "delta": -128.2818603515625,
           "dir": "down",
           "score": -1.5,
           "prior": 579.5918579101562,
           "priorDate": "2026-11-19"
         },
         "3m": {
-          "delta": -309.16436767578125,
+          "delta": -310.734375,
           "dir": "down",
           "score": -1.5,
           "prior": 762.0443725585938,
           "priorDate": "2026-09-19"
         },
         "6m": {
-          "delta": -134.73388671875,
+          "delta": -136.30389404296875,
           "dir": "down",
           "score": -1.5,
           "prior": 587.6138916015625,
@@ -10599,7 +10639,7 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/XRP-USD",
-      "latest": 0.7918999791145325,
+      "latest": 0.7883999943733215,
       "asOf": "2026-12-19",
       "n": 3328,
       "anchor": {
@@ -10610,35 +10650,35 @@
       },
       "impulse": {
         "1w": {
-          "delta": 0.01444995403289795,
+          "delta": 0.010949969291687012,
           "dir": "flat",
-          "score": 0.18062442541122437,
+          "score": 0.13687461614608765,
           "prior": 0.7774500250816345,
           "priorDate": "2026-12-12"
         },
         "2w": {
-          "delta": 0.05552798509597778,
+          "delta": 0.052028000354766846,
           "dir": "up",
-          "score": 0.6940998136997223,
+          "score": 0.6503500044345856,
           "prior": 0.7363719940185547,
           "priorDate": "2026-12-05"
         },
         "1m": {
-          "delta": -0.1679069995880127,
+          "delta": -0.17140698432922363,
           "dir": "down",
           "score": -1.5,
           "prior": 0.9598069787025452,
           "priorDate": "2026-11-19"
         },
         "3m": {
-          "delta": -0.6185460686683655,
+          "delta": -0.6220460534095764,
           "dir": "down",
           "score": -1.5,
           "prior": 1.410446047782898,
           "priorDate": "2026-09-19"
         },
         "6m": {
-          "delta": -0.3571520447731018,
+          "delta": -0.36065202951431274,
           "dir": "down",
           "score": -1.5,
           "prior": 1.1490520238876343,
@@ -10668,7 +10708,7 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/SOL-USD",
-      "latest": 59.939998626708984,
+      "latest": 59.70000076293945,
       "asOf": "2026-12-19",
       "n": 2445,
       "anchor": {
@@ -10679,35 +10719,35 @@
       },
       "impulse": {
         "1w": {
-          "delta": 2.850738525390625,
+          "delta": 2.6107406616210938,
           "dir": "up",
           "score": 1.5,
           "prior": 57.08926010131836,
           "priorDate": "2026-12-12"
         },
         "2w": {
-          "delta": 3.3965377807617188,
+          "delta": 3.1565399169921875,
           "dir": "up",
           "score": 1.5,
           "prior": 56.543460845947266,
           "priorDate": "2026-12-05"
         },
         "1m": {
-          "delta": -13.125957489013672,
+          "delta": -13.365955352783203,
           "dir": "down",
           "score": -1.5,
           "prior": 73.06595611572266,
           "priorDate": "2026-11-19"
         },
         "3m": {
-          "delta": -51.0749397277832,
+          "delta": -51.314937591552734,
           "dir": "down",
           "score": -1.5,
           "prior": 111.01493835449219,
           "priorDate": "2026-09-19"
         },
         "6m": {
-          "delta": -13.232654571533203,
+          "delta": -13.472652435302734,
           "dir": "down",
           "score": -1.5,
           "prior": 73.17265319824219,
@@ -10737,7 +10777,7 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/TRX-USD",
-      "latest": 0.2831633985042572,
+      "latest": 0.2831612825393677,
       "asOf": "2026-12-19",
       "n": 3328,
       "anchor": {
@@ -10748,37 +10788,37 @@
       },
       "impulse": {
         "1w": {
-          "delta": 0.010513395071029663,
+          "delta": 0.010511279106140137,
           "dir": "flat",
-          "score": 0.1314174383878708,
+          "score": 0.1313909888267517,
           "prior": 0.27265000343322754,
           "priorDate": "2026-12-12"
         },
         "2w": {
-          "delta": 0.02852138876914978,
+          "delta": 0.028519272804260254,
           "dir": "up",
-          "score": 0.35651735961437225,
+          "score": 0.3564909100532532,
           "prior": 0.2546420097351074,
           "priorDate": "2026-12-05"
         },
         "1m": {
-          "delta": -0.02694559097290039,
+          "delta": -0.026947706937789917,
           "dir": "down",
-          "score": -0.3368198871612549,
+          "score": -0.33684633672237396,
           "prior": 0.3101089894771576,
           "priorDate": "2026-11-19"
         },
         "3m": {
-          "delta": -0.05656960606575012,
+          "delta": -0.05657172203063965,
           "dir": "down",
-          "score": -0.7071200758218765,
+          "score": -0.7071465253829956,
           "prior": 0.3397330045700073,
           "priorDate": "2026-09-19"
         },
         "6m": {
-          "delta": -0.0432145893573761,
+          "delta": -0.043216705322265625,
           "dir": "down",
-          "score": -0.5401823669672012,
+          "score": -0.5402088165283203,
           "prior": 0.3263779878616333,
           "priorDate": "2026-06-20"
         }
@@ -10806,7 +10846,7 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/HYPE32196-USD",
-      "latest": 66.19000244140625,
+      "latest": 66.5,
       "asOf": "2026-12-19",
       "n": 750,
       "anchor": {
@@ -10817,35 +10857,35 @@
       },
       "impulse": {
         "1w": {
-          "delta": 6.887889862060547,
+          "delta": 7.197887420654297,
           "dir": "up",
           "score": 1.5,
           "prior": 59.3021125793457,
           "priorDate": "2026-12-12"
         },
         "2w": {
-          "delta": 7.4066162109375,
+          "delta": 7.71661376953125,
           "dir": "up",
           "score": 1.5,
           "prior": 58.78338623046875,
           "priorDate": "2026-12-05"
         },
         "1m": {
-          "delta": -0.55169677734375,
-          "dir": "down",
-          "score": -0.5209404337839121,
+          "delta": -0.24169921875,
+          "dir": "flat",
+          "score": -0.22716091987781953,
           "prior": 66.74169921875,
           "priorDate": "2026-11-19"
         },
         "3m": {
-          "delta": -26.041275024414062,
+          "delta": -25.731277465820312,
           "dir": "down",
           "score": -1.5,
           "prior": 92.23127746582031,
           "priorDate": "2026-09-19"
         },
         "6m": {
-          "delta": -4.443428039550781,
+          "delta": -4.133430480957031,
           "dir": "down",
           "score": -1.5,
           "prior": 70.63343048095703,
@@ -10875,7 +10915,7 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/ZEC-USD",
-      "latest": 676.7899780273438,
+      "latest": 670.780029296875,
       "asOf": "2026-12-19",
       "n": 3328,
       "anchor": {
@@ -10886,35 +10926,35 @@
       },
       "impulse": {
         "1w": {
-          "delta": -37.33148193359375,
+          "delta": -43.3414306640625,
           "dir": "down",
           "score": -1.5,
           "prior": 714.1214599609375,
           "priorDate": "2026-12-12"
         },
         "2w": {
-          "delta": -150.090087890625,
+          "delta": -156.10003662109375,
           "dir": "down",
           "score": -1.5,
           "prior": 826.8800659179688,
           "priorDate": "2026-12-05"
         },
         "1m": {
-          "delta": -217.28082275390625,
+          "delta": -223.290771484375,
           "dir": "down",
           "score": -1.5,
           "prior": 894.07080078125,
           "priorDate": "2026-11-19"
         },
         "3m": {
-          "delta": -791.7092895507812,
+          "delta": -797.71923828125,
           "dir": "down",
           "score": -1.5,
           "prior": 1468.499267578125,
           "priorDate": "2026-09-19"
         },
         "6m": {
-          "delta": 206.15887451171875,
+          "delta": 200.14892578125,
           "dir": "up",
           "score": 1.5,
           "prior": 470.631103515625,
@@ -10944,7 +10984,7 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/DOGE-USD",
-      "latest": 0.049789998680353165,
+      "latest": 0.04952999949455261,
       "asOf": "2026-12-19",
       "n": 3328,
       "anchor": {
@@ -10955,37 +10995,37 @@
       },
       "impulse": {
         "1w": {
-          "delta": 0.0022550001740455627,
+          "delta": 0.0019950009882450104,
           "dir": "flat",
-          "score": 0.028187502175569534,
+          "score": 0.02493751235306263,
           "prior": 0.0475349985063076,
           "priorDate": "2026-12-12"
         },
         "2w": {
-          "delta": 0.005288999527692795,
+          "delta": 0.005029000341892242,
           "dir": "flat",
-          "score": 0.06611249409615993,
+          "score": 0.06286250427365303,
           "prior": 0.04450099915266037,
           "priorDate": "2026-12-05"
         },
         "1m": {
-          "delta": -0.008329000324010849,
+          "delta": -0.008588999509811401,
           "dir": "flat",
-          "score": -0.10411250405013561,
+          "score": -0.10736249387264252,
           "prior": 0.058118999004364014,
           "priorDate": "2026-11-19"
         },
         "3m": {
-          "delta": -0.037932004779577255,
+          "delta": -0.03819200396537781,
           "dir": "down",
-          "score": -0.4741500597447157,
+          "score": -0.4774000495672226,
           "prior": 0.08772200345993042,
           "priorDate": "2026-09-19"
         },
         "6m": {
-          "delta": -0.03380599990487099,
+          "delta": -0.03406599909067154,
           "dir": "down",
-          "score": -0.42257499881088734,
+          "score": -0.42582498863339424,
           "prior": 0.08359599858522415,
           "priorDate": "2026-06-20"
         }
@@ -11013,7 +11053,7 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/XMR-USD",
-      "latest": 373.1652526855469,
+      "latest": 371.33203125,
       "asOf": "2026-12-19",
       "n": 3328,
       "anchor": {
@@ -11024,35 +11064,35 @@
       },
       "impulse": {
         "1w": {
-          "delta": 33.71673583984375,
+          "delta": 31.883514404296875,
           "dir": "up",
           "score": 1.5,
           "prior": 339.4485168457031,
           "priorDate": "2026-12-12"
         },
         "2w": {
-          "delta": 126.18846130371094,
+          "delta": 124.35523986816406,
           "dir": "up",
           "score": 1.5,
           "prior": 246.97679138183594,
           "priorDate": "2026-12-05"
         },
         "1m": {
-          "delta": -124.03103637695312,
+          "delta": -125.8642578125,
           "dir": "down",
           "score": -1.5,
           "prior": 497.1962890625,
           "priorDate": "2026-11-19"
         },
         "3m": {
-          "delta": -173.56521606445312,
+          "delta": -175.3984375,
           "dir": "down",
           "score": -1.5,
           "prior": 546.73046875,
           "priorDate": "2026-09-19"
         },
         "6m": {
-          "delta": 52.57684326171875,
+          "delta": 50.743621826171875,
           "dir": "up",
           "score": 1.5,
           "prior": 320.5884094238281,
@@ -11082,7 +11122,7 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/LEO-USD",
-      "latest": 8.922813415527344,
+      "latest": 8.90738296508789,
       "asOf": "2026-12-19",
       "n": 2770,
       "anchor": {
@@ -11093,35 +11133,35 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.49689197540283203,
+          "delta": -0.5123224258422852,
           "dir": "down",
           "score": -1.5,
           "prior": 9.419705390930176,
           "priorDate": "2026-12-12"
         },
         "2w": {
-          "delta": 0.06230354309082031,
+          "delta": 0.04687309265136719,
           "dir": "up",
-          "score": 0.43640623891115327,
+          "score": 0.32889214511072085,
           "prior": 8.860509872436523,
           "priorDate": "2026-12-05"
         },
         "1m": {
-          "delta": -0.3162355422973633,
+          "delta": -0.3316659927368164,
           "dir": "down",
           "score": -1.5,
           "prior": 9.239048957824707,
           "priorDate": "2026-11-19"
         },
         "3m": {
-          "delta": 0.028076171875,
+          "delta": 0.012645721435546875,
           "dir": "flat",
-          "score": 0.19666002867816246,
+          "score": 0.08873061737880282,
           "prior": 8.894737243652344,
           "priorDate": "2026-09-19"
         },
         "6m": {
-          "delta": -0.648198127746582,
+          "delta": -0.6636285781860352,
           "dir": "down",
           "score": -1.5,
           "prior": 9.571011543273926,
@@ -11151,7 +11191,7 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/LINK-USD",
-      "latest": 7.877999782562256,
+      "latest": 7.8420000076293945,
       "asOf": "2026-12-19",
       "n": 3328,
       "anchor": {
@@ -11162,37 +11202,37 @@
       },
       "impulse": {
         "1w": {
-          "delta": 0.7496857643127441,
+          "delta": 0.7136859893798828,
           "dir": "up",
           "score": 1.5,
           "prior": 7.128314018249512,
           "priorDate": "2026-12-12"
         },
         "2w": {
-          "delta": 0.614952564239502,
+          "delta": 0.5789527893066406,
           "dir": "up",
           "score": 1.5,
           "prior": 7.263047218322754,
           "priorDate": "2026-12-05"
         },
         "1m": {
-          "delta": -1.1119046211242676,
+          "delta": -1.147904396057129,
           "dir": "down",
           "score": -1.5,
           "prior": 8.989904403686523,
           "priorDate": "2026-11-19"
         },
         "3m": {
-          "delta": -4.550622463226318,
+          "delta": -4.58662223815918,
           "dir": "down",
           "score": -1.5,
           "prior": 12.428622245788574,
           "priorDate": "2026-09-19"
         },
         "6m": {
-          "delta": -0.0988931655883789,
+          "delta": -0.13489294052124023,
           "dir": "down",
-          "score": -0.7845675323519009,
+          "score": -1.0750840059137048,
           "prior": 7.976892948150635,
           "priorDate": "2026-06-20"
         }
@@ -11220,7 +11260,7 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/ADA-USD",
-      "latest": 0.133200004696846,
+      "latest": 0.1328900009393692,
       "asOf": "2026-12-19",
       "n": 3328,
       "anchor": {
@@ -11231,37 +11271,37 @@
       },
       "impulse": {
         "1w": {
-          "delta": 0.009752005338668823,
+          "delta": 0.009442001581192017,
           "dir": "flat",
-          "score": 0.12190006673336029,
+          "score": 0.11802501976490021,
           "prior": 0.12344799935817719,
           "priorDate": "2026-12-12"
         },
         "2w": {
-          "delta": 0.011172004044055939,
+          "delta": 0.010862000286579132,
           "dir": "flat",
-          "score": 0.13965005055069923,
+          "score": 0.13577500358223915,
           "prior": 0.12202800065279007,
           "priorDate": "2026-12-05"
         },
         "1m": {
-          "delta": -0.018449991941452026,
+          "delta": -0.018759995698928833,
           "dir": "flat",
-          "score": -0.23062489926815033,
+          "score": -0.2344999462366104,
           "prior": 0.15164999663829803,
           "priorDate": "2026-11-19"
         },
         "3m": {
-          "delta": -0.09456399083137512,
+          "delta": -0.09487399458885193,
           "dir": "down",
-          "score": -1.182049885392189,
+          "score": -1.185924932360649,
           "prior": 0.22776399552822113,
           "priorDate": "2026-09-19"
         },
         "6m": {
-          "delta": -0.029875993728637695,
+          "delta": -0.030185997486114502,
           "dir": "down",
-          "score": -0.3734499216079712,
+          "score": -0.3773249685764313,
           "prior": 0.1630759984254837,
           "priorDate": "2026-06-20"
         }
@@ -11289,7 +11329,7 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/XLM-USD",
-      "latest": 0.11884800344705582,
+      "latest": 0.11834099888801575,
       "asOf": "2026-12-19",
       "n": 3328,
       "anchor": {
@@ -11300,37 +11340,37 @@
       },
       "impulse": {
         "1w": {
-          "delta": -0.0040899962186813354,
+          "delta": -0.004597000777721405,
           "dir": "flat",
-          "score": -0.05112495273351669,
+          "score": -0.05746250972151756,
           "prior": 0.12293799966573715,
           "priorDate": "2026-12-12"
         },
         "2w": {
-          "delta": 0.0012500062584877014,
+          "delta": 0.0007430016994476318,
           "dir": "flat",
-          "score": 0.015625078231096268,
+          "score": 0.009287521243095398,
           "prior": 0.11759799718856812,
           "priorDate": "2026-12-05"
         },
         "1m": {
-          "delta": -0.013874001801013947,
+          "delta": -0.014381006360054016,
           "dir": "flat",
-          "score": -0.17342502251267433,
+          "score": -0.1797625795006752,
           "prior": 0.13272200524806976,
           "priorDate": "2026-11-19"
         },
         "3m": {
-          "delta": -0.07738199084997177,
+          "delta": -0.07788899540901184,
           "dir": "down",
-          "score": -0.9672748856246471,
+          "score": -0.973612442612648,
           "prior": 0.1962299942970276,
           "priorDate": "2026-09-19"
         },
         "6m": {
-          "delta": -0.09717299789190292,
+          "delta": -0.097680002450943,
           "dir": "down",
-          "score": -1.2146624736487865,
+          "score": -1.2210000306367874,
           "prior": 0.21602100133895874,
           "priorDate": "2026-06-20"
         }
@@ -11358,7 +11398,7 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/BCH-USD",
-      "latest": 182.0800018310547,
+      "latest": 181.08999633789062,
       "asOf": "2026-12-19",
       "n": 3328,
       "anchor": {
@@ -11369,35 +11409,35 @@
       },
       "impulse": {
         "1w": {
-          "delta": -3.76177978515625,
+          "delta": -4.7517852783203125,
           "dir": "down",
-          "score": -1.2912523847095336,
+          "score": -1.5,
           "prior": 185.84178161621094,
           "priorDate": "2026-12-12"
         },
         "2w": {
-          "delta": 24.62969970703125,
+          "delta": 23.639694213867188,
           "dir": "up",
           "score": 1.5,
           "prior": 157.45030212402344,
           "priorDate": "2026-12-05"
         },
         "1m": {
-          "delta": -23.949020385742188,
+          "delta": -24.93902587890625,
           "dir": "down",
           "score": -1.5,
           "prior": 206.02902221679688,
           "priorDate": "2026-11-19"
         },
         "3m": {
-          "delta": -73.14598083496094,
+          "delta": -74.135986328125,
           "dir": "down",
           "score": -1.5,
           "prior": 255.22598266601562,
           "priorDate": "2026-09-19"
         },
         "6m": {
-          "delta": -17.718673706054688,
+          "delta": -18.70867919921875,
           "dir": "down",
           "score": -1.5,
           "prior": 199.79867553710938,
@@ -11427,7 +11467,7 @@
       "freshness": "live",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/LTC-USD",
-      "latest": 43.75400161743164,
+      "latest": 43.617000579833984,
       "asOf": "2026-12-19",
       "n": 4477,
       "anchor": {
@@ -11438,37 +11478,37 @@
       },
       "impulse": {
         "1w": {
-          "delta": 3.913829803466797,
+          "delta": 3.7768287658691406,
           "dir": "up",
           "score": 1.5,
           "prior": 39.840171813964844,
           "priorDate": "2026-12-12"
         },
         "2w": {
-          "delta": 11.556194305419922,
+          "delta": 11.419193267822266,
           "dir": "up",
           "score": 1.5,
           "prior": 32.19780731201172,
           "priorDate": "2026-12-05"
         },
         "1m": {
-          "delta": 1.4856605529785156,
+          "delta": 1.3486595153808594,
           "dir": "up",
           "score": 1.5,
           "prior": 42.268341064453125,
           "priorDate": "2026-11-19"
         },
         "3m": {
-          "delta": -14.578250885009766,
+          "delta": -14.715251922607422,
           "dir": "down",
           "score": -1.5,
           "prior": 58.332252502441406,
           "priorDate": "2026-09-19"
         },
         "6m": {
-          "delta": -0.7366981506347656,
+          "delta": -0.8736991882324219,
           "dir": "down",
-          "score": -1.052329677574657,
+          "score": -1.2519476015912283,
           "prior": 44.490699768066406,
           "priorDate": "2026-06-20"
         }
@@ -12321,10 +12361,10 @@
       "search": "EQUITY_ERP",
       "freshness": "live",
       "source": "derived (S&P earnings yield − 10y real)",
-      "sourceUrl": "https://www.multpl.com/s-p-500-earnings-yield/table/by-month",
-      "latest": 1.48,
-      "asOf": "2026-11-20",
-      "n": 329,
+      "sourceUrl": "https://shillerdata.com/",
+      "latest": 1.187459803048514,
+      "asOf": "2026-12-18",
+      "n": 331,
       "anchor": {
         "kind": "none",
         "score": null,
@@ -12333,43 +12373,43 @@
       },
       "impulse": {
         "1w": {
-          "delta": 0.27,
+          "delta": 0.07719247853508016,
           "dir": "up",
-          "score": 1.5,
-          "prior": 1.21,
-          "priorDate": "2026-11-19"
+          "score": 0.964905981688502,
+          "prior": 1.1102673245134338,
+          "priorDate": "2026-12-01"
         },
         "2w": {
-          "delta": 0.27,
+          "delta": 0.07719247853508016,
           "dir": "up",
-          "score": 1.5,
-          "prior": 1.21,
-          "priorDate": "2026-11-19"
+          "score": 0.964905981688502,
+          "prior": 1.1102673245134338,
+          "priorDate": "2026-12-01"
         },
         "1m": {
-          "delta": 0.27,
+          "delta": 0.07719247853508016,
           "dir": "up",
-          "score": 1.5,
+          "score": 0.964905981688502,
+          "prior": 1.1102673245134338,
+          "priorDate": "2026-12-01"
+        },
+        "3m": {
+          "delta": -0.022540196951486013,
+          "dir": "down",
+          "score": -0.28175246189357517,
           "prior": 1.21,
           "priorDate": "2026-11-19"
         },
-        "3m": {
-          "delta": 0.44999999999999973,
-          "dir": "up",
-          "score": 1.5,
-          "prior": 1.0300000000000002,
-          "priorDate": "2026-11-16"
-        },
         "6m": {
-          "delta": 0.4099999999999997,
+          "delta": 0.227459803048514,
           "dir": "up",
           "score": 1.5,
-          "prior": 1.0700000000000003,
-          "priorDate": "2026-11-11"
+          "prior": 0.96,
+          "priorDate": "2026-11-13"
         }
       },
       "status": "ok",
-      "staleDays": 29
+      "staleDays": 1
     },
     "GOLD_COT": {
       "id": "GOLD_COT",
@@ -12441,12 +12481,7 @@
       "staleDays": 3
     }
   },
-  "errors": [
-    {
-      "id": "SPX_EY",
-      "error": "fetch failed"
-    }
-  ],
+  "errors": [],
   "formula": {
     "lights": "Regime components = weighted mean of voter anchors (related series share a group first). Flow series can move the chevron only. 1w/2w/1m = impulse only. Score >+0.45 / <−0.45 paints the reading. Inflation upside = hot vs ~2%.",
     "netLiquidity": "WALCL(bn) − TGA − ON RRP",
@@ -12491,22 +12526,22 @@
       "sampleTo": "2026-12-17"
     },
     "EQUITY_ERP": {
-      "median": 3.51,
+      "median": 3.5092,
       "scale": 1.5,
-      "n": 329,
+      "n": 331,
       "source": "archive-median",
-      "archiveMedian": 3.51,
+      "archiveMedian": 3.5092,
       "sampleFrom": "2003-02-01",
-      "sampleTo": "2026-11-20"
+      "sampleTo": "2026-12-18"
     },
     "SPX_EY": {
-      "median": 4.31,
+      "median": 4.3005,
       "scale": 1,
-      "n": 330,
+      "n": 332,
       "source": "archive-median",
-      "archiveMedian": 4.31,
+      "archiveMedian": 4.3005,
       "sampleFrom": "2003-01-01",
-      "sampleTo": "2026-11-20"
+      "sampleTo": "2026-12-18"
     }
   }
 }
