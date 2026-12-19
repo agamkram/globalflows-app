@@ -22,6 +22,7 @@ import {
   DEFAULT_IMPULSE,
 } from "../score.js";
 import { loadLightDist } from "./load-light-dist.mjs";
+import { readXlsSheet } from "./read-xls.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -396,56 +397,52 @@ async function fetchYahoo(symbol) {
   };
 }
 
-/** Multpl monthly HTML tables (earnings yield, CAPE, …). Yale’s XLS has gone stale. */
-async function fetchMultpl(slug) {
-  const url = `https://www.multpl.com/${slug}/table/by-month`;
-  const res = await fetch(url, {
-    headers: {
-      "User-Agent": "GlobalFlows/0.1 (+https://markmaga.com)",
-      Accept: "text/html",
-    },
-  });
-  if (!res.ok) throw new Error(`Multpl ${slug} ${res.status}`);
-  const html = await res.text();
-  const trs = html.match(/<tr[^>]*>[\s\S]*?<\/tr>/gi) || [];
-  const byDate = new Map();
-  for (const tr of trs) {
-    const tds = [...tr.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/gi)].map((m) =>
-      m[1]
-        .replace(/<[^>]+>/g, "")
-        .replace(/&#x2002;|&nbsp;|†/g, "")
-        .replace(/\s+/g, " ")
-        .trim()
-    );
-    if (tds.length < 2) continue;
-    const dm = tds[0].match(/^([A-Za-z]{3}) (\d{1,2}), (\d{4})$/);
-    if (!dm) continue;
-    const months = {
-      Jan: "01",
-      Feb: "02",
-      Mar: "03",
-      Apr: "04",
-      May: "05",
-      Jun: "06",
-      Jul: "07",
-      Aug: "08",
-      Sep: "09",
-      Oct: "10",
-      Nov: "11",
-      Dec: "12",
-    };
-    const mon = months[dm[1]];
-    if (!mon) continue;
-    const date = `${dm[3]}-${mon}-${String(dm[2]).padStart(2, "0")}`;
-    const nm = tds[1].replace(/,/g, "").match(/(-?\d+(?:\.\d+)?)/);
-    if (!nm) continue;
-    byDate.set(date, Number(nm[1]));
+/**
+ * S&P 500 trailing earnings yield from Robert Shiller's monthly data, the same
+ * numbers multpl.com republished until it went offline in November 2026.
+ * Reported 12-month earnings lag the price by a few months; months after the
+ * last report carry that earnings figure forward, and the newest point divides
+ * it by the latest S&P close, as multpl did.
+ */
+async function fetchShillerEarningsYield() {
+  const page = "https://shillerdata.com/";
+  const link = (await fetchText(page)).match(/href="([^"]*ie_data\.xls[^"]*)"/i);
+  if (!link) throw new Error("Shiller: no ie_data.xls link on shillerdata.com");
+  const url = link[1].startsWith("//") ? `https:${link[1]}` : link[1];
+  const res = await fetch(url, { headers: { "User-Agent": UA } });
+  if (!res.ok) throw new Error(`Shiller ie_data.xls ${res.status}`);
+  const rows = readXlsSheet(Buffer.from(await res.arrayBuffer()), "Data");
+
+  // Column A is year.month (2026.1 is October), B the S&P price, D 12-month earnings.
+  const points = [];
+  let lastE = null;
+  let lastEDate = null;
+  for (const row of rows) {
+    const [ym, price, , earnings] = row || [];
+    if (!(ym >= 1871) || !(price > 0)) continue;
+    const year = Math.floor(ym);
+    const month = Math.round((ym - year) * 100);
+    if (month < 1 || month > 12) continue;
+    const date = `${year}-${String(month).padStart(2, "0")}-01`;
+    if (Number.isFinite(earnings)) {
+      lastE = earnings;
+      lastEDate = date;
+    }
+    if (lastE != null) points.push({ date, value: (lastE / price) * 100 });
   }
-  const points = [...byDate.entries()]
-    .map(([date, value]) => ({ date, value }))
-    .sort((a, b) => a.date.localeCompare(b.date));
-  if (points.length < 100) throw new Error(`Multpl ${slug} thin (${points.length})`);
-  return { points, source: "Multpl", sourceUrl: url };
+  if (points.length < 1000) throw new Error(`Shiller thin (${points.length})`);
+  // Earnings normally trail by about a quarter. Far older means the file stopped
+  // updating, and a fresh price must not hide frozen earnings.
+  if (daysSince(lastEDate) > 240) throw new Error(`Shiller earnings stop at ${lastEDate}`);
+
+  try {
+    const spx = (await fetchYahoo("^GSPC")).points.at(-1);
+    if (spx && spx.date > points.at(-1).date)
+      points.push({ date: spx.date, value: (lastE / spx.value) * 100 });
+  } catch (e) {
+    process.stdout.write(`(no S&P close: ${e.message}) `);
+  }
+  return { points, source: `Shiller (earnings to ${lastEDate.slice(0, 7)})`, sourceUrl: page };
 }
 
 function mean(arr) {
@@ -757,9 +754,8 @@ async function main() {
         got = await fetchNyfedSofr();
       } else if (s.pipe === "yahoo") {
         got = await fetchYahoo(s.yahoo);
-      } else if (s.pipe === "multpl") {
-        if (!s.multpl) throw new Error("missing multpl slug");
-        got = await fetchMultpl(s.multpl);
+      } else if (s.pipe === "shiller") {
+        got = await fetchShillerEarningsYield();
       } else if (s.pipe === "bundesbank") {
         if (!s.bundesbank) throw new Error("missing bundesbank key");
         got = await fetchBundesbank(s.bundesbank);

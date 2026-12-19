@@ -337,11 +337,10 @@ async function main() {
       const s = snap.series?.[id];
       const spec = bySpec[id] || {};
       if (!s || s.status !== "ok") {
-        // BBB_OAS and other non-voters still must be present once catalogued.
-        if (spec.light || id === "BBB_OAS") {
-          fails.push(`${id}: missing or not ok in snapshot (external check)`);
-          lines.push(`  FAIL  ${id} missing from snapshot`);
-        }
+        // Listed means required, voter or not: Equities valuation reads
+        // EQUITY_ERP, and a blank feed must not pass on its last good value.
+        fails.push(`${id}: missing or not ok in snapshot (external check)`);
+        lines.push(`  FAIL  ${id} missing from snapshot`);
         continue;
       }
       checked++;
