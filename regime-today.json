@@ -1,7 +1,7 @@
 {
   "title": "GlobalFlows regime — today",
-  "generatedAt": "2026-12-28T23:33:04.025Z",
-  "ingestAt": "2026-12-28T23:32:33.876Z",
+  "generatedAt": "2026-12-29T20:58:56.604Z",
+  "ingestAt": "2026-12-29T20:58:39.062Z",
   "verdict": "SPOT ON",
   "fails": [],
   "defaultImpulse": "1m",
@@ -30,15 +30,15 @@
           "id": "treasuries",
           "name": "Treasuries",
           "stance": "in",
-          "margin": 0.1727919911994415,
-          "why": "The long end leans in (10s in, 30s mixed). Term premium is wide — long bonds are paid.",
+          "margin": 0.18336616897721925,
+          "why": "The long end leans in (10s in, 30s in). Term premium is wide — long bonds are paid.",
           "tenors": [
             {
               "id": "5",
               "name": "5",
               "stance": "out",
               "why": "Policy/funding still taxes the 5s.",
-              "margin": -0.818085790639134,
+              "margin": -0.8219746795280231,
               "label": "5s (cash)"
             },
             {
@@ -46,15 +46,15 @@
               "name": "10",
               "stance": "in",
               "why": "The benchmark 10s can get paid — duration risk is easing. Term premium is wide — duration is paid.",
-              "margin": 0.1910023013551125,
+              "margin": 0.200604256910668,
               "label": "10s (duration)"
             },
             {
               "id": "30",
               "name": "30",
-              "stance": "mixed",
-              "why": "30s are split — inflation and duration aren’t telling the same story.",
-              "margin": 0.1545816810437705,
+              "stance": "in",
+              "why": "Long 30s can work — inflation/term premium isn’t the tax. Real 10y yields are high — duration is paid.",
+              "margin": 0.16612808104377047,
               "label": "30s (duration)"
             }
           ]
@@ -64,7 +64,7 @@
           "name": "Credit",
           "stance": "mixed",
           "why": "Investment grade and high yield are both mixed.",
-          "margin": -0.02392524004137296,
+          "margin": -0.031346164810906164,
           "splits": [
             {
               "id": "ig",
@@ -73,16 +73,16 @@
               "why": "Investment-grade credit sits between duration and credit risk; neither side is giving a clean signal.",
               "net": 0,
               "label": "Investment grade",
-              "margin": 0.03007390321355501
+              "margin": 0.028194273583925334
             },
             {
               "id": "hy",
               "name": "HY",
               "stance": "mixed",
               "why": "High yield needs both growth and calm fear; only one side is helping.",
-              "net": -0.1903928880816706,
+              "net": -0.18935296193049783,
               "label": "High yield",
-              "margin": -0.07792438329630093
+              "margin": -0.09088660320573766
             }
           ]
         },
@@ -91,8 +91,8 @@
           "name": "Equities",
           "stance": "out",
           "why": "Equities are out of favor here.",
-          "net": -0.257502608099328,
-          "margin": -0.1520808003144301,
+          "net": -0.2518765472774356,
+          "margin": -0.15984648663008916,
           "splits": [
             {
               "id": "cyc",
@@ -101,7 +101,7 @@
               "why": "Cyclicals want paid fear, not complacent strength; only one side is helping.",
               "net": 0,
               "label": "Cyclicals",
-              "margin": 0.03332107751708604
+              "margin": 0.021504627409664464
             },
             {
               "id": "def",
@@ -110,7 +110,7 @@
               "why": "Defensives want expensive fear or soft growth; complacent strength leaves them mixed.",
               "net": 0,
               "label": "Defensives",
-              "margin": -0.03332107751708604
+              "margin": -0.021504627409664464
             }
           ]
         },
@@ -119,8 +119,8 @@
           "name": "Crypto",
           "stance": "out",
           "why": "Cash is draining — Bitcoin usually pays the liquidity tax; real yields are high into calm without easy plumbing — Bitcoin competes with a fat real rate.",
-          "net": -0.8839304343566629,
-          "margin": -0.6976799127367973
+          "net": -0.8799118194838825,
+          "margin": -0.5726213732556635
         },
         {
           "id": "gold",
@@ -128,14 +128,14 @@
           "stance": "in",
           "why": "Inflation is leaning hot and real yields are high — gold’s inflation wage.",
           "net": 0.5993589548481277,
-          "margin": 0.3373846973507524
+          "margin": 0.33825969735075245
         },
         {
           "id": "cmdty",
           "name": "Commodity",
           "stance": "mixed",
           "why": "Oil and copper are both mixed.",
-          "margin": -0.2384729511010238,
+          "margin": -0.2548851262621561,
           "splits": [
             {
               "id": "oil",
@@ -144,7 +144,7 @@
               "why": "Oil wants paid fear or a soft dollar; complacent strength is late.",
               "net": -0.14631606039451808,
               "label": "Oil",
-              "margin": -0.29077648596696704
+              "margin": -0.30171793607438857
             },
             {
               "id": "copper",
@@ -153,7 +153,7 @@
               "why": "Copper wants paid fear or soft growth; complacent strength leaves it mixed.",
               "net": -0.13237718231840637,
               "label": "Copper",
-              "margin": -0.18616941623508054
+              "margin": -0.20805231644992367
             }
           ]
         }
@@ -184,7 +184,7 @@
       "risk": "Leaning risk-on",
       "creditImpulse": 2.1274310470914646,
       "nomRealSpread": 3.770300034067753,
-      "stockBondCorr": -0.40519937952624313
+      "stockBondCorr": -0.4100105678079409
     }
   },
   "lights": {
@@ -193,8 +193,8 @@
       "label": "Liquidity",
       "state": "tight",
       "word": "Tightening",
-      "score": -0.9131687711204748,
-      "cliff": 0.4631687711204748,
+      "score": -0.9127105024894675,
+      "cliff": 0.4627105024894675,
       "color": "red",
       "n": 6,
       "teach": "Cash looks scarce on the level. Point: funding/parking say less fuel in the pipes.",
@@ -248,8 +248,8 @@
       "label": "Rates",
       "state": "tight",
       "word": "Tight",
-      "score": -0.5880417492998052,
-      "cliff": 0.13804174929980523,
+      "score": -0.5883469520804143,
+      "cliff": 0.1383469520804143,
       "color": "red",
       "n": 6,
       "teach": "Real funding looks tight. Point: you are being paid to wait in cash, not in duration.",
@@ -264,7 +264,7 @@
         {
           "id": "G3_10Y",
           "name": "Global long rates (G3)",
-          "score": -0.1922333333333334,
+          "score": -0.19667777777777795,
           "weight": 1,
           "why": "German, UK and Japanese 10-year average 3.6%"
         },
@@ -303,8 +303,8 @@
       "label": "Growth",
       "state": "neutral",
       "word": "Mid",
-      "score": -0.06513833165284721,
-      "cliff": 0.3848616683471528,
+      "score": -0.06514463007981036,
+      "cliff": 0.38485536992018965,
       "color": "white",
       "n": 11,
       "teach": "Activity looks mixed versus trend. Empire manufacturing is at the rail while GDP is still Mid — that survey is early, not wrong. Claims have already moved. Since 2003 the hard data has followed them within a quarter about two thirds of the time. Point: Empire manufacturing is calling soft before the hard data has moved.",
@@ -448,8 +448,8 @@
       "label": "Risk",
       "state": "neutral",
       "word": "Leaning risk-on",
-      "score": 0.3310747818419932,
-      "cliff": 0.11892521815800683,
+      "score": 0.32384127507098864,
+      "cliff": 0.12615872492901137,
       "color": "white",
       "n": 4,
       "teach": "Fear is leaning risk-on. Point: still inside Neutral — not a full Risk-on tape.",
@@ -462,18 +462,18 @@
           "why": "Baa over 10s 1.58pp — 2.1 is the 40-year median, 3.3 is crisis"
         },
         {
-          "id": "VIX",
-          "name": "Equity volatility (VIX)",
-          "score": 0.3139999389648438,
-          "weight": 1,
-          "why": "VIX 15.4"
-        },
-        {
           "id": "BAMLH0A0HYM2",
           "name": "High-yield spread",
-          "score": 0.31333333333333346,
+          "score": 0.31999999999999995,
           "weight": 1,
           "why": "High-yield OAS 3.5% — 2.5 is cycle tights, 4 is typical, 6.5 is stress"
+        },
+        {
+          "id": "VIX",
+          "name": "Equity volatility (VIX)",
+          "score": 0.2979999542236328,
+          "weight": 1,
+          "why": "VIX 15.5"
         },
         {
           "id": "NFCI",
@@ -499,10 +499,10 @@
   "analogs": {
     "n": 40,
     "closeness": "loose",
-    "medianDistance": 0.426,
+    "medianDistance": 0.429,
     "windowStart": "2003-01-02",
-    "windowEnd": "2026-12-28",
-    "sampleDays": 6035,
+    "windowEnd": "2026-12-29",
+    "sampleDays": 6036,
     "minGapDays": 21,
     "caveats": {
       "start": "Archive starts 2003-01-02 — first common date for DFII5/DFII10 and T5YIFR, with WALCL from 2002-12-18 and ON RRP from 2003-02-07. The 1990–2003 tier (no real yields, no breakevens, no net liquidity) is skipped on purpose.",
@@ -525,9 +525,9 @@
       "2026-06-30",
       "2026-06-01",
       "2026-05-01",
-      "2026-02-25",
-      "2026-01-15",
-      "2025-12-19"
+      "2026-03-16",
+      "2026-02-18",
+      "2026-01-15"
     ],
     "stats": {
       "1w": {
@@ -553,13 +553,13 @@
           "median": 0.09,
           "up": 53,
           "best": 3.1,
-          "worst": -2.8
+          "worst": -3.9
         },
         "BTC": {
           "name": "Bitcoin",
-          "n": 29,
-          "median": 0.38,
-          "up": 52,
+          "n": 30,
+          "median": 0.02,
+          "up": 50,
           "best": 10.7,
           "worst": -24.2
         },
@@ -574,7 +574,7 @@
         "UST10": {
           "name": "10y Treasuries",
           "n": 40,
-          "median": -0.34,
+          "median": -0.38,
           "up": 40,
           "best": 2.8,
           "worst": -1.8
@@ -582,15 +582,15 @@
         "UST30": {
           "name": "30y Treasuries",
           "n": 40,
-          "median": -0.54,
-          "up": 33,
+          "median": -0.63,
+          "up": 35,
           "best": 4.5,
           "worst": -3.6
         },
         "HYG": {
           "name": "High yield",
           "n": 40,
-          "median": -0.03,
+          "median": -0.01,
           "up": 48,
           "best": 1.3,
           "worst": -0.9
@@ -598,41 +598,41 @@
         "LQD": {
           "name": "Investment grade",
           "n": 40,
-          "median": -0.28,
-          "up": 40,
+          "median": -0.23,
+          "up": 43,
           "best": 1.8,
           "worst": -1.4
         },
         "GOLD": {
           "name": "Gold",
           "n": 40,
-          "median": 1.19,
-          "up": 60,
+          "median": 1.28,
+          "up": 63,
           "best": 9.7,
-          "worst": -4.4
+          "worst": -11.9
         },
         "DXY": {
           "name": "Dollar",
           "n": 40,
-          "median": 0.02,
-          "up": 50,
+          "median": -0.11,
+          "up": 45,
           "best": 1.8,
           "worst": -3.5
         },
         "COPPER": {
           "name": "Copper",
           "n": 40,
-          "median": 0.55,
+          "median": 0.52,
           "up": 57,
           "best": 8.2,
-          "worst": -5.6
+          "worst": -6.1
         },
         "WTI": {
           "name": "Oil",
           "n": 40,
           "median": -0.19,
           "up": 50,
-          "best": 14.1,
+          "best": 13.2,
           "worst": -8.1
         }
       },
@@ -640,16 +640,16 @@
         "SPX": {
           "name": "S&P 500",
           "n": 40,
-          "median": 0.51,
-          "up": 55,
+          "median": 0.19,
+          "up": 53,
           "best": 4.8,
           "worst": -8.8
         },
         "XLY": {
           "name": "Cyclicals",
           "n": 40,
-          "median": -0.43,
-          "up": 45,
+          "median": -0.49,
+          "up": 43,
           "best": 8.1,
           "worst": -8.9
         },
@@ -663,9 +663,9 @@
         },
         "BTC": {
           "name": "Bitcoin",
-          "n": 28,
-          "median": 1.05,
-          "up": 54,
+          "n": 29,
+          "median": 0.98,
+          "up": 52,
           "best": 31.1,
           "worst": -25.3
         },
@@ -680,15 +680,15 @@
         "UST10": {
           "name": "10y Treasuries",
           "n": 40,
-          "median": -0.27,
-          "up": 43,
+          "median": -0.09,
+          "up": 45,
           "best": 1.7,
           "worst": -3.1
         },
         "UST30": {
           "name": "30y Treasuries",
           "n": 40,
-          "median": -0.72,
+          "median": -0.64,
           "up": 35,
           "best": 4.6,
           "worst": -6.7
@@ -715,13 +715,13 @@
           "median": 0.79,
           "up": 55,
           "best": 12.9,
-          "worst": -8.1
+          "worst": -9.5
         },
         "DXY": {
           "name": "Dollar",
           "n": 40,
-          "median": 0.55,
-          "up": 57,
+          "median": 0.65,
+          "up": 60,
           "best": 3.3,
           "worst": -3.6
         },
@@ -730,7 +730,7 @@
           "n": 40,
           "median": 0.18,
           "up": 53,
-          "best": 18.7,
+          "best": 12.1,
           "worst": -15.2
         },
         "WTI": {
@@ -738,7 +738,7 @@
           "n": 40,
           "median": 0.13,
           "up": 53,
-          "best": 33.4,
+          "best": 20.1,
           "worst": -14.1
         }
       },
@@ -754,24 +754,24 @@
         "XLY": {
           "name": "Cyclicals",
           "n": 40,
-          "median": 0.01,
-          "up": 50,
+          "median": -0.47,
+          "up": 48,
           "best": 12,
           "worst": -10.3
         },
         "XLP": {
           "name": "Defensives",
           "n": 40,
-          "median": 0.42,
-          "up": 57,
+          "median": 0.22,
+          "up": 53,
           "best": 9.4,
-          "worst": -8.3
+          "worst": -8.1
         },
         "BTC": {
           "name": "Bitcoin",
-          "n": 27,
-          "median": 1.22,
-          "up": 56,
+          "n": 29,
+          "median": 1.02,
+          "up": 52,
           "best": 38.2,
           "worst": -43.6
         },
@@ -802,26 +802,26 @@
         "HYG": {
           "name": "High yield",
           "n": 40,
-          "median": 0.54,
-          "up": 65,
+          "median": 0.65,
+          "up": 70,
           "best": 2.1,
           "worst": -2.4
         },
         "LQD": {
           "name": "Investment grade",
           "n": 40,
-          "median": 0.63,
-          "up": 63,
+          "median": 0.68,
+          "up": 65,
           "best": 2.9,
           "worst": -4.2
         },
         "GOLD": {
           "name": "Gold",
           "n": 40,
-          "median": 3.46,
-          "up": 70,
-          "best": 13,
-          "worst": -16.3
+          "median": 2.47,
+          "up": 68,
+          "best": 12,
+          "worst": -9.4
         },
         "DXY": {
           "name": "Dollar",
@@ -836,15 +836,15 @@
           "n": 40,
           "median": 3.37,
           "up": 60,
-          "best": 32.9,
+          "best": 12.7,
           "worst": -14.3
         },
         "WTI": {
           "name": "Oil",
           "n": 40,
-          "median": -0.8,
-          "up": 45,
-          "best": 44.4,
+          "median": -1.21,
+          "up": 43,
+          "best": 47.5,
           "worst": -25.6
         }
       },
@@ -854,21 +854,21 @@
           "n": 40,
           "median": 2.31,
           "up": 70,
-          "best": 14.6,
+          "best": 12.8,
           "worst": -13.5
         },
         "XLY": {
           "name": "Cyclicals",
           "n": 40,
-          "median": 2.18,
-          "up": 57,
+          "median": 2.02,
+          "up": 55,
           "best": 14.8,
           "worst": -17.2
         },
         "XLP": {
           "name": "Defensives",
           "n": 40,
-          "median": 1.36,
+          "median": 1.21,
           "up": 70,
           "best": 15.9,
           "worst": -4.9
@@ -879,7 +879,7 @@
           "median": -4.93,
           "up": 48,
           "best": 115.8,
-          "worst": -41.3
+          "worst": -41.4
         },
         "UST5": {
           "name": "5y Treasuries",
@@ -909,7 +909,7 @@
           "name": "High yield",
           "n": 40,
           "median": 1.02,
-          "up": 73,
+          "up": 70,
           "best": 5.2,
           "worst": -2.2
         },
@@ -932,26 +932,26 @@
         "DXY": {
           "name": "Dollar",
           "n": 40,
-          "median": 0.29,
-          "up": 55,
+          "median": 0.21,
+          "up": 53,
           "best": 7.3,
           "worst": -7.7
         },
         "COPPER": {
           "name": "Copper",
           "n": 40,
-          "median": 5.77,
+          "median": 6.13,
           "up": 73,
           "best": 57,
-          "worst": -17.5
+          "worst": -17.8
         },
         "WTI": {
           "name": "Oil",
           "n": 40,
           "median": 1.58,
           "up": 53,
-          "best": 63,
-          "worst": -32.4
+          "best": 65.3,
+          "worst": -21.2
         }
       },
       "6m": {
@@ -959,54 +959,54 @@
           "name": "S&P 500",
           "n": 40,
           "median": 5.73,
-          "up": 85,
+          "up": 83,
           "best": 20.3,
-          "worst": -7.5
+          "worst": -3.6
         },
         "XLY": {
           "name": "Cyclicals",
           "n": 40,
-          "median": 0.95,
-          "up": 60,
+          "median": 1.51,
+          "up": 63,
           "best": 19.6,
           "worst": -10.2
         },
         "XLP": {
           "name": "Defensives",
           "n": 40,
-          "median": 4.42,
+          "median": 4.57,
           "up": 80,
           "best": 13.3,
           "worst": -5.2
         },
         "BTC": {
           "name": "Bitcoin",
-          "n": 24,
-          "median": 10.54,
-          "up": 54,
+          "n": 25,
+          "median": 1,
+          "up": 52,
           "best": 201.6,
           "worst": -39.2
         },
         "UST5": {
           "name": "5y Treasuries",
           "n": 40,
-          "median": 1.42,
-          "up": 60,
+          "median": 0.91,
+          "up": 57,
           "best": 6.3,
-          "worst": -3.1
+          "worst": -2.5
         },
         "UST10": {
           "name": "10y Treasuries",
           "n": 40,
-          "median": 1.36,
-          "up": 55,
+          "median": 0.39,
+          "up": 53,
           "best": 12.5,
-          "worst": -6
+          "worst": -4.8
         },
         "UST30": {
           "name": "30y Treasuries",
           "n": 40,
-          "median": -1.98,
+          "median": -2.05,
           "up": 43,
           "best": 24.3,
           "worst": -10.8
@@ -1017,7 +1017,7 @@
           "median": 2.44,
           "up": 90,
           "best": 7,
-          "worst": -2.9
+          "worst": -1.6
         },
         "LQD": {
           "name": "Investment grade",
@@ -1025,7 +1025,7 @@
           "median": 1.15,
           "up": 55,
           "best": 13.3,
-          "worst": -4
+          "worst": -3.2
         },
         "GOLD": {
           "name": "Gold",
@@ -1033,12 +1033,12 @@
           "median": 16.9,
           "up": 80,
           "best": 44.1,
-          "worst": -16.1
+          "worst": -18.6
         },
         "DXY": {
           "name": "Dollar",
           "n": 40,
-          "median": -0.11,
+          "median": -0.03,
           "up": 48,
           "best": 6.4,
           "worst": -10.9
@@ -1046,16 +1046,16 @@
         "COPPER": {
           "name": "Copper",
           "n": 40,
-          "median": 12.95,
-          "up": 80,
+          "median": 11.6,
+          "up": 78,
           "best": 78.5,
-          "worst": -19.2
+          "worst": -16.3
         },
         "WTI": {
           "name": "Oil",
           "n": 40,
-          "median": 1.43,
-          "up": 53,
+          "median": 2.45,
+          "up": 55,
           "best": 60.1,
           "worst": -17.6
         }
@@ -1172,402 +1172,402 @@
         "SPX": {
           "median": 0.35,
           "up": 59,
-          "n": 6030
+          "n": 6031
         },
         "XLY": {
           "median": 0.35,
           "up": 57,
-          "n": 6030
+          "n": 6031
         },
         "XLP": {
           "median": 0.28,
           "up": 57,
-          "n": 6030
+          "n": 6031
         },
         "BTC": {
-          "median": 0.51,
+          "median": 0.52,
           "up": 54,
-          "n": 3083
+          "n": 3084
         },
         "UST5": {
           "median": 0.04,
           "up": 53,
-          "n": 6030
+          "n": 6031
         },
         "UST10": {
           "median": 0.07,
           "up": 53,
-          "n": 6030
+          "n": 6031
         },
         "UST30": {
           "median": 0.09,
           "up": 53,
-          "n": 6030
+          "n": 6031
         },
         "HYG": {
           "median": 0.16,
           "up": 59,
-          "n": 6030
+          "n": 6031
         },
         "LQD": {
           "median": 0.15,
           "up": 57,
-          "n": 6030
+          "n": 6031
         },
         "GOLD": {
           "median": 0.31,
           "up": 55,
-          "n": 6030
+          "n": 6031
         },
         "DXY": {
           "median": 0.01,
           "up": 50,
-          "n": 6030
+          "n": 6031
         },
         "COPPER": {
           "median": 0.24,
           "up": 53,
-          "n": 6030
+          "n": 6031
         },
         "WTI": {
           "median": 0.4,
           "up": 53,
-          "n": 6030
+          "n": 6031
         }
       },
       "2w": {
         "SPX": {
           "median": 0.69,
           "up": 62,
-          "n": 6025
+          "n": 6026
         },
         "XLY": {
           "median": 0.67,
           "up": 59,
-          "n": 6025
+          "n": 6026
         },
         "XLP": {
           "median": 0.54,
           "up": 60,
-          "n": 6025
+          "n": 6026
         },
         "BTC": {
-          "median": 1.06,
+          "median": 1.07,
           "up": 55,
-          "n": 3078
+          "n": 3079
         },
         "UST5": {
           "median": 0.08,
           "up": 55,
-          "n": 6025
+          "n": 6026
         },
         "UST10": {
           "median": 0.11,
           "up": 53,
-          "n": 6025
+          "n": 6026
         },
         "UST30": {
           "median": 0.12,
           "up": 52,
-          "n": 6025
+          "n": 6026
         },
         "HYG": {
           "median": 0.29,
           "up": 62,
-          "n": 6025
+          "n": 6026
         },
         "LQD": {
           "median": 0.27,
           "up": 59,
-          "n": 6025
+          "n": 6026
         },
         "GOLD": {
           "median": 0.42,
           "up": 56,
-          "n": 6025
+          "n": 6026
         },
         "DXY": {
           "median": 0.02,
           "up": 51,
-          "n": 6025
+          "n": 6026
         },
         "COPPER": {
           "median": 0.41,
           "up": 54,
-          "n": 6025
+          "n": 6026
         },
         "WTI": {
           "median": 0.71,
           "up": 54,
-          "n": 6025
+          "n": 6026
         }
       },
       "1m": {
         "SPX": {
           "median": 1.36,
           "up": 66,
-          "n": 6014
+          "n": 6015
         },
         "XLY": {
           "median": 1.43,
           "up": 63,
-          "n": 6014
+          "n": 6015
         },
         "XLP": {
           "median": 1.01,
           "up": 64,
-          "n": 6014
+          "n": 6015
         },
         "BTC": {
           "median": 2.7,
           "up": 57,
-          "n": 3067
+          "n": 3068
         },
         "UST5": {
           "median": 0.16,
           "up": 57,
-          "n": 6014
+          "n": 6015
         },
         "UST10": {
           "median": 0.24,
           "up": 55,
-          "n": 6014
+          "n": 6015
         },
         "UST30": {
           "median": 0.27,
           "up": 53,
-          "n": 6014
+          "n": 6015
         },
         "HYG": {
           "median": 0.62,
           "up": 65,
-          "n": 6014
+          "n": 6015
         },
         "LQD": {
           "median": 0.47,
           "up": 62,
-          "n": 6014
+          "n": 6015
         },
         "GOLD": {
           "median": 0.7,
           "up": 56,
-          "n": 6014
+          "n": 6015
         },
         "DXY": {
           "median": 0.04,
           "up": 51,
-          "n": 6014
+          "n": 6015
         },
         "COPPER": {
           "median": 0.92,
           "up": 56,
-          "n": 6014
+          "n": 6015
         },
         "WTI": {
           "median": 1.09,
           "up": 54,
-          "n": 6014
+          "n": 6015
         }
       },
       "3m": {
         "SPX": {
           "median": 3.52,
           "up": 72,
-          "n": 5972
+          "n": 5973
         },
         "XLY": {
           "median": 3.57,
           "up": 69,
-          "n": 5972
+          "n": 5973
         },
         "XLP": {
           "median": 2.7,
           "up": 72,
-          "n": 5972
+          "n": 5973
         },
         "BTC": {
-          "median": 7.94,
+          "median": 7.93,
           "up": 58,
-          "n": 3025
+          "n": 3026
         },
         "UST5": {
           "median": 0.39,
           "up": 59,
-          "n": 5972
+          "n": 5973
         },
         "UST10": {
           "median": 0.62,
           "up": 58,
-          "n": 5972
+          "n": 5973
         },
         "UST30": {
           "median": 0.82,
           "up": 56,
-          "n": 5972
+          "n": 5973
         },
         "HYG": {
           "median": 1.64,
           "up": 74,
-          "n": 5972
+          "n": 5973
         },
         "LQD": {
           "median": 1.28,
           "up": 65,
-          "n": 5972
+          "n": 5973
         },
         "GOLD": {
           "median": 2.67,
           "up": 63,
-          "n": 5972
+          "n": 5973
         },
         "DXY": {
           "median": 0.06,
           "up": 51,
-          "n": 5972
+          "n": 5973
         },
         "COPPER": {
-          "median": 2.23,
+          "median": 2.22,
           "up": 58,
-          "n": 5972
+          "n": 5973
         },
         "WTI": {
-          "median": 2.89,
+          "median": 2.88,
           "up": 58,
-          "n": 5972
+          "n": 5973
         }
       },
       "6m": {
         "SPX": {
-          "median": 6.3,
+          "median": 6.29,
           "up": 76,
-          "n": 5909
+          "n": 5910
         },
         "XLY": {
           "median": 6.57,
           "up": 74,
-          "n": 5909
+          "n": 5910
         },
         "XLP": {
           "median": 5.24,
           "up": 79,
-          "n": 5909
+          "n": 5910
         },
         "BTC": {
-          "median": 26.52,
+          "median": 26.51,
           "up": 64,
-          "n": 2962
+          "n": 2963
         },
         "UST5": {
           "median": 0.8,
           "up": 63,
-          "n": 5909
+          "n": 5910
         },
         "UST10": {
           "median": 1.25,
           "up": 59,
-          "n": 5909
+          "n": 5910
         },
         "UST30": {
-          "median": 1.16,
+          "median": 1.15,
           "up": 54,
-          "n": 5909
+          "n": 5910
         },
         "HYG": {
           "median": 3.06,
           "up": 79,
-          "n": 5909
+          "n": 5910
         },
         "LQD": {
           "median": 2.38,
           "up": 69,
-          "n": 5909
+          "n": 5910
         },
         "GOLD": {
-          "median": 5.62,
+          "median": 5.61,
           "up": 68,
-          "n": 5909
+          "n": 5910
         },
         "DXY": {
           "median": -0.06,
           "up": 50,
-          "n": 5909
+          "n": 5910
         },
         "COPPER": {
           "median": 3.94,
           "up": 59,
-          "n": 5909
+          "n": 5910
         },
         "WTI": {
-          "median": 4.88,
+          "median": 4.89,
           "up": 58,
-          "n": 5909
+          "n": 5910
         }
       },
       "12m": {
         "SPX": {
           "median": 12.24,
           "up": 83,
-          "n": 5783
+          "n": 5784
         },
         "XLY": {
           "median": 14.47,
           "up": 82,
-          "n": 5783
+          "n": 5784
         },
         "XLP": {
           "median": 10.08,
           "up": 89,
-          "n": 5783
+          "n": 5784
         },
         "BTC": {
-          "median": 68.47,
+          "median": 68.33,
           "up": 71,
-          "n": 2836
+          "n": 2837
         },
         "UST5": {
           "median": 2.09,
           "up": 70,
-          "n": 5783
+          "n": 5784
         },
         "UST10": {
           "median": 3.51,
           "up": 66,
-          "n": 5783
+          "n": 5784
         },
         "UST30": {
           "median": 3,
           "up": 60,
-          "n": 5783
+          "n": 5784
         },
         "HYG": {
           "median": 6.21,
           "up": 82,
-          "n": 5783
+          "n": 5784
         },
         "LQD": {
           "median": 4.7,
           "up": 79,
-          "n": 5783
+          "n": 5784
         },
         "GOLD": {
           "median": 10.31,
           "up": 73,
-          "n": 5783
+          "n": 5784
         },
         "DXY": {
           "median": 0.11,
           "up": 50,
-          "n": 5783
+          "n": 5784
         },
         "COPPER": {
-          "median": 7.9,
+          "median": 7.89,
           "up": 59,
-          "n": 5783
+          "n": 5784
         },
         "WTI": {
           "median": 6.83,
           "up": 58,
-          "n": 5783
+          "n": 5784
         }
       }
     }
