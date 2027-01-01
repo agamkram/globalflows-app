@@ -1,7 +1,7 @@
 {
   "title": "GlobalFlows regime — today",
-  "generatedAt": "2026-12-31T20:43:01.975Z",
-  "ingestAt": "2026-12-31T20:42:50.049Z",
+  "generatedAt": "2027-01-01T21:02:49.529Z",
+  "ingestAt": "2027-01-01T21:02:19.490Z",
   "verdict": "SPOT ON",
   "fails": [],
   "defaultImpulse": "1m",
@@ -30,7 +30,7 @@
           "id": "treasuries",
           "name": "Treasuries",
           "stance": "in",
-          "margin": 0.18007939511960838,
+          "margin": 0.1751987296550863,
           "why": "The long end leans in (10s in, 30s in). Term premium is wide — long bonds are paid.",
           "tenors": [
             {
@@ -38,7 +38,7 @@
               "name": "5",
               "stance": "out",
               "why": "Policy/funding still taxes the 5s.",
-              "margin": -0.8320289416285933,
+              "margin": -0.8469622749619267,
               "label": "5s (cash)"
             },
             {
@@ -46,7 +46,7 @@
               "name": "10",
               "stance": "in",
               "why": "The benchmark 10s can get paid — duration risk is easing. Term premium is wide — duration is paid.",
-              "margin": 0.19507762095913445,
+              "margin": 0.1863915827334496,
               "label": "10s (duration)"
             },
             {
@@ -54,7 +54,7 @@
               "name": "30",
               "stance": "in",
               "why": "Long 30s can work — inflation/term premium isn’t the tax. Real 10y yields are high — duration is paid.",
-              "margin": 0.16508116928008232,
+              "margin": 0.16400587657672297,
               "label": "30s (duration)"
             }
           ]
@@ -64,7 +64,7 @@
           "name": "Credit",
           "stance": "out",
           "why": "Credit leans out — investment grade out, high yield mixed.",
-          "margin": -0.2826546860668864,
+          "margin": -0.2831059330558608,
           "splits": [
             {
               "id": "ig",
@@ -73,16 +73,16 @@
               "why": "Cash-flow doubt is hitting credit.",
               "net": -0.55,
               "label": "Investment grade",
-              "margin": -0.4078877041553137
+              "margin": -0.41053215008325156
             },
             {
               "id": "hy",
               "name": "HY",
               "stance": "mixed",
               "why": "High yield needs both growth and calm fear; only one side is helping.",
-              "net": -0.20819608161217806,
+              "net": -0.2079371956706131,
               "label": "High yield",
-              "margin": -0.15742166797845897
+              "margin": -0.15567971602847003
             }
           ]
         },
@@ -91,8 +91,8 @@
           "name": "Equities",
           "stance": "mixed",
           "why": "Neither paid fear nor late-expansion complacency is loud enough for a clean call.",
-          "net": -0.11275204613044765,
-          "margin": -0.10412887370712513,
+          "net": -0.1124210799572087,
+          "margin": -0.10155724695429982,
           "splits": [
             {
               "id": "cyc",
@@ -101,7 +101,7 @@
               "why": "Cyclicals want paid fear, not complacent strength; only one side is helping.",
               "net": 0,
               "label": "Cyclicals",
-              "margin": -0.022947400493202832
+              "margin": -0.020614069385109568
             },
             {
               "id": "def",
@@ -110,7 +110,7 @@
               "why": "Defensives want expensive fear or soft growth; complacent strength leaves them mixed.",
               "net": 0,
               "label": "Defensives",
-              "margin": 0.022947400493202832
+              "margin": 0.020614069385109568
             }
           ]
         },
@@ -119,8 +119,8 @@
           "name": "Crypto",
           "stance": "out",
           "why": "Cash is draining — Bitcoin usually pays the liquidity tax.",
-          "net": -0.7805371758074626,
-          "margin": -0.5555841320338812
+          "net": -0.7803007713980061,
+          "margin": -0.5542746192384321
         },
         {
           "id": "gold",
@@ -128,23 +128,23 @@
           "stance": "in",
           "why": "Inflation is leaning hot and real yields are high — gold’s inflation wage.",
           "net": 0.6271475280902175,
-          "margin": 0.41336330564363044
+          "margin": 0.4098633078688705
         },
         {
           "id": "cmdty",
           "name": "Commodity",
           "stance": "mixed",
           "why": "Oil and copper are both mixed.",
-          "margin": -0.2398303412494905,
+          "margin": -0.23880775343848268,
           "splits": [
             {
               "id": "oil",
               "name": "Oi",
               "stance": "mixed",
               "why": "Oil wants paid fear or a soft dollar; complacent strength is late.",
-              "net": -0.14641585614700017,
+              "net": -0.14357533444975626,
               "label": "Oil",
-              "margin": -0.29172931469380287
+              "margin": -0.28968413907178725
             },
             {
               "id": "copper",
@@ -182,9 +182,9 @@
       "growth": "Mid",
       "inflation": "Leaning hot",
       "risk": "Neutral",
-      "creditImpulse": 2.1274310470914646,
+      "creditImpulse": 2.2713987552191597,
       "nomRealSpread": 3.770300034067753,
-      "stockBondCorr": -0.39734304004950965
+      "stockBondCorr": -0.3989713706471148
     }
   },
   "lights": {
@@ -216,23 +216,23 @@
         {
           "id": "NETLIQ_GDP",
           "name": "Net liquidity ÷ GDP",
-          "score": -0.6545820788895222,
+          "score": -0.6590252290097933,
           "weight": 1,
-          "why": "net liquidity 17.7% of GDP — below normal for this system (5y average 20.7%, -1.3σ)"
+          "why": "net liquidity 17.7% of GDP — below normal for this system (5y average 20.6%, -1.3σ)"
         },
         {
           "id": "RESERVES_GDP",
           "name": "Reserves ÷ GDP",
-          "score": -0.7215625604468517,
+          "score": -0.7094499393102319,
           "weight": 1,
-          "why": "reserves 8.9% of GDP — below normal for this system (5y average 11.1%, -1.4σ)"
+          "why": "reserves 9.0% of GDP — below normal for this system (5y average 11.1%, -1.4σ)"
         },
         {
           "id": "GLOBAL_CB_YOY",
           "name": "Global CB assets, 12m",
-          "score": -0.9442810616491091,
+          "score": -0.9325973545148234,
           "weight": 1,
-          "why": "G4 balance sheets -5.4% over 12m — flat is a mild drain, since world nominal GDP grows ~5%"
+          "why": "G4 balance sheets -5.3% over 12m — flat is a mild drain, since world nominal GDP grows ~5%"
         },
         {
           "id": "SOFR_SPREAD",
@@ -248,8 +248,8 @@
       "label": "Rates",
       "state": "tight",
       "word": "Tight",
-      "score": -0.47558040064955276,
-      "cliff": 0.025580400649552748,
+      "score": -0.47504715776553125,
+      "cliff": 0.025047157765531236,
       "color": "red",
       "n": 7,
       "teach": "Real funding looks tight. Only 0.03 inside Tight. Point: you are being paid to wait in cash, not in duration.",
@@ -257,7 +257,7 @@
         {
           "id": "MOVE",
           "name": "Bond volatility (MOVE)",
-          "score": -0.007347488403320312,
+          "score": -0.007250022888183594,
           "weight": 1,
           "why": "MOVE 100 — elevated, taxes the rates complex"
         },
@@ -278,9 +278,9 @@
         {
           "id": "DGS2",
           "name": "US 2-year yield",
-          "score": -0.6246138988560274,
+          "score": -0.6112805655226943,
           "weight": 1,
-          "why": "trailing real short rate 1.44% (nominal 4.85 − core PCE 3.4)"
+          "why": "trailing real short rate 1.42% (nominal 4.83 − core PCE 3.4)"
         },
         {
           "id": "MORTGAGE30US",
@@ -294,14 +294,14 @@
           "name": "5-year real yield",
           "score": -1,
           "weight": 2,
-          "why": "TIPS real yield 2.73%"
+          "why": "TIPS real yield 2.72%"
         },
         {
           "id": "DFII10",
           "name": "10-year real yield",
           "score": -1,
           "weight": 2,
-          "why": "TIPS real yield 2.89%"
+          "why": "TIPS real yield 2.90%"
         }
       ]
     },
@@ -400,8 +400,8 @@
       "label": "Inflation",
       "state": "neutral",
       "word": "Leaning hot",
-      "score": 0.4201305804163125,
-      "cliff": 0.029869419583687495,
+      "score": 0.4243913629621784,
+      "cliff": 0.025608637037821624,
       "color": "white",
       "n": 6,
       "teach": "Prices are leaning hot versus ~2%. Core PCE is still high versus ~2%; 5y5y is anchored at the CPI-equivalent of target. Only 0.03 from Hot. Point: still inside Mid — not Hot yet.",
@@ -444,7 +444,7 @@
         {
           "id": "T5YIFR",
           "name": "5y5y forward inflation",
-          "score": -0.21666666666666656,
+          "score": -0.1999999999999995,
           "weight": 1,
           "why": "5y5y 2.2% — 2.3 is the CPI-equivalent of a 2% PCE target"
         }
@@ -455,8 +455,8 @@
       "label": "Risk",
       "state": "neutral",
       "word": "Neutral",
-      "score": 0.1449669164534327,
-      "cliff": 0.30503308354656733,
+      "score": 0.14454138851641118,
+      "cliff": 0.3054586114835888,
       "color": "white",
       "n": 4,
       "teach": "Fear gauges look mixed. Point: not a clear risk-on or risk-off tape.",
@@ -464,9 +464,9 @@
         {
           "id": "BAA10Y",
           "name": "Baa spread over 10s",
-          "score": 0.8153846153846153,
+          "score": 0.7846153846153845,
           "weight": 2,
-          "why": "Baa over 10s 1.57pp — 2.1 is the 40-year median, 3.3 is crisis"
+          "why": "Baa over 10s 1.59pp — 2.1 is the 40-year median, 3.3 is crisis"
         },
         {
           "id": "BAMLH0A0HYM2",
@@ -485,28 +485,28 @@
         {
           "id": "VIX",
           "name": "Equity volatility (VIX)",
-          "score": -0.07727276195179332,
+          "score": -0.0627273212779652,
           "weight": 1,
-          "why": "VIX 17.9"
+          "why": "VIX 17.7"
         }
       ]
     }
   },
   "netLiquidity": {
-    "latest": 5856.274,
-    "asOf": "2026-12-23",
+    "latest": 5850.606999999999,
+    "asOf": "2026-12-30",
     "units": "USD bn"
   },
   "creditImpulse": {
-    "latest": 2.1274310470914646,
-    "asOf": "2026-12-16",
+    "latest": 2.2713987552191597,
+    "asOf": "2026-12-23",
     "units": "pp"
   },
   "note": "Anchored lights. Impulse default 1m. Meaning = duration/credit/asset classes.",
   "analogs": {
     "n": 40,
     "closeness": "loose",
-    "medianDistance": 0.379,
+    "medianDistance": 0.38,
     "windowStart": "2003-01-02",
     "windowEnd": "2026-12-31",
     "sampleDays": 6038,
@@ -785,7 +785,7 @@
         "UST5": {
           "name": "5y Treasuries",
           "n": 40,
-          "median": 0.34,
+          "median": 0.39,
           "up": 60,
           "best": 1.8,
           "worst": -2.5
@@ -793,7 +793,7 @@
         "UST10": {
           "name": "10y Treasuries",
           "n": 40,
-          "median": 0.28,
+          "median": 0.31,
           "up": 60,
           "best": 3.3,
           "worst": -4.3
@@ -1146,7 +1146,7 @@
           "median": 23.63,
           "up": 90,
           "best": 83.4,
-          "worst": -18.2
+          "worst": -18
         },
         "DXY": {
           "name": "Dollar",
